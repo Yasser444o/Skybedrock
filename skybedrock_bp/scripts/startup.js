@@ -33,6 +33,15 @@ system.beforeEvents.startup.subscribe(({ blockComponentRegistry, itemComponentRe
 	})
 })
 
+
+// a cache for all vanilla dimensions
+export const dimensions = new Map()
+world.afterEvents.worldLoad.subscribe(() => {
+	dimensions.set('overworld', world.getDimension('overworld'))
+	dimensions.set('nether', world.getDimension('nether'))
+	dimensions.set('the_end', world.getDimension('the_end'))
+})
+
 export let overworld, nether, the_end
 
 // This method extracts item stacks from structures containing a custom entity and stores them in memory

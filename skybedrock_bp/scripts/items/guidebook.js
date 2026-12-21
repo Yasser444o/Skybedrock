@@ -3,8 +3,6 @@ import { world, ItemStack, system } from "@minecraft/server"
 import { quests_menu, quest_screen } from "../world/quests.js"
 import { quests } from "../achievements.js"
 import { change_logs, feature_history } from "../history.js"
-import { nether_structures } from "../data.js"
-import { overworld_structures } from "../data.js"
 import { see_a_map, see_maps } from "../world/maps.js"
 import { update_vision } from "../world/limited_vision.js"
 import daily_trader from "../world/daily_trader.js"
@@ -38,7 +36,7 @@ world.beforeEvents.playerInteractWithBlock.subscribe(({itemStack:item, player, b
 	})
 })
 
-export function open_book(player, body={translate: 'guidebook.intro_message'}) {
+export function open_book(player, body = {translate: 'guidebook.intro_message'}) {
 	const owner = player.nameTag == "HiYasser444" && player.getGameMode() == "Creative"
 	let form = new ActionFormData()
 	.title({rawtext: [{text: '§book_ui§'}, {translate: 'item.skybedrock:guidebook'}]})
@@ -61,8 +59,7 @@ function view_commands(player, body="how did you get here?  :)") {
 		`Remove Trader Penalty`,
 		`View Your Stats`,
 		`Reset Your Stats`,
-		// `Teleport to a structure`,
-		`${timer ? 'Reset' : 'Initilize'} the Timer`,
+		`${timer ? 'Reset' : 'Initialize'} the Timer`,
 		`Show the Timer`,
 		`Hide the Timer`,
 		`Limit the Render Distance`,
@@ -123,29 +120,6 @@ function view_commands(player, body="how did you get here?  :)") {
 				player.setDynamicProperty("free_vision")
         		update_vision(player, player.dimension)
 			}; break
-			case `Teleport to a structure`: {
-				const place_on_map = (pos, dimension) => Math.max(-256, Math.min(256, Math.floor((pos * 25 / (['minecraft:nether', 'minecraft:the_end'].includes(dimension) ? 25 : 100)) * 0.75)))
-				const form = new ActionFormData().title("Structure Locator")
-				const pois = {
-					...overworld_structures,
-					...nether_structures,
-					spawn: { structure: "Spawn", icon: "oak_tree", x:0, z:0},
-					commands: { name: "Commands", icon: "command_block", x:5600, z:4000},
-					the_end: { name: "The End", icon: "endstone", dim:"minecraft:the_end", x:100, z:0},
-				}
-				Object.keys(pois).forEach(id => {
-					const {name, location, icon} = pois[id]
-					const x = place_on_map(location.x, location.dim)
-					const z = place_on_map(location.z, location.dim)
-					form.button(`§structure §x${x} §y${z} ${name}`, `textures/ui/map/${icon ?? id}`)
-				})
-				form.show(player)
-				.then((response) => {
-					if (response.canceled) return
-					const location = Object.values(pois)[response.selection].location
-					player.teleport({x: location.x, y: 100, z: location.z}, {dimension: world.getDimension(location.dim ?? 'overworld')})
-				})
-			}; break
 			case `Make the Book Original`: {
 				const guidebook = new ItemStack("skybedrock:guidebook")
 				guidebook.setLore(["§r§7By Yasser444", "§r§7Original"])
@@ -193,8 +167,9 @@ const settings = [
 		section: 'player',
 		note: "shows the biome you are currently in.",
 		value: (player) => player.getDynamicProperty('biome_detector'),
-		action: (player, option) => player.setDynamicProperty('biome_detector', option),
-
+		action: (player, option) => {
+			player.setDynamicProperty('biome_detector', option)
+		},
 	},
 	{
 		toggle: "Totem of Unfalling",
@@ -274,58 +249,59 @@ function settings_page(player) {
 		}
 	})
 }
+
 function history_page(player) {
-  new ActionFormData()
-  .title('§book_ui§' + "§5History")
-  .body('§d' + change_logs[versions[0]])
-  .button({rawtext: [{text: '§bookmark§'}, {translate: `guidebook.button.bookmark`}]})
-  .button("§title §5Current Version: " + versions[0])
-  .button("Back")
-  .button("§section §dChangelogs")
-  .button("§section §dFeatures")
-  .show(player).then(({canceled, selection}) => {
-    if (canceled) return; selection--
-	if (selection == -1) bookmark(player, 'History')
-    if (selection == 1) open_book(player)
-    if (selection == 2) changelogs_page(player)
-    if (selection == 3) features_history(player)
-  })
+	new ActionFormData()
+	.title('§book_ui§' + "§5History")
+	.body('§d' + change_logs[versions[0]])
+	.button({rawtext: [{text: '§bookmark§'}, {translate: `guidebook.button.bookmark`}]})
+	.button("§title §5Current Version: " + versions[0])
+	.button("Back")
+	.button("§section §dChangelogs")
+	.button("§section §dFeatures")
+	.show(player).then(({canceled, selection}) => {
+		if (canceled) return; selection--
+		if (selection == -1) bookmark(player, 'History')
+		if (selection == 1) open_book(player)
+		if (selection == 2) changelogs_page(player)
+		if (selection == 3) features_history(player)
+	})
 }
 
 
 function changelogs_page(player, index=0) {
-  const form = new ActionFormData()
-  .title('§book_ui§' + "§5Changelogs")
-  .body('§d' + change_logs[versions[index]])
-  .button({rawtext: [{text: '§bookmark§'}, {translate: `guidebook.button.bookmark`}]})
-  .button("§title §5Version " + versions[index])
-  .button("Back")
-  versions.forEach(version => form.button('§section §d' + (versions[index] == version ? '> ' : '') + version))
-  form.show(player).then(({canceled, selection}) => {
-    if (canceled) return; selection--
-	if (selection == -1) bookmark(player, 'Version ' + versions[index])
-    if (selection == 1) history_page(player)
-    if (selection > 1) changelogs_page(player, selection - 2)
-  })
+	const form = new ActionFormData()
+	.title('§book_ui§' + "§5Changelogs")
+	.body('§d' + change_logs[versions[index]])
+	.button({rawtext: [{text: '§bookmark§'}, {translate: `guidebook.button.bookmark`}]})
+	.button("§title §5Version " + versions[index])
+	.button("Back")
+	versions.forEach(version => form.button('§section §d' + (versions[index] == version ? '> ' : '') + version))
+	form.show(player).then(({canceled, selection}) => {
+		if (canceled) return; selection--
+		if (selection == -1) bookmark(player, 'Version ' + versions[index])
+		if (selection == 1) history_page(player)
+		if (selection > 1) changelogs_page(player, selection - 2)
+	})
 }
 
 function features_history(player, index) {
-  const title = features[index]
-  const form = new ActionFormData()
-  .title('§book_ui§' + "§5Features History")
-  .body(index == undefined ? {translate: 'guidebook.help_message'} : feature_history[title])
-  .button({rawtext: [{text: '§bookmark§'}, {translate: `guidebook.button.bookmark`}]})
-  .button("§title §5" + (index == undefined ? '' : title))
-  .button("Back")
-  features.forEach(feature => form.button('§section ' + (title == feature ? '§6> §r' : '') + feature))
-  form.show(player).then(({canceled, selection}) => {
-    if (canceled) return; selection--
-	if (selection == -1) bookmark(player, (index == undefined ? 'Features' : title) + ' History')
-    if (selection == 1) history_page(player)
-    if (selection > 1) features_history(player, selection - 2)
-  })
+	const title = features[index]
+	const form = new ActionFormData()
+	.title('§book_ui§' + "§5Features History")
+	.body(index == undefined ? {translate: 'guidebook.help_message'} : feature_history[title])
+	.button({rawtext: [{text: '§bookmark§'}, {translate: `guidebook.button.bookmark`}]})
+	.button("§title §5" + (index == undefined ? '' : title))
+	.button("Back")
+	features.forEach(feature => form.button('§section ' + (title == feature ? '§6> §r' : '') + feature))
+	form.show(player).then(({canceled, selection}) => {
+		if (canceled) return; selection--
+		if (selection == -1) bookmark(player, (index == undefined ? 'Features' : title) + ' History')
+		if (selection == 1) history_page(player)
+		if (selection > 1) features_history(player, selection - 2)
+	})
 }
 
 function support_the_map(player) {
-  open_book(player, {translate: 'guidebook.support_message'})
+	open_book(player, {translate: 'guidebook.support_message'})
 }
