@@ -1,5 +1,5 @@
-import { world, system } from "@minecraft/server" ;
-import { overworld } from "../startup";
+import { world, system } from "@minecraft/server"
+import { dimensions } from "../startup"
 
 function choose_randomly(pools) {
 	const weights = []; let total = 0
@@ -9,7 +9,7 @@ function choose_randomly(pools) {
 	return pools[index].loot
 }
 
-const structures = {
+export const structures = {
 	desert_pyramid: {
 		cooldown: 1800,
 		blocktype: 'sand',
@@ -149,6 +149,7 @@ world.afterEvents.worldLoad.subscribe(()=> {
 })
 
 system.runInterval(() => {
+	const overworld = dimensions.get('overworld')
 	// check if this scoreboard is still valid
 	if (!timer.scoreboard?.isValid) return
 	Object.keys(structures).forEach(name => {
