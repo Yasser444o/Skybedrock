@@ -3,6 +3,7 @@ import { biome_names, destinations, restorable_structures } from "../data"
 import { complete, quest_tracker, quests_menu, undo } from "./quests"
 import { quests } from "../achievements"
 import { isSlimy } from "./slime_finder"
+import { dimensions } from "../startup.js"
 
 const settings = {
     player_heads: {
@@ -11,11 +12,16 @@ const settings = {
         query: () => world.getDynamicProperty("player_heads"),
         toggle: (option) => world.setDynamicProperty('player_heads', option),
     },
-    endermans_plus: {
+    endermen_plus: {
         name: "Enderman+",
         help: "- Makes endermen able to pickup frosted ice, suspicious sand, suspicious gravel, and farmland.",
         query: () => world.getDynamicProperty("enderman_pickup"),
-        toggle: (option) => world.setDynamicProperty('enderman_pickup', option),
+        toggle: (option) => {
+			world.setDynamicProperty('enderman_pickup', option)
+			system.run(() => dimensions.forEach(dimension => dimension.getEntities({ type: "minecraft:enderman" }).forEach(entity => {
+				entity.triggerEvent(option ? 'skybedrock:can_take_extra_blocks' : 'skybedrock:can_not_take_extra_blocks')
+			})))
+		},
     },
     dragon_eggs: {
         name: "Renewable Dragon Eggs",
@@ -238,6 +244,30 @@ export const commands = [
 				if (slimy) source.sendMessage(`The location ${x}, ${y}, ${z} is inside a §aslime chunk`)
 				else source.sendMessage(`The location ${x}, ${y}, ${z} is §cnot§r inside a slime chunk`)
 			}
+		}
+	},
+	{
+		name: "skybedrock:rename",
+		description: "§.%command.rename.description§..",
+		cheatsRequired: false,
+		permissionLevel: 0,
+		mandatoryParameters: [
+			{name: "name", type: "String"}
+		],
+		
+		command: ({sourceEntity:source}, name) => {
+			if (source?.typeId != 'minecraft:player') return
+			const equippable = source.getComponent('equippable')
+			if (!equippable) return
+			if (source.level < 1) { source.sendMessage(`§cYou need one level of xp to rename your item`); return }
+			system.run(() => {
+				const item = equippable.getEquipment('Mainhand')
+				if (!item) { source.sendMessage(`§cHold the item you want to rename`); return }
+				item.nameTag = name
+				source.addLevels(-1)
+				equippable.setEquipment('Mainhand', item)
+				source.sendMessage(`Renamed your item to "${name}"`)
+			})
 		}
 	},
 	{

@@ -206,5 +206,6 @@ command.ach.description=Grants or revokes an achievement or all of them for a pl
 command.recover.description=Gives you back the items or blocks you have lost
 command.settings.description=Enables or disables extra skybedrock features
 command.inform.description=Gives you basic information about your player and location
+command.rename.description=Renames the Item you are holding at the cost of 1 level of xp
 
 chat.daily_trader.you_murderer=No wandering traders will spawn for 3 days because the current one died.

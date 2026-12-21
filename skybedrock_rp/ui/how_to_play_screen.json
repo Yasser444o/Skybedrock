@@ -4359,7 +4359,7 @@
 							"$content": [
 								{ 
 									"enderman_pickup_note@assets.text_box": {
-										"$text": "> Use §u/settings endermans_plus enable§r command to enable this feature"
+										"$text": "> Use §u/settings endermen_plus enable§r command to enable this feature"
 									}
 								},
 								{ 

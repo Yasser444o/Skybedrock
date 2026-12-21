@@ -92,6 +92,16 @@
           ],
           "type": "item",
           "name": "minecraft:music_disc_bounce"
+        },
+        {
+          "conditions": [
+            {
+              "condition": "biome_has_tag",
+              "tag": "ice_caves"
+            }
+          ],
+          "type": "item",
+          "name": "minecraft:music_disc_flurry"
         }
       ]
     },
@@ -161,6 +171,16 @@
           ],
           "type": "item",
           "name": "minecraft:music_disc_bounce"
+        },
+        {
+          "conditions": [
+            {
+              "condition": "biome_has_tag",
+              "tag": "ice_caves"
+            }
+          ],
+          "type": "item",
+          "name": "minecraft:music_disc_flurry"
         }
       ]
     },
@@ -230,6 +250,16 @@
           ],
           "type": "item",
           "name": "minecraft:music_disc_bounce"
+        },
+        {
+          "conditions": [
+            {
+              "condition": "biome_has_tag",
+              "tag": "ice_caves"
+            }
+          ],
+          "type": "item",
+          "name": "minecraft:music_disc_flurry"
         }
       ]
     },
@@ -299,6 +329,16 @@
           ],
           "type": "item",
           "name": "minecraft:music_disc_bounce"
+        },
+        {
+          "conditions": [
+            {
+              "condition": "biome_has_tag",
+              "tag": "ice_caves"
+            }
+          ],
+          "type": "item",
+          "name": "minecraft:music_disc_flurry"
         }
       ]
     }

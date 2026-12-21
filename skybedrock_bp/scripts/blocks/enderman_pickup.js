@@ -4,8 +4,7 @@ world.afterEvents.entitySpawn.subscribe(({ entity }) => {
 	if (entity.typeId != "minecraft:enderman") return
 	if (!world.getDynamicProperty("enderman_pickup")) return
 	if (!entity.isValid) return
-	entity.setProperty('skybedrock:plus', true)
-	entity.triggerEvent('skybedrock:enderman+')
+	entity.triggerEvent('skybedrock:can_take_extra_blocks')
 })
 
 world.afterEvents.playerPlaceBlock.subscribe(({block, dimension, player}) => {

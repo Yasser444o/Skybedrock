@@ -1,0 +1,83 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:torchflower_seeds",
+          "weight": 35
+        },
+        {
+          "type": "item",
+          "name": "minecraft:pitcher_pod",
+          "weight": 35
+        },
+        {
+          "type": "item",
+          "name": "minecraft:pink_petals",
+          "weight": 30
+        },
+        {
+          "conditions": [
+            {
+              "condition": "biome_has_tag",
+              "tag": "taiga"
+            }
+          ],
+          "type": "item",
+          "name": "minecraft:double_plant:3",
+          "weight": 30
+        },
+        {
+          "conditions": [
+            {
+              "condition": "biome_has_tag",
+              "tag": "savanna"
+            }
+          ],
+          "type": "item",
+          "name": "minecraft:double_plant:2",
+          "weight": 30
+        },
+        {
+          "conditions": [
+            {
+              "condition": "biome_has_tag",
+              "tag": "flower_forest"
+            }
+          ],
+          "type": "item",
+          "name": "skybedrock:paeonia",
+          "weight": 150
+        },
+        {
+          "conditions": [
+            {
+              "condition": "biome_has_tag",
+              "tag": "ice_plains"
+            },
+            {
+              "condition": "biome_has_tag",
+              "tag": "mutated"
+            }
+          ],
+          "type": "item",
+          "name": "skybedrock:blue_rose",
+          "weight": 150
+        },
+        {
+          "conditions": [
+            {
+              "condition": "biome_has_tag",
+              "tag": "lush_caves"
+            }
+          ],
+          "type": "item",
+          "name": "minecraft:small_dripleaf_block",
+          "weight": 280
+        }
+      ]
+    }
+  ]
+}

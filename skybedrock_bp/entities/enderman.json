@@ -2,13 +2,6 @@
   "format_version": "1.26.50",
   "minecraft:entity": {
     "description": {
-      "properties": { // addon: skybedrock
-        "skybedrock:plus": {
-          "type": "bool",
-          "default": false,
-          "client_sync": true
-        }
-      },
       "identifier": "minecraft:enderman",
       "spawn_category": "monster",
       "is_spawnable": true,
@@ -18,7 +11,6 @@
     "component_groups": {
       "skybedrock:take_extra_blocks": { // addon: skybedrock
         "minecraft:behavior.take_block": {
-          "requires_line_of_sight": false,
           "priority": 11,
           "xz_range": {
             "min": -2,
@@ -290,7 +282,6 @@
         "chance": 0.0005
       },
       "minecraft:behavior.take_block": {
-        "requires_line_of_sight": false,  // addon: skybedrock
         "priority": 11,
         "xz_range": {
           "min": -2,
@@ -352,8 +343,15 @@
     },
 
     "events": {
-      "skybedrock:enderman+": { // addon: skybedrock
+      "skybedrock:can_take_extra_blocks": { // addon: skybedrock
         "add": {
+          "component_groups": [
+            "skybedrock:take_extra_blocks"
+          ]
+        }
+      },
+      "skybedrock:can_not_take_extra_blocks": { // addon: skybedrock
+        "remove": {
           "component_groups": [
             "skybedrock:take_extra_blocks"
           ]
