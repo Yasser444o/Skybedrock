@@ -4,7 +4,6 @@ import { complete, quest_tracker, quests_menu, undo } from "./quests"
 import { quests } from "../achievements"
 import { isSlimy } from "./slime_finder"
 
-let trader_request
 const settings = {
     player_heads: {
         name: "Player Heads",

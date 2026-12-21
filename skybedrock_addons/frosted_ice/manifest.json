@@ -1,0 +1,20 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "frosted ice can be crafted with 9 brittle ice",
+        "name": "Frosted Ice",
+        "uuid": "99b96704-d859-4d47-9413-0ea6d417f08c",
+        "version": [ 1, 0, 0 ],
+        "min_engine_version": [ 1, 21, 0]
+    },
+    "metadata": {
+        "product_type": "addon"
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "57a72956-4191-4052-9b84-bd5b2f46b015",
+            "version": [1, 0, 0]
+        }
+    ]
+}

@@ -31,7 +31,6 @@
           "chance": 0.05,
           "blocks": [
             "farmland",
-            "frosted_ice",
             "suspicious_gravel",
             "suspicious_sand",
             // sync those with components.behavior.take_block.blocks
@@ -279,12 +278,6 @@
         "priority": 3
       },
       "minecraft:behavior.place_block": {
-        "can_place": { // addon: skybedrock
-          "any_of": [
-            { "test": "in_nether", "value": false },
-            {"test": "has_equipment", "domain": "hand", "operator": "!=", "value": "frosted_ice"}
-          ]
-        },
         "priority": 10,
         "xz_range": {
           "min": -1,

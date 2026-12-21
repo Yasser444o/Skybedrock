@@ -185,7 +185,9 @@
       "guardian_transform": { // addon: skybedrock
         "minecraft:transformation": {
           "into": "minecraft:elder_guardian",
-          "delay": 0.5
+          "delay": {
+            "value": 15
+          }
         }
       },
       "minecraft:guardian_aggressive": {

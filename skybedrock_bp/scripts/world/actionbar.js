@@ -2,6 +2,8 @@ import { system, world} from "@minecraft/server" ;
 import { biome_names } from "../data";
 import { Vector } from "../utilities";
 
+const biome_names_cache = {}
+
 function get_direction(target, player) {
 	if (target && target.dim == player.dimension.id) {
 		const view = player.getViewDirection()
@@ -23,8 +25,13 @@ system.runInterval(() => { world.getAllPlayers().forEach(player => {
 	let hud_waypoint = ''
 	if (biome_on) {
 		const biome_id = player.dimension.getBiome(player.location)?.id
-		const biome_name = biome_names[biome_id?.replace('minecraft:', '')] ?? "§0The Void"
-		hud_biome = `biome:l${biome_name.replace('§', '..').length}:b${biome_name}`
+		let biome_name = biome_id ? biome_names_cache[biome_id] : "§0The Void" 
+		if (!biome_name) {
+			const shortname = biome_id.split(':')[1]
+			biome_names_cache[biome_id] = biome_name = biome_names[shortname]
+			?? shortname.split('_').map(word => word[0].toUpperCase() + word.substring(1)).join(' ')
+		} 
+		hud_biome = `biome:l${biome_name.replaceAll('§', '..').length}:b${biome_name}`
 	}
 	if (waypoint) {
 		const {name} = waypoint

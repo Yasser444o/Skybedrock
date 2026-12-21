@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "minecraft:frosted_ice"
+    },
+    "tags": [ "crafting_table" ],
+    "pattern": [
+      "###",
+      "###",
+      "###"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:brittle_ice"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:brittle_ice"
+      }
+    ],
+    "result": {
+      "item": "minecraft:frosted_ice",
+      "count": 1
+    }
+  }
+}

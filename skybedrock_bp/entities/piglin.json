@@ -23,7 +23,10 @@
         },
         "minecraft:timer": {
           "looping": false,
-          "time": 8,
+          "time": {
+            "min": 8,
+            "max": 8
+          },
           "time_down_event": {
             "event": "become_brute_event"
           }
