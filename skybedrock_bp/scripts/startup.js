@@ -11,6 +11,7 @@ import update_item from "./items/update_item.js";
 import maps from "./world/maps.js";
 import { commands, enums as command_enums } from "./world/commands.js";
 import daily_trader from "./world/daily_trader.js";
+import { startup as startup_ice_crystals } from "./blocks/ice_crystals.js";
 
 // Register all the custom componenets
 system.beforeEvents.startup.subscribe(({ blockComponentRegistry, itemComponentRegistry, customCommandRegistry }) => {
@@ -80,6 +81,7 @@ world.afterEvents.worldLoad.subscribe(() => {
 	nether = world.getDimension('nether')
 	the_end = world.getDimension('the_end')
 	JSON.parse(world.getDynamicProperty('geode_chunks') ?? '[]').forEach(hash => geode_chunks.add(hash))
+	startup_ice_crystals()
 	daily_trader(world.getDynamicProperty('daily_trader'))
 })
 

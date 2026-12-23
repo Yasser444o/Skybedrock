@@ -1,4 +1,3 @@
-
 // dynamic properties
 export const load_dynamic_object = (holder, id, fallback = '{}') => JSON.parse(holder.getDynamicProperty(id) ?? fallback)
 export const save_dynamic_object = (holder, id, value) => holder.setDynamicProperty(id, value ? JSON.stringify(value) : undefined)

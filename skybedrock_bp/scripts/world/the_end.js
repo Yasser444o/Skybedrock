@@ -121,7 +121,7 @@ async function build_far_island(player) {
 export let active_gateways
 world.afterEvents.worldLoad.subscribe(()=> {
     active_gateways = JSON.parse(world.getDynamicProperty('open_gateways') ?? '[]')
-    system.runInterval(() => {
+    dimensions; system.runInterval(() => {
         dimensions.get('the_end')?.getPlayers()?.forEach(player => {
             if (used_new_gateway(player)) build_far_island(player)
             last_position.set(player.id, player.location)
