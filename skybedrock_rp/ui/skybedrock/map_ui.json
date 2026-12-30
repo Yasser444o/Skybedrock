@@ -109,6 +109,8 @@
 						"type": "image",
 						"bindings": "$get_button_image"
 					}},
+					{"default@assets.empty": {}},
+					{"pressed@assets.empty": {}},
 					{ "hover": {
 						"type": "image",
 						"texture": "textures/white",

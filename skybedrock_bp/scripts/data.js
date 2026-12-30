@@ -190,9 +190,9 @@ export const overworld_structures = [
 ]
 export const nether_structures = [
     {
-		id: 'nether_fortress', x: 75.5, y: 53, z: 142.5,
+		id: 'nether_fortress', x: 31.5, y: 75, z: 204.5,
 		structure: 'Nether Fortress',
-		place: {x: 64, y: 52, z: 112},
+		place: {x: 2, y: 52, z: 178},
 		dim: "minecraft:nether",
 	},
     { 

@@ -1020,6 +1020,12 @@
 		"$name": "('item.' + $id + '.name')",
 		"$prefix": "",
 		"$count": "1",
+		"$hover_control": [{"@assets.hovering_text": {
+			"$anchor": "right_middle",
+			"$offset": [-5, 0],
+			"$label_text": "($prefix + '%' + $name)",
+			"ignored": "($name = 'item.none.name')"
+		}}],
 		"controls": [
 			{ "texture_renderer": {
 				"type": "image",
@@ -1027,22 +1033,12 @@
 				"texture": "$texture",
 				"ignored": "($texture = 'textures/items/none')"
 			}},
-			{ "hover@assets.hovering_text": {
-				"$anchor": "right_middle",
-				"$offset": [-5, 0],
-				"$label_text": "($prefix + '%' + $name)",
-				"ignored": "($name = 'item.none.name')"
-			}},
-			{ "pressed@assets.hovering_text": {
-				"$anchor": "right_middle",
-				"$offset": [-5, 0],
-				"$label_text": "($prefix + '%' + $name)",
-				"ignored": "($name = 'item.none.name')"
-			}},
 			{ "stack_count@assets.stack_count_label": {
 				"$count": "$count",
 				"ignored": "($count = '1')"
-			}}
+			}},
+			{ "hover": { "type": "panel", "controls": "$hover_control" }},
+			{ "pressed": { "type": "panel", "controls": "$hover_control" }}
 		]
 	},
 	"block_renderer": {
@@ -1640,7 +1636,7 @@
 		}}],
 		"$name": "Blaze"
 	},
-	"pillager_captian@assets.entity_renderer": {
+	"pillager_captain@assets.entity_renderer": {
 		"$face": [
 			{ "head": {
 				"type": "panel",

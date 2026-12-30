@@ -16,7 +16,7 @@ import "./items/scraped_trial.js"
 import "./items/debug_stick.js"
 
 import "./world/archeology.js"
-import "./world/ore_mining.js"
+import "./world/fake_ores.js"
 import "./world/actionbar.js"
 import "./world/stats.js"
 import "./world/limited_vision.js"
@@ -31,3 +31,6 @@ import "./blocks/player_heads.js"
 import "./blocks/sculk_shrieker.js"
 
 import "./shutdown.js"
+
+const world_seed = '-1672001255'
+const fortress_seed = '8241437100282576165'

@@ -261,31 +261,6 @@
 	//}
 	
 	//how to play bindings {
-	"$overlay_on": [
-		{
-			"binding_type": "view",
-			"source_control_name": "overworld_islands",
-			"source_property_name": "#toggle_state",
-			"target_property_name": "#i1"
-		},
-		{
-			"binding_type": "view",
-			"source_control_name": "nether_islands",
-			"source_property_name": "#toggle_state",
-			"target_property_name": "#i2"
-		},
-		{
-			"binding_type": "view",
-			"source_control_name": "the_end_islands",
-			"source_property_name": "#toggle_state",
-			"target_property_name": "#i3"
-		},
-		{
-			"binding_type": "view",
-			"source_property_name": "(#i1 or #i2 or #i3)",
-			"target_property_name": "#visible"
-		}
-	],
 	
 	"$is_update_button": [
 		{

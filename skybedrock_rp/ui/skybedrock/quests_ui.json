@@ -191,8 +191,8 @@
 						"type": "image",
 						"size": [38, 32],
 						"offset": [4, 0],
-						"anchor_from": "middle_right",
-						"anchor_to": "middle_right",
+						"anchor_from": "right_middle",
+						"anchor_to": "right_middle",
 						"texture": "textures/ui/TabLeftFront",
 						"color": "$button_color",
 						"layer": "$button_layer",
@@ -208,8 +208,8 @@
 						"size": ["120%c", 32],
 						"min_size": [38, 32],
 						"offset": [4, 0],
-						"anchor_from": "middle_right",
-						"anchor_to": "middle_right",
+						"anchor_from": "right_middle",
+						"anchor_to": "right_middle",
 						"texture": "textures/ui/TabLeftFront",
 						"color": "$button_color",
 						"layer": "$button_layer",
@@ -229,8 +229,8 @@
 						"size": ["120%c", 32],
 						"min_size": [38, 32],
 						"offset": [4, 0],
-						"anchor_from": "middle_right",
-						"anchor_to": "middle_right",
+						"anchor_from": "right_middle",
+						"anchor_to": "right_middle",
 						"texture": "textures/ui/TabLeftFront",
 						"color": "$button_color",
 						"layer": "$button_layer",
@@ -1026,6 +1026,31 @@
 						]
 					}},
 					{ "hover": {
+						"type": "image",
+						"texture": "textures/ui/buttons/quest_button_default",
+						"size": [ "100%c + 16px", 24 ],
+						"color": [0.1, 0.1, 0.1],
+						"controls": [
+							{ "label": {
+								"type": "label",
+								"text": "#text",
+								"layer": 10,
+								"bindings": [
+									{
+										"binding_name": "#form_button_text",
+										"binding_type": "collection",
+										"binding_collection_name": "form_buttons"
+									},
+									{
+										"binding_type": "view",
+										"source_property_name": "(#form_button_text - '§action§')",
+										"target_property_name": "#text"
+									}
+								]
+							}}
+						]
+					}},
+					{ "pressed": {
 						"type": "image",
 						"texture": "textures/ui/buttons/quest_button_default",
 						"size": [ "100%c + 16px", 24 ],

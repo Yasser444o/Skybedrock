@@ -173,10 +173,10 @@
 							"$title": "Nether Gravel",
 							"$icon": "textures/blocks/nether_gravel",
 							"$collapse": "collapse_nether_gravel",
-							"$netherite_scrap": [{"i@assets.item_renderer":{
+							"$netherite_scrap": [{"@assets.item_renderer":{
 								"$id": "netherite_scrap"
 							}}],
-							"$nether_gravel": [{"b@assets.block_face_renderer": {
+							"$nether_gravel": [{"@assets.block_face_renderer": {
 								"$id": "nether_gravel",
 								"$name": "('tile.skybedrock_' + $id + '.name')"
 							}}],
@@ -203,7 +203,7 @@
 									"$size": ["100% - 2px", 36],
 									"$items": [
 										{ "i2@assets.bartering_table_entry": {
-											"$item": [{"i@assets.item_renderer": {
+											"$item": [{"@assets.item_renderer": {
 												"$id": "nether_gravel",
 												"$texture": "('textures/ui/blocks/' + $id)",
 												"$name": "tile.skybedrock_nether_gravel.name"
@@ -222,12 +222,12 @@
 								},
 								{
 									"gravel_crafting@how_to_play.crafting2x2_feature": {
-										"$input1": [{"b@assets.item_renderer": {
+										"$input1": [{"@assets.item_renderer": {
 											"$id": "nether_gravel",
 											"$texture": "('textures/ui/blocks/' + $id)",
 											"$name": "tile.skybedrock_nether_gravel.name"
 										}}],
-										"$output": [{"b@assets.gravel": {}}]
+										"$output": [{"@assets.gravel": {}}]
 									}
 								},
 								{ 
@@ -240,7 +240,7 @@
 										{ "block@assets.table_header": { "size": [42, "100%"], "$text": "Block" } },
 										{ "tool@assets.table_header": { "size": [38, "100%"], "$text": "Tool" } },
 										{ "loot@assets.table_header": { "size": [38, "100%"], "$text": "Loot" } },
-										{ "chnace@assets.table_header": { "size": [38, "100%"], "$text": "Count" } },
+										{ "chance@assets.table_header": { "size": [38, "100%"], "$text": "Count" } },
 										{ "duration@assets.table_header": { "size": [100, "100%"], "$text": "Chnace" } },
 										{ "note@assets.table_header": { "size": ["100% - 258px", "100%"], "$text": "" } },
 										{ "border@assets.table_border": {}}
@@ -248,12 +248,12 @@
 								}},
 								{ "gravel@how_to_play.mining_table_item": {
 									"$block": "$nether_gravel",
-									"$loot": [{"b@assets.gravel":{}}],
+									"$loot": [{"@assets.gravel":{}}],
 									"$duration": "80%%"  
 								}},
 								{ "golden_shovel@how_to_play.mining_table_item": {
 									"$block": "$nether_gravel",
-									"$tool": [{"b@assets.item_renderer":{
+									"$tool": [{"@assets.item_renderer":{
 										"$id": "golden_shovel",
 										"$texture": "textures/items/gold_shovel"
 									}}],
@@ -262,25 +262,25 @@
 								}},
 								{ "fortuneI@how_to_play.mining_table_item": {
 									"$block": "$nether_gravel",
-									"$tool": [{"b@assets.item_renderer":{
+									"$tool": [{"@assets.item_renderer":{
 										"$texture": "textures/ui/items/enchanced_shovel",
 										"$name": "enchantment.lootBonusDigger %enchantment.level.1"
 									}}],
 									"$loot": "$netherite_scrap",
 									"$duration": "6%%"  
 								}},
-								{ "fortuneI@how_to_play.mining_table_item": {
+								{ "fortuneII@how_to_play.mining_table_item": {
 									"$block": "$nether_gravel",
-									"$tool": [{"b@assets.item_renderer":{
+									"$tool": [{"@assets.item_renderer":{
 										"$texture": "textures/ui/items/enchanced_shovel",
 										"$name": "enchantment.lootBonusDigger %enchantment.level.2"
 									}}],
 									"$loot": "$netherite_scrap",
 									"$duration": "11%%"  
 								}},
-								{ "fortuneI@how_to_play.mining_table_item": {
+								{ "fortuneIII@how_to_play.mining_table_item": {
 									"$block": "$nether_gravel",
-									"$tool": [{"b@assets.item_renderer":{
+									"$tool": [{"@assets.item_renderer":{
 										"$texture": "textures/ui/items/enchanced_shovel",
 										"$name": "enchantment.lootBonusDigger %enchantment.level.3"
 									}}],
@@ -463,12 +463,12 @@
 														{ "use@assets.table_input_key": { "$key": ":_input_key.use:" }},
 														// copper ingot
 														{ "ingot@assets.table_box": { "controls": [
-															{ "i@assets.item_renderer": { "$id": "copper_ingot" }}
+															{ "@assets.item_renderer": { "$id": "copper_ingot" }}
 														]}},
 														{ "on@assets.table_instruction": { "$text": "on" }},
 														// lucy
 														{ "axolotl@assets.table_box": {
-															"controls": [{"i@assets.axolotl": {
+															"controls": [{"@assets.axolotl": {
 																"$type": "lucy",
 																"$name": "%item.axolotlColorLucy.name %entity.axolotl.name"
 															}}]
@@ -476,7 +476,7 @@
 														{ "for@assets.table_instruction": { "$text": "-->" }},
 														// raw copper
 														{ "raw_ore@assets.table_box": { "controls": [
-															{"i@assets.item_renderer": { "$id": "raw_copper" }}
+															{"@assets.item_renderer": { "$id": "raw_copper" }}
 														]}},
 														{ "end_filler@assets.table_filler": {}}
 													]
@@ -487,11 +487,11 @@
 														{ "start_filler@assets.table_filler": {}},
 														{ "use@assets.table_input_key": { "$key": ":_input_key.use:" }},
 														{ "ingot@assets.table_box": { "controls": [
-															{ "i@assets.item_renderer": { "$id": "iron_ingot" }}
+															{ "@assets.item_renderer": { "$id": "iron_ingot" }}
 														]}},
 														{ "on@assets.table_instruction": { "$text": "on" }},
 														{ "axolotl@assets.table_box": {
-															"controls": [{"i@assets.axolotl": {
+															"controls": [{"@assets.axolotl": {
 																"$type": "cyan",
 																"$name": "%item.axolotlColorCyan.name %entity.axolotl.name"
 															}}]
@@ -499,7 +499,7 @@
 														{ "for@assets.table_instruction": { "$text": "-->" }},
 
 														{ "raw_ore@assets.table_box": { "controls": [
-															{"i@assets.item_renderer": { "$id": "raw_iron" }}
+															{"@assets.item_renderer": { "$id": "raw_iron" }}
 														]}},
 														{ "end_filler@assets.table_filler": {}}
 													]
@@ -511,12 +511,12 @@
 														{ "use@assets.table_input_key": { "$key": ":_input_key.use:" }},
 														// gold ingot
 														{ "ingot@assets.table_box": { "controls": [
-															{ "i@assets.item_renderer": { "$id": "gold_ingot" }}
+															{ "@assets.item_renderer": { "$id": "gold_ingot" }}
 														]}},
 														{ "on@assets.table_instruction": { "$text": "on" }},
 														// gold
 														{ "axolotl@assets.table_box": {
-															"controls": [{"i@assets.axolotl": {
+															"controls": [{"@assets.axolotl": {
 																"$type": "gold",
 																"$name": "%item.axolotlColorGold.name %entity.axolotl.name"
 															}}]
@@ -524,7 +524,7 @@
 														{ "for@assets.table_instruction": { "$text": "-->" }},
 														// raw gold
 														{ "raw_ore@assets.table_box": { "controls": [
-															{"i@assets.item_renderer": { "$id": "raw_gold" }}
+															{"@assets.item_renderer": { "$id": "raw_gold" }}
 														]}},
 														{ "end_filler@assets.table_filler": {}}
 													]
@@ -536,12 +536,12 @@
 														{ "use@assets.table_input_key": { "$key": ":_input_key.use:" }},
 														// netherite scrap
 														{ "ingot@assets.table_box": { "controls": [
-															{ "i@assets.item_renderer": { "$id": "netherite_scrap" }}
+															{ "@assets.item_renderer": { "$id": "netherite_scrap" }}
 														]}},
 														{ "on@assets.table_instruction": { "$text": "on" }},
 														// wild
 														{ "axolotl@assets.table_box": {
-															"controls": [{"i@assets.axolotl": {
+															"controls": [{"@assets.axolotl": {
 																"$type": "wild",
 																"$name": "%item.axolotlColorWild.name %entity.axolotl.name"
 															}}]
@@ -549,7 +549,7 @@
 														{ "for@assets.table_instruction": { "$text": "-->" }},
 														// ancient debris
 														{ "raw_ore@assets.table_box": { "controls": [
-															{"i@assets.block_renderer": {
+															{"@assets.block_renderer": {
 																"$aux": "((-271) * 65536)",
 																"$id": "ancient_debris"
 															}}
@@ -569,15 +569,15 @@
 							"$title": "Fake Ores",
 							"$icon": "textures/blocks/redstone_ore",
 							"$collapse": "collapse_fake_ores",
-							"$stone_pickaxe": [{"b@assets.item_renderer": {
+							"$stone_pickaxe": [{"@assets.item_renderer": {
 								"$texture": "textures/items/stone_pickaxe",
 								"$name": "Stone Pickaxe or higher"
 							}}],
-							"$stone": [{"b@assets.block_renderer": {
+							"$stone": [{"@assets.block_renderer": {
 								"$aux": "((1) * 65536)",
 								"$name": "tile.stone.stone.name"
 							}}],
-							"$deepslate": [{"b@assets.block_renderer": {
+							"$deepslate": [{"@assets.block_renderer": {
 								"$aux": "((-378) * 65536)",
 								"$id": "deepslate"
 							}}],
@@ -593,7 +593,7 @@
 										"layer": -3,
 										"color": [0.3, 0.3, 0.3], 
 										"size": ["100%", 82],
-										"$book_name": "fakse_ore_recipes",
+										"$book_name": "fake_ore_recipes",
 										"controls": [
 											{
 												"copper_ore@assets.book_page": {
@@ -604,8 +604,8 @@
 														{
 															"copper_ore@how_to_play.crafting2x2_recipe": {
 																"$input1": "$stone",
-																"$input2": [{"i@assets.item_renderer": { "$id": "raw_copper" }}],
-																"$output": [{"b@assets.block_face_renderer": {
+																"$input2": [{"@assets.item_renderer": { "$id": "raw_copper" }}],
+																"$output": [{"@assets.block_face_renderer": {
 																	"$id": "copper_ore",
 																	"$location": "textures/ui/blocks/"
 																}}]
@@ -623,11 +623,11 @@
 														{
 															"lapis_lazuli_ore@how_to_play.crafting2x2_recipe": {
 																"$input1": "$stone",
-																"$input2": [{"i@assets.item_renderer": {
+																"$input2": [{"@assets.item_renderer": {
 																	"$texture": "textures/items/dye_powder_blue",
 																	"$name": "item.dye.blue.name"
 																}}],
-																"$output": [{"b@assets.block_face_renderer": {
+																"$output": [{"@assets.block_face_renderer": {
 																	"$id": "lapis_ore",
 																	"$texture": "textures/ui/blocks/"
 																}}]
@@ -645,11 +645,11 @@
 														{
 															"redstone_ore@how_to_play.crafting2x2_recipe": {
 																"$input1": "$stone",
-																"$input2": [{"i@assets.item_renderer": {
+																"$input2": [{"@assets.item_renderer": {
 																	"$id": "redstone_dust",
 																	"$name": "item.redstone.name"
 																}}],
-																"$output": [{"b@assets.item_renderer": {
+																"$output": [{"@assets.item_renderer": {
 																	"$id": "redstone_ore",
 																	"$location": "textures/ui/blocks/"
 																}}]
@@ -667,8 +667,8 @@
 														{
 															"deepslate_copper_ore@how_to_play.crafting2x2_recipe": {
 																"$input1": "$deepslate",
-																"$input2": [{"i@assets.item_renderer": { "$id": "raw_copper" }}],
-																"$output": [{"b@assets.deepslate_copper_ore": {}}]
+																"$input2": [{"@assets.item_renderer": { "$id": "raw_copper" }}],
+																"$output": [{"@assets.deepslate_copper_ore": {}}]
 															}
 														}
 													]
@@ -683,11 +683,11 @@
 														{
 															"deepslate_lapis_lazuli_ore@how_to_play.crafting2x2_recipe": {
 																"$input1": "$deepslate",
-																"$input2": [{"i@assets.item_renderer": {
+																"$input2": [{"@assets.item_renderer": {
 																	"$texture": "textures/items/dye_powder_blue",
 																	"$name": "item.dye.blue.name"
 																}}],
-																"$output": [{"b@assets.deepslate_lapis_lazuli_ore": {}}]
+																"$output": [{"@assets.deepslate_lapis_lazuli_ore": {}}]
 															}
 														}
 													]
@@ -702,11 +702,11 @@
 														{
 															"deepslate_redstone_ore@how_to_play.crafting2x2_recipe": {
 																"$input1": "$deepslate",
-																"$input2": [{"i@assets.item_renderer": {
+																"$input2": [{"@assets.item_renderer": {
 																	"$id": "redstone_dust",
 																	"$name": "item.redstone.name"
 																}}],
-																"$output": [{"b@assets.deepslate_redstone_ore": {}}]
+																"$output": [{"@assets.deepslate_redstone_ore": {}}]
 															}
 														}
 													]
@@ -720,12 +720,12 @@
 													"$page_content": [
 														{
 															"nether_gold_ore@how_to_play.crafting2x2_recipe": {
-																"$input1": [{"b@assets.block_renderer": {
+																"$input1": [{"@assets.block_renderer": {
 																	"$aux": "((87) * 65536)",
 																	"$id": "netherrack"
 																}}],
-																"$input2": [{"i@assets.item_renderer": { "$id": "raw_gold" }}],
-																"$output": [{"b@assets.block_face_renderer": {
+																"$input2": [{"@assets.item_renderer": { "$id": "raw_gold" }}],
+																"$output": [{"@assets.block_face_renderer": {
 																	"$id": "nether_gold_ore",
 																	"$location": "textures/ui/blocks/"
 																}}]
@@ -757,11 +757,11 @@
 													"$n_page": 2, "$next": "smelt_lapis_lazuli",
 													"$page_content": [
 														{ "smelt_copper@how_to_play.smelting_recipe": {
-															"$input": [{"b@assets.block_face_renderer": {
+															"$input": [{"@assets.block_face_renderer": {
 																"$id": "copper_ore",
 																"$location": "textures/ui/blocks/"
 															}}],
-															"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+															"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 														}}
 													]
 												}
@@ -773,11 +773,11 @@
 													"$n_page": 3, "$next": "smelt_redstone",
 													"$page_content": [
 														{ "smelt_lapis_lazuli@how_to_play.smelting_recipe": {
-															"$input": [{"b@assets.block_face_renderer": {
+															"$input": [{"@assets.block_face_renderer": {
 																"$id": "lapis_ore",
 																"$location": "textures/ui/blocks/"
 															}}],
-															"$output": [{"i@assets.item_renderer": {
+															"$output": [{"@assets.item_renderer": {
 																"$texture": "textures/items/dye_powder_blue",
 																"$name": "item.dye.blue.name"
 															}}]
@@ -792,11 +792,11 @@
 													"$n_page": 4, "$next": "smelt_deepslate_copper",
 													"$page_content": [
 														{ "smelt_redstone@how_to_play.smelting_recipe": {
-															"$input": [{"b@assets.block_face_renderer": {
+															"$input": [{"@assets.block_face_renderer": {
 																"$id": "redstone_ore",
 																"$texture": "textures/ui/blocks/"
 															}}],
-															"$output": [{"i@assets.item_renderer": {
+															"$output": [{"@assets.item_renderer": {
 																"$id": "redstone_dust",
 																"$name": "item.redstone.name"
 															}}]
@@ -811,8 +811,8 @@
 													"$n_page": 5, "$next": "smelt_deepslate_lapis_lazuli",
 													"$page_content": [
 														{ "smelt_deepslate_copper@how_to_play.smelting_recipe": {
-															"$input": [{"b@assets.deepslate_copper_ore":{}}],
-															"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+															"$input": [{"@assets.deepslate_copper_ore":{}}],
+															"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 														}}
 													]
 												}
@@ -824,8 +824,8 @@
 													"$n_page": 6, "$next": "smelt_deepslate_redstone",
 													"$page_content": [
 														{ "smelt_deepslate_lapis_lazuli@how_to_play.smelting_recipe": {
-															"$input": [{"b@assets.deepslate_lapis_lazuli_ore":{}}],
-															"$output": [{"i@assets.item_renderer": {
+															"$input": [{"@assets.deepslate_lapis_lazuli_ore":{}}],
+															"$output": [{"@assets.item_renderer": {
 																"$texture": "textures/items/dye_powder_blue",
 																"$name": "item.dye.blue.name"
 															}}]
@@ -840,8 +840,8 @@
 													"$n_page": 7, "$next": "smelt_nether_gold",
 													"$page_content": [
 														{ "smelt_deepslate_redstone@how_to_play.smelting_recipe": {
-															"$input": [{"b@assets.deepslate_redstone_ore":{}}],
-															"$output": [{"i@assets.item_renderer": {
+															"$input": [{"@assets.deepslate_redstone_ore":{}}],
+															"$output": [{"@assets.item_renderer": {
 																"$id": "redstone_dust",
 																"$name": "item.redstone.name"
 															}}]
@@ -856,11 +856,11 @@
 													"$n_page": 0, "$next": "smelt_copper",
 													"$page_content": [
 														{ "smelt_nether_gold@how_to_play.smelting_recipe": {
-															"$input": [{"b@assets.block_face_renderer": {
+															"$input": [{"@assets.block_face_renderer": {
 																"$id": "nether_gold_ore",
 																"$texture": "textures/ui/blocks/"
 															}}],
-															"$output": [{"i@assets.item_renderer": { "$id": "gold_ingot" }}]
+															"$output": [{"@assets.item_renderer": { "$id": "gold_ingot" }}]
 														}}
 													]
 												}
@@ -886,72 +886,72 @@
 									]
 								}},
 								{ "break_copper@how_to_play.mining_table_item": {
-									"$block": [{"b@assets.block_face_renderer": { "$id": "copper_ore" }}],
+									"$block": [{"@assets.block_face_renderer": { "$id": "copper_ore" }}],
 									"$tool": "$stone_pickaxe",
-									"$loot": [{"b@assets.item_renderer": { "$id": "raw_copper" }}]
+									"$loot": [{"@assets.item_renderer": { "$id": "raw_copper" }}]
 								}},
 								{ "break_lapis_lazuli@how_to_play.mining_table_item": {
-									"$block": [{"b@assets.block_face_renderer": { "$id": "lapis_ore" }}],
+									"$block": [{"@assets.block_face_renderer": { "$id": "lapis_ore" }}],
 									"$tool": "$stone_pickaxe",
-									"$loot": [{"b@assets.item_renderer": {
+									"$loot": [{"@assets.item_renderer": {
 										"$texture": "textures/items/dye_powder_blue",
 										"$name": "item.dye.blue.name"
 									}}]
 								}},
 								{ "break_redstone@how_to_play.mining_table_item": {
-									"$block": [{"b@assets.block_face_renderer": { "$id": "redstone_ore" }}],
-									"$tool": [{"b@assets.item_renderer": {
+									"$block": [{"@assets.block_face_renderer": { "$id": "redstone_ore" }}],
+									"$tool": [{"@assets.item_renderer": {
 										"$texture": "textures/items/iron_pickaxe",
 										"$name": "Iron Pickaxe or higher"
 									}}],
-									"$loot": [{"b@assets.item_renderer": {
+									"$loot": [{"@assets.item_renderer": {
 										"$id": "redstone_dust",
 										"$name": "item.redstone.name"
 									}}]
 								}},
 								{ "break_deepslate_copper@how_to_play.mining_table_item": {
-									"$block": [{"b@assets.block_face_renderer": {
+									"$block": [{"@assets.block_face_renderer": {
 										"$id": "deepslate_copper_ore",
 										"$location": "textures/blocks/deepslate/"
 									}}],
 									"$tool": "$stone_pickaxe",
-									"$loot": [{"b@assets.item_renderer": { "$id": "raw_copper" }}],
+									"$loot": [{"@assets.item_renderer": { "$id": "raw_copper" }}],
 									"$duration": "1.5\nseconds"
 								}},
 								{ "break_deepslate_lapis_lazuli@how_to_play.mining_table_item": {
-									"$block": [{"b@assets.block_face_renderer": {
+									"$block": [{"@assets.block_face_renderer": {
 										"$id": "deepslate_lapis_ore",
 										"$location": "textures/blocks/deepslate/"
 									}}],
 									"$tool": "$stone_pickaxe",
-									"$loot": [{"b@assets.item_renderer": {
+									"$loot": [{"@assets.item_renderer": {
 										"$texture": "textures/items/dye_powder_blue",
 										"$name": "item.dye.blue.name"
 									}}],
 									"$duration": "1.5\nseconds"
 								}},
 								{ "break_deepslate_redstone@how_to_play.mining_table_item": {
-									"$block": [{"b@assets.block_face_renderer": {
+									"$block": [{"@assets.block_face_renderer": {
 										"$id": "deepslate_redstone_ore",
 										"$location": "textures/blocks/deepslate/"
 									}}],
-									"$tool": [{"b@assets.item_renderer": {
+									"$tool": [{"@assets.item_renderer": {
 										"$texture": "textures/items/iron_pickaxe",
 										"$name": "Iron Pickaxe or higher"
 									}}],
-									"$loot": [{"b@assets.item_renderer": {
+									"$loot": [{"@assets.item_renderer": {
 										"$id": "redstone_dust",
 										"$name": "item.redstone.name"
 									}}],
 									"$duration": "1.5\nseconds"
 								}},
 								{ "break_nether_gold@how_to_play.mining_table_item": {
-									"$block": [{"b@assets.block_face_renderer": { "$id": "nether_gold_ore" }}],
-									"$tool": [{"b@assets.item_renderer": {
+									"$block": [{"@assets.block_face_renderer": { "$id": "nether_gold_ore" }}],
+									"$tool": [{"@assets.item_renderer": {
 										"$texture": "textures/items/wood_pickaxe",
 										"$name": "Wooden Pickaxe or higher"
 									}}],
-									"$loot": [{"b@assets.item_renderer": { "$id": "gold_nugget" }}],
+									"$loot": [{"@assets.item_renderer": { "$id": "gold_nugget" }}],
 									"$count": "9"
 								}},
 								{ "footer@assets.table_footer": {} }
@@ -980,38 +980,38 @@
 													"type": "stack_panel",
 													"size": ["100%", "100%c"],
 
-													"$emerald": [{"i@assets.item_renderer": { "$id": "emerald" }}],
-													"$coal": [{"i@assets.item_renderer": { "$id": "coal" }}],
-													"$gold_nugget": [{"i@assets.item_renderer": {
+													"$emerald": [{"@assets.item_renderer": { "$id": "emerald" }}],
+													"$coal": [{"@assets.item_renderer": { "$id": "coal" }}],
+													"$gold_nugget": [{"@assets.item_renderer": {
 														"$id": "gold_nugget"
 													}}],
-													"$wheat": [{"i@assets.item_renderer": {
+													"$wheat": [{"@assets.item_renderer": {
 														"$id": "wheat"
 													}}],
-													"$wooden_hoe": [{"i@assets.item_renderer": {
+													"$wooden_hoe": [{"@assets.item_renderer": {
 														"$id": "wooden_hoe",
 														"$texture": "textures/items/wood_hoe"
 													}}],
-													"$iron_axe": [{"i@assets.item_renderer": {
+													"$iron_axe": [{"@assets.item_renderer": {
 														"$id": "iron_axe"
 													}}],
-													"$any": [{"i@assets.item_renderer": {
+													"$any": [{"@assets.item_renderer": {
 														"$texture": "textures/ui/offline",
 														"$name": "Any"
 													}}],
-													"$terracotta": [{"i@assets.item_renderer": {
+													"$terracotta": [{"@assets.item_renderer": {
 														"$texture": "textures/blocks/hardened_clay",
 														"$name": "tile.hardened_clay.name"
 													}}],
-													"$emerald_block": [{"i@assets.item_renderer": {
+													"$emerald_block": [{"@assets.item_renderer": {
 														"$texture": "textures/blocks/emerald_block",
 														"$name": "tile.emerald_block.name"
 													}}],
-													"$gold_block": [{"i@assets.item_renderer": {
+													"$gold_block": [{"@assets.item_renderer": {
 														"$texture": "textures/blocks/gold_block",
 														"$name": "tile.gold_block.name"
 													}}],
-													"$coal_block": [{"i@assets.item_renderer": {
+													"$coal_block": [{"@assets.item_renderer": {
 														"$texture": "textures/blocks/coal_block",
 														"$name": "tile.coal_block.name"
 													}}],
@@ -1047,7 +1047,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/ui/structures/desert_pyramid",
 																				"$name": "maps.structure.desert_pyramid"
 																			}}]
@@ -1074,7 +1074,7 @@
 																		{ "diamond@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/blocks/diamond_block",
 																				"$name": "tile.diamond_block.name"
 																			}}]
@@ -1083,7 +1083,7 @@
 																		{ "tnt@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/blocks/wool_colored_red",
 																				"$name": "tile.wool.red.name"
 																			}}]
@@ -1096,7 +1096,7 @@
 																		{ "item@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/ui/items/pottery_sherd",
 																				"$name": "itemGroup.name.potterySherds §e\n  Archer\n  Miner\n  Prize\n  Skull"
 																			}}]
@@ -1169,7 +1169,7 @@
 																		{ "item@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$id": "diamond"
 																			}}]
 																		}},
@@ -1206,7 +1206,7 @@
 																		{ "item@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$id": "gunpowder"
 																			}}]
 																		}},
@@ -1243,7 +1243,7 @@
 																		{ "item@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.block_renderer": {
+																			"controls": [{"@assets.block_renderer": {
 																				"$aux":"((46) * 65536)",
 																				"$id": "tnt"
 																			}}]
@@ -1294,7 +1294,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/ui/structures/desert_well",
 																				"$name": "maps.structure.desert_well"
 																			}}]
@@ -1321,7 +1321,7 @@
 																		{ "petrified@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/blocks/planks_old",
 																				"$name": "tile.double_petrified_oak_slab.name"
 																			}}]
@@ -1334,7 +1334,7 @@
 																		{ "item@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/ui/items/pottery_sherd",
 																				"$name": "itemGroup.name.potterySherds §e\n  Arms Up\n  Brewer"
 																			}}]
@@ -1397,7 +1397,7 @@
 																		{ "item@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{ "i@assets.item_renderer": {
+																			"controls": [{ "@assets.item_renderer": {
 																				"$id": "brick"
 																			}}]
 																		}},
@@ -1429,7 +1429,7 @@
 																		{ "item@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$id": "stick"
 																			}}]
 																		}},
@@ -1461,7 +1461,7 @@
 																		{ "item@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$id": "suspicious_stew"
 																			}}]
 																		}},
@@ -1493,7 +1493,7 @@
 																		{ "item@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.block_renderer": {
+																			"controls": [{"@assets.block_renderer": {
 																				"$aux": "((-902) * 65536)",
 																				"$name": "tile.petrified_oak_slab"
 																			}}]
@@ -1539,7 +1539,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/ui/structures/warm_ocean_ruins",
 																				"$name": "maps.structure.warm_ocean_ruins"
 																			}}]
@@ -1578,7 +1578,7 @@
 																		{ "moss@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/blocks/moss_block",
 																				"$name": "tile.moss_block.name"
 																			}}]
@@ -1591,7 +1591,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/ui/items/pottery_sherd",
 																				"$name": "itemGroup.name.potterySherds §e\n  Angler\n  Shelter\n  Snort"
 																			}}]
@@ -1874,7 +1874,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$id": "sniffer_egg",
 																				"$name": "('tile.' + $id + '.name')"
 																			}}]
@@ -1930,7 +1930,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/ui/structures/cold_ocean_ruins",
 																				"$name": "maps.structure.cold_ocean_ruins"
 																			}}]
@@ -1969,7 +1969,7 @@
 																		{ "armor@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/blocks/copper_block",
 																				"$name": "tile.waxed_copper.name"
 																			}}]
@@ -1982,7 +1982,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$texture": "textures/ui/items/pottery_sherd",
 																				"$name": "itemGroup.name.potterySherds §e\n  Blade\n  Explorer\n  Mourner\n  Plenty"
 																			}}]
@@ -2265,7 +2265,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"$id": "copper_nautilus_armor",
 																				"$name": "itemGroup.name.nautilus_armor \n§6  Copper: 40%%\n §7 Iron: 30%%\n§e  Gold: 20%%\n§b  Diamond: 10%%",
 																				"$location": "textures/items/nautilus_armor/"
@@ -2322,7 +2322,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/ui/structures/trail_ruins",
 																				"$name": "maps.structure.trail_ruins"
@@ -2332,7 +2332,7 @@
 																		{ "default@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.85, 0.85, 0.85],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/ui/offline",
 																				"$name": "Any"
@@ -2342,7 +2342,7 @@
 																		{ "sherds@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/blocks/hardened_clay",
 																				"$name": "tile.hardened_clay.name"
@@ -2352,7 +2352,7 @@
 																		{ "emerald@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.85, 0.85, 0.85],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/blocks/emerald_block",
 																				"$name": "tile.emerald_block.name"
@@ -2362,7 +2362,7 @@
 																		{ "gold@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/blocks/gold_block",
 																				"$name": "tile.gold_block.name"
@@ -2372,7 +2372,7 @@
 																		{ "coal@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.85, 0.85, 0.85],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/blocks/coal_block",
 																				"$name": "tile.coal_block.name"
@@ -2382,7 +2382,7 @@
 																		{ "candles@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$name": "tile.honeycomb_block.name",
 																				"$texture": "textures/blocks/honeycomb"
@@ -2392,7 +2392,7 @@
 																		{ "deadbushes@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.85, 0.85, 0.85],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/blocks/log_oak",
 																				"$name": "tile.wood.oak.name"
@@ -2402,7 +2402,7 @@
 																		{ "clay@assets.table_box": {
 																			"size": ["fill", "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/blocks/clay",
 																				"$name": "tile.clay.name"
@@ -2416,7 +2416,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/ui/items/pottery_sherd",
 																				"$name": "itemGroup.name.potterySherds §e\n  Burn\n  Danger\n  Friend\n  Heart\n  Heartbreak\n  Howl\n  Sheaf"
@@ -2474,7 +2474,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "emerald"
 																			}}]
@@ -2531,7 +2531,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "gold_nugget"
 																			}}]
@@ -2588,7 +2588,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "coal"
 																			}}]
@@ -2645,7 +2645,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/blocks/deadbush",
 																				"$name": "tile.deadbush.name"
@@ -2703,7 +2703,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.block_renderer": {
+																			"controls": [{"@assets.block_renderer": {
 																				"size": [24, 24],
 																				"$aux":"((82) * 65536)",
 																				"$id": "clay"
@@ -2761,7 +2761,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/items/candles/candle",
 																				"$name": "itemGroup.name.candles \n§n  Brown\n§c  Red\n§2  Green\n§u  Purple"
@@ -2819,7 +2819,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/items/dye_powder_white_new",
 																				"$name": "itemGroup.name.dye \n§f  White\n§6  Orange\n§e  Yellow\n§b  Light Blue\n§9  Blue"
@@ -2877,7 +2877,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.block_renderer": {
+																			"controls": [{"@assets.block_renderer": {
 																				"size": [24, 24],
 																				"$aux": "((160) * 65536)",
 																				"$name": "itemGroup.name.glassPane \n§c  Red\n§e  Yellow\n§b  Light Blue\n§9  Blue\n§u  Purple\n§5  Magenta\n§d  Pink"
@@ -2935,7 +2935,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "brick"
 																			}}]
@@ -2992,7 +2992,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "wheat"
 																			}}]
@@ -3049,7 +3049,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "beetroot_seeds",
 																				"$texture": "textures/items/seeds_beetroot"
@@ -3107,7 +3107,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "wheat_seeds",
 																				"$texture": "textures/items/seeds_wheat"
@@ -3165,7 +3165,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "flower_pot"
 																			}}]
@@ -3222,7 +3222,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "lead"
 																			}}]
@@ -3279,7 +3279,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "string"
 																			}}]
@@ -3336,7 +3336,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "oak_hanging_sign"
 																			}}]
@@ -3393,7 +3393,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "spruce_hanging_sign"
 																			}}]
@@ -3450,7 +3450,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/items/music_disc_relic",
 																				"$name": "('§e%item.record.name\n§7%item.record_relic.desc')"
@@ -3508,7 +3508,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$texture": "textures/items/shaper_armor_trim_smithing_template",
 																				"$name": "§e%itemGroup.name.smithing_templates §7\n  Host\n  Raiser\n  Shaper\n  Wayfinder"
@@ -3566,7 +3566,7 @@
 																		{ "structure@assets.table_box": {
 																			"size": [60, "100%"],
 																			"color": [0.8, 0.8, 0.8],
-																			"controls": [{"i@assets.item_renderer": {
+																			"controls": [{"@assets.item_renderer": {
 																				"size": [24, 24],
 																				"$id": "wooden_hoe",
 																				"$texture": "textures/items/wood_hoe"
@@ -3703,7 +3703,7 @@
 							"$content": [
 								{ 
 									"usage@how_to_play.feature_element": {
-										"$text": "- You can use a Wolrd Map to view your waypoints.\n- You can use them on lodestones to add new waypoints.\n- You can click a waypoint to start locating it.\n- You can zoom in and out and toggle chunk borders.\n- You can modify a waypoint by clicking the lodestone again.\n- You can remove a waypoint by breaking the lodestone.",
+										"$text": "- You can use a World Map to view your waypoints.\n- You can use them on lodestones to add new waypoints.\n- You can click a waypoint to start locating it.\n- You can zoom in and out and toggle chunk borders.\n- You can modify a waypoint by clicking the lodestone again.\n- You can remove a waypoint by breaking the lodestone.",
 										"$image": "world_maps"
 									}
 								},
@@ -3712,20 +3712,20 @@
 										"$villager": "Cartographer",
 										"$level": "§iApprentice",
 										"$number": "2",
-										"$job": [{"i@assets.item_renderer": {
+										"$job": [{"@assets.item_renderer": {
 											"$texture": "textures/ui/villagers/cartographer",
 											"$name": "entity.villager.cartographer"
 										}}],
-										"$biome": [{"i@assets.item_renderer": {
+										"$biome": [{"@assets.item_renderer": {
 											"$texture": "textures/ui/villagers/plains",
 											"$name": "Biome: %biome.plains.name"
 										}}],
-										"$take1": [{"i@assets.item_renderer": { "$id": "emerald",  "$count": "8" }}],
-										"$take2": [{"i@assets.item_renderer": {
+										"$take1": [{"@assets.item_renderer": { "$id": "emerald",  "$count": "8" }}],
+										"$take2": [{"@assets.item_renderer": {
 											"$texture": "textures/items/compass_item",
 											"$id": "compass"
 										}}],
-										"$give": [{"i@assets.item_renderer":{
+										"$give": [{"@assets.item_renderer":{
 											"$id": "world_map",
 											"$name": "item.skybedrock_world_map"
 										}}],
@@ -3752,16 +3752,16 @@
 									"$villager": "Cartographer",
 										"$level": "§qExpert",
 										"$number": "2",
-										"$job": [{"i@assets.item_renderer": {
+										"$job": [{"@assets.item_renderer": {
 											"$texture": "textures/ui/villagers/cartographer",
 											"$name": "entity.villager.cartographer"
 										}}],
-										"$take1": [{"i@assets.item_renderer": { "$id": "emerald",  "$count": "14" }}],
-										"$take2": [{"i@assets.item_renderer": {
+										"$take1": [{"@assets.item_renderer": { "$id": "emerald",  "$count": "14" }}],
+										"$take2": [{"@assets.item_renderer": {
 											"$texture": "textures/items/compass_item",
 											"$id": "compass"
 										}}],
-										"$give": [{"i@assets.item_renderer":{
+										"$give": [{"@assets.item_renderer":{
 											"$id": "sky_treasure_map",
 											"$name": "item.skybedrock_sky_treasure_map"
 										}}],
@@ -3786,7 +3786,7 @@
 								},
 								{ "sky_treasure_loot@how_to_play.drops_table_item": {
 									"$size": ["100% - 2px", 360],
-									"$mob": [{ "e@assets.item_renderer": {
+									"$mob": [{ "@assets.item_renderer": {
 										"$texture": "textures/blocks/chest_front",
 										"$name": "Sky Treasure Chest",
 										"size": [24, 24]
@@ -3794,15 +3794,11 @@
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
 											"$content": [{"@assets.item_renderer": {
-												"$content": [{"i@assets.item_renderer": {
-													"$id": "heart_of_the_sea",
-													"$texture": "textures/items/heartofthesea_closed"
-												}}],
 												"$texture": "textures/items/heartofthesea_closed"
 											}}]
 										}},
 										{ "i2@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/fish_cooked",
 												"$name": "item.cooked_fish.name"
 											}}],
@@ -3848,14 +3844,14 @@
 											"$chance": "25%%"
 										}}
 									],
-									"$nothing": [{"i@assets.item_renderer": {
+									"$nothing": [{"@assets.item_renderer": {
 										"$texture": "textures/ui/elements/nothing",
 										"$name": "75% chance not to be selected."
 									}}],
 									"$notes": [
 										{ "n1@assets.table_cell": {"size": ["100%", 36], "$content": []}},
 										{ "n3@assets.table_cell": {"size": ["100%", 180], "$content": [
-											{"i@assets.item_renderer": {
+											{"@assets.item_renderer": {
 												"$texture": "textures/ui/elements/selected_number",
 												"$name": "6 items of this group are selected."
 											}}
@@ -3940,7 +3936,7 @@
 												"$mob": [{ "e@assets.end_phantom": {}}],
 												"$drops": [
 													{ "i1@assets.drops_table_entry": {
-														"$content": [{"i@assets.item_renderer": { "$id": "phantom_membrane" }}],
+														"$content": [{"@assets.item_renderer": { "$id": "phantom_membrane" }}],
 														"$quantity":"0-2"
 													}},
 													{ "i1@assets.drops_table_entry": {
@@ -3952,7 +3948,7 @@
 												"$notes": [
 													{ "n1@assets.table_cell": {"size": ["100%", 36], "$content": []}},
 													{ "n2@assets.table_cell": {"size": ["100%", 36], "$content": [
-														{ "i@assets.item_renderer": {
+														{ "@assets.item_renderer": {
 															"$texture": "textures/ui/elements/player_kill",
 															"$name": "If killed by a Player or a tamed Wolf."
 														}}
@@ -4005,28 +4001,28 @@
 														{ "start_filler@assets.table_filler": {}},
 														{ "use@assets.table_input_key": { "$key": ":_input_key.use:" }},
 														{ "item@assets.table_box": {
-															"controls": [{"i@assets.item_renderer": {
+															"controls": [{"@assets.item_renderer": {
 																"$texture": "textures/items/dye_powder_white",
 																"$name": "item.dye.white.name"
 															}}]
 														}},
 														{ "on@assets.table_instruction": { "$text": "on" }},
 														{ "block@assets.table_box": {
-															"controls": [{"i@assets.block_renderer": {
+															"controls": [{"@assets.block_renderer": {
 																"$aux": 131072,
 																"$name": "tile.grass.name"
 															}}]
 														}},
 														{ "in@assets.table_instruction": { "$text": "in" }},
 														{ "biome@assets.table_box": {
-															"controls": [{"i@assets.item_renderer": {
+															"controls": [{"@assets.item_renderer": {
 																"$texture": "textures/biomes/taiga",
 																"$name": "biome.taiga.name"
 															}}]
 														}},
 														{ "for@assets.table_instruction": { "$text": "-->" }},
 														{ "plant@assets.table_box": {
-															"controls": [{"i@assets.item_renderer": {
+															"controls": [{"@assets.item_renderer": {
 																"$texture": "textures/blocks/sweet_berry_bush_stage0",
 																"$name": "tile.sweet_berry_bush.name",
 																"offset": [0, -8]
@@ -4041,28 +4037,28 @@
 														{ "start_filler@assets.table_filler": {}},
 														{ "use@assets.table_input_key": { "$key": ":_input_key.use:" }},
 														{ "item@assets.table_box": {
-															"controls": [{"i@assets.item_renderer": {
+															"controls": [{"@assets.item_renderer": {
 																"$texture": "textures/items/dye_powder_white",
 																"$name": "item.dye.white.name"
 															}}]
 														}},
 														{ "on@assets.table_instruction": { "$text": "on" }},
 														{ "block@assets.table_box": {
-															"controls": [{"i@assets.block_renderer": {
+															"controls": [{"@assets.block_renderer": {
 																"$aux": 131072,
 																"$name": "tile.grass.name"
 															}}]
 														}},
 														{ "in@assets.table_instruction": { "$text": "in" }},
 														{ "biome@assets.table_box": {
-															"controls": [{"i@assets.item_renderer": {
+															"controls": [{"@assets.item_renderer": {
 																"$texture": "textures/biomes/cherry_grove",
 																"$name": "biome.cherry_grove.name"
 															}}]
 														}},
 														{ "for@assets.table_instruction": { "$text": "-->" }},
 														{ "plant@assets.table_box": {
-															"controls": [{"i@assets.item_renderer": {
+															"controls": [{"@assets.item_renderer": {
 																"$id": "pink_petals",
 																"$name": "('tile.' + $id + '.name')"
 															}}]
@@ -4076,28 +4072,28 @@
 														{ "start_filler@assets.table_filler": {}},
 														{ "use@assets.table_input_key": { "$key": ":_input_key.use:" }},
 														{ "item@assets.table_box": {
-															"controls": [{"i@assets.item_renderer": {
+															"controls": [{"@assets.item_renderer": {
 																"$texture": "textures/items/dye_powder_white",
 																"$name": "item.dye.white.name"
 															}}]
 														}},
 														{ "on@assets.table_instruction": { "$text": "on" }},
 														{ "block@assets.table_box": {
-															"controls": [{"i@assets.block_renderer": {
+															"controls": [{"@assets.block_renderer": {
 																"$aux": 131072,
 																"$name": "tile.grass.name"
 															}}]
 														}},
 														{ "in@assets.table_instruction": { "$text": "in" }},
 														{ "biome@assets.table_box": {
-															"controls": [{"i@assets.item_renderer": {
+															"controls": [{"@assets.item_renderer": {
 																"$texture": "textures/biomes/dappled_forest",
 																"$name": "biome.dappled_forest.name"
 															}}]
 														}},
 														{ "for@assets.table_instruction": { "$text": "-->" }},
 														{ "plant@assets.table_box": {
-															"controls": [{"i@assets.block_face_renderer": {
+															"controls": [{"@assets.block_face_renderer": {
 																"$id": "red_shrub"
 															}}]
 														}},
@@ -4110,21 +4106,21 @@
 														{ "start_filler@assets.table_filler": {}},
 														{ "use@assets.table_input_key": { "$key": ":_input_key.use:" }},
 														{ "item@assets.table_box": {
-															"controls": [{"i@assets.item_renderer": {
+															"controls": [{"@assets.item_renderer": {
 																"$texture": "textures/items/dye_powder_white",
 																"$name": "item.dye.white.name"
 															}}]
 														}},
 														{ "on@assets.table_instruction": { "$text": "on" }},
 														{ "block@assets.table_box": {
-															"controls": [{"i@assets.block_renderer": {
+															"controls": [{"@assets.block_renderer": {
 																"$aux": -15269888,
 																"$name": "tile.warped_nylium.name"
 															}}]
 														}},
 														{ "for@assets.table_instruction": { "$text": "-->" }},
 														{ "plant@assets.table_box": {
-															"controls": [{"i@assets.item_renderer": {
+															"controls": [{"@assets.item_renderer": {
 																"$texture": "textures/blocks/twisting_vines_base",
 																"$name": "tile.twisting_vines.name"
 															}}]
@@ -4152,11 +4148,11 @@
 											{
 												"spawner@how_to_play.crafting3x3_feature": {
 													"layer": 10,
-													"$I": [{"i@assets.item_renderer": {
+													"$I": [{"@assets.item_renderer": {
 														"$texture": "textures/items/chain",
 														"$name": "tile.iron_chain.name"
 													}}],
-													"$N": [{"i@assets.block_renderer": {
+													"$N": [{"@assets.block_renderer": {
 														"$aux": "((-270) * 65536)",
 														"$id": "netherite_block"
 													}}],
@@ -4165,7 +4161,7 @@
 													"$input4": "$I", "$input5": "$N", "$input6": "$I",
 													"$input7": "$I", "$input8": "$I", "$input9": "$I",
 
-													"$output": [{"i@assets.item_renderer": {
+													"$output": [{"@assets.item_renderer": {
 														"$texture": "textures/ui/blocks/empty_spawner",
 														"$name": "tile.yasser444_empty_spawner.name"
 													}}]
@@ -4230,8 +4226,8 @@
 																"$page_content": [
 																	{
 																		"recipe@how_to_play.mob_spawner_recipe": {
-																			"$mob": [{"i@assets.zombie": {}}],
-																			"$drop": [{"i@assets.item_renderer": { "$id": "rotten_flesh" }}],
+																			"$mob": [{"@assets.zombie": {}}],
+																			"$drop": [{"@assets.item_renderer": { "$id": "rotten_flesh" }}],
 																			"$dimension": "§3Overworld"
 																		}
 																	}
@@ -4246,8 +4242,8 @@
 																"$page_content": [
 																	{
 																		"recipe@how_to_play.mob_spawner_recipe": {
-																			"$mob": [{"i@assets.skeleton": {}}],
-																			"$drop": [{"i@assets.item_renderer": {"$id": "bone"}}],
+																			"$mob": [{"@assets.skeleton": {}}],
+																			"$drop": [{"@assets.item_renderer": {"$id": "bone"}}],
 																			"$dimension": "§3Overworld"
 																		}
 																	}
@@ -4262,8 +4258,8 @@
 																"$page_content": [
 																	{
 																		"recipe@how_to_play.mob_spawner_recipe": {
-																			"$mob": [{"i@assets.spider": {}}],
-																			"$drop": [{"i@assets.item_renderer": {"$id": "string"}}],
+																			"$mob": [{"@assets.spider": {}}],
+																			"$drop": [{"@assets.item_renderer": {"$id": "string"}}],
 																			"$dimension": "§3Overworld"
 																		}
 																	}
@@ -4278,8 +4274,8 @@
 																"$page_content": [
 																	{
 																		"recipe@how_to_play.mob_spawner_recipe": {
-																			"$mob": [{"i@assets.cave_spider": {}}],
-																			"$drop": [{"i@assets.item_renderer": {"$id": "spider_eye"}}],
+																			"$mob": [{"@assets.cave_spider": {}}],
+																			"$drop": [{"@assets.item_renderer": {"$id": "spider_eye"}}],
 																			"$dimension": "§3Overworld"
 																		}
 																	}
@@ -4294,8 +4290,8 @@
 																"$page_content": [
 																	{
 																		"recipe@how_to_play.mob_spawner_recipe": {
-																			"$mob": [{"i@assets.silverfish": {}}],
-																			"$drop": [{"i@assets.item_renderer": {
+																			"$mob": [{"@assets.silverfish": {}}],
+																			"$drop": [{"@assets.item_renderer": {
 																				"$texture": "textures/items/potion_bottle_infested",
 																				"$name": "potion.infested.name"
 																			}}],
@@ -4313,8 +4309,8 @@
 																"$page_content": [
 																	{
 																		"recipe@how_to_play.mob_spawner_recipe": {
-																			"$mob": [{"i@assets.blaze": {}}],
-																			"$drop": [{"i@assets.item_renderer": {"$id": "blaze_rod"}}],
+																			"$mob": [{"@assets.blaze": {}}],
+																			"$drop": [{"@assets.item_renderer": {"$id": "blaze_rod"}}],
 																			"$dimension": "§cThe Nether"
 																		}
 																	}
@@ -4329,8 +4325,8 @@
 																"$page_content": [
 																	{
 																		"recipe@how_to_play.mob_spawner_recipe": {
-																			"$mob": [{"i@assets.magma_cube": {}}],
-																			"$drop": [{"i@assets.item_renderer": {"$id": "magma_cream"}}],
+																			"$mob": [{"@assets.magma_cube": {}}],
+																			"$drop": [{"@assets.item_renderer": {"$id": "magma_cream"}}],
 																			"$dimension": "§cThe Nether"
 																		}
 																	}
@@ -4450,48 +4446,48 @@
 						"$icon": "textures/blocks/crafting_table_top"
 					}},
 					{ "copper_horse_armor@how_to_play.crafting3x3_feature": {
-						"$C": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}],
+						"$C": [{"@assets.item_renderer": { "$id": "copper_ingot" }}],
 
 						"$input1": "$C",                  "$input3": "$C",
 						"$input4": "$C", "$input5": "$C", "$input6": "$C",
 						"$input7": "$C",                  "$input9": "$C",
 
-						"$output": [{"i@assets.item_renderer":{
+						"$output": [{"@assets.item_renderer":{
 							"$id": "copper_horse_armor"
 						}}]
 					}},
 					{ "iron_horse_armor@how_to_play.crafting3x3_feature": {
-						"$I": [{"i@assets.item_renderer": { "$id": "iron_ingot" }}],
+						"$I": [{"@assets.item_renderer": { "$id": "iron_ingot" }}],
 
 						"$input1": "$I",                  "$input3": "$I",
 						"$input4": "$I", "$input5": "$I", "$input6": "$I",
 						"$input7": "$I",                  "$input9": "$I",
 
-						"$output": [{"i@assets.item_renderer":{
+						"$output": [{"@assets.item_renderer":{
 							"$id": "iron_horse_armor",
 							"$name": "item.horsearmoriron.name"
 						}}]
 					}},
 					{ "gold_horse_armor@how_to_play.crafting3x3_feature": {
-						"$G": [{"i@assets.item_renderer": { "$id": "gold_ingot" }}],
+						"$G": [{"@assets.item_renderer": { "$id": "gold_ingot" }}],
 
 						"$input1": "$G",                  "$input3": "$G",
 						"$input4": "$G", "$input5": "$G", "$input6": "$G",
 						"$input7": "$G",                  "$input9": "$G",
 
-						"$output": [{"i@assets.item_renderer":{
+						"$output": [{"@assets.item_renderer":{
 							"$texture": "textures/items/gold_horse_armor",
 							"$name": "item.horsearmorgold.name"
 						}}]
 					}},
 					{ "diamond_horse_armor@how_to_play.crafting3x3_feature": {
-						"$D": [{"i@assets.item_renderer": { "$id": "diamond" }}],
+						"$D": [{"@assets.item_renderer": { "$id": "diamond" }}],
 
 						"$input1": "$D",                  "$input3": "$D",
 						"$input4": "$D", "$input5": "$D", "$input6": "$D",
 						"$input7": "$D",                  "$input9": "$D",
 
-						"$output": [{"i@assets.item_renderer":{
+						"$output": [{"@assets.item_renderer":{
 							"$id": "diamond_horse_armor",
 							"$name": "item.horsearmordiamond.name"
 						}}]
@@ -4501,7 +4497,7 @@
 							"$id": "resin_clump",
 							"$name":"('tile.' + $id + '.name')"
 						}}],
-						"$S": [{"b@assets.block_renderer": {
+						"$S": [{"@assets.block_renderer": {
 							"$aux": "((12) * 65536)",
 							"$id": "sand"
 						}}],
@@ -4510,7 +4506,7 @@
 						"$input4": "$R", "$input5": "$S", "$input6": "$R",
 											"$input8": "$R",
 
-						"$output": [{"b@assets.block_renderer": {
+						"$output": [{"@assets.block_renderer": {
 							"$aux": "((12) * 65536 + 1)",
 							"$name": "tile.sand.red.name"
 						}}]
@@ -4520,7 +4516,7 @@
 							"$id": "redstone_dust",
 							"$name": "item.redstone.name"
 						}}],
-						"$S": [{"b@assets.block_renderer":{
+						"$S": [{"@assets.block_renderer":{
 							"$aux": "((-1092) * 65536)",
 							"$id": "sulfur"
 						}}],
@@ -4528,7 +4524,7 @@
 						"$input1": "$S", "$input2": "$R",
 						"$input4": "$R", "$input5": "$S",
 
-						"$output": [{"b@assets.block_renderer":{
+						"$output": [{"@assets.block_renderer":{
 							"$aux": "((-1109) * 65536)",
 							"$id": "cinnabar",
 							"$count": "2"
@@ -4539,11 +4535,11 @@
 						"color": [0.3, 0.3, 0.3], 
 						"size": ["100%", 82],
 						"$book_name": "vanilla_ore_recipes",
-						"$stone": [{"b@assets.block_renderer": {
+						"$stone": [{"@assets.block_renderer": {
 							"$aux": "((1) * 65536)",
 							"$name": "tile.stone.stone.name"
 						}}],
-						"$deepslate": [{"b@assets.block_renderer": {
+						"$deepslate": [{"@assets.block_renderer": {
 							"$aux": "((-378) * 65536)",
 							"$id": "deepslate"
 						}}],
@@ -4557,8 +4553,8 @@
 										{
 											"coal_ore@how_to_play.crafting2x2_recipe": {
 												"$input1": "$stone",
-												"$input2": [{"i@assets.item_renderer": { "$id": "coal" }}],
-												"$output": [{"b@assets.block_face_renderer": {
+												"$input2": [{"@assets.item_renderer": { "$id": "coal" }}],
+												"$output": [{"@assets.block_face_renderer": {
 													"$id": "coal_ore",
 													"$location": "textures/ui/blocks/"
 												}}]
@@ -4576,8 +4572,8 @@
 										{
 											"iron_ore@how_to_play.crafting2x2_recipe": {
 												"$input1": "$stone",
-												"$input2": [{"i@assets.item_renderer": { "$id": "raw_iron" }}],
-												"$output": [{"b@assets.block_face_renderer": {
+												"$input2": [{"@assets.item_renderer": { "$id": "raw_iron" }}],
+												"$output": [{"@assets.block_face_renderer": {
 													"$id": "iron_ore",
 													"$location": "textures/ui/blocks/"
 												}}]
@@ -4595,8 +4591,8 @@
 										{
 											"gold_ore@how_to_play.crafting2x2_recipe": {
 												"$input1": "$stone",
-												"$input2": [{"i@assets.item_renderer": { "$id": "raw_gold" }}],
-												"$output": [{"b@assets.block_face_renderer": {
+												"$input2": [{"@assets.item_renderer": { "$id": "raw_gold" }}],
+												"$output": [{"@assets.block_face_renderer": {
 													"$id": "gold_ore",
 													"$location": "textures/ui/blocks/"
 												}}]
@@ -4614,8 +4610,8 @@
 										{
 											"emerald_ore@how_to_play.crafting2x2_recipe": {
 												"$input1": "$stone",
-												"$input2": [{"i@assets.item_renderer": { "$id": "emerald" }}],
-												"$output": [{"b@assets.item_renderer": {
+												"$input2": [{"@assets.item_renderer": { "$id": "emerald" }}],
+												"$output": [{"@assets.item_renderer": {
 													"$id": "emerald_ore",
 													"$location": "textures/ui/blocks/"
 												}}]
@@ -4633,8 +4629,8 @@
 										{
 											"diamond_ore@how_to_play.crafting2x2_recipe": {
 												"$input1": "$stone",
-												"$input2": [{"i@assets.item_renderer": { "$id": "diamond" }}],
-												"$output": [{"b@assets.item_renderer": {
+												"$input2": [{"@assets.item_renderer": { "$id": "diamond" }}],
+												"$output": [{"@assets.item_renderer": {
 													"$id": "diamond_ore",
 													"$location": "textures/ui/blocks/"
 												}}]
@@ -4652,8 +4648,8 @@
 										{
 											"deepslate_coal_ore@how_to_play.crafting2x2_recipe": {
 												"$input1": "$deepslate",
-												"$input2": [{"i@assets.item_renderer": { "$id": "coal" }}],
-												"$output": [{"b@assets.deepslate_coal_ore": {}}]
+												"$input2": [{"@assets.item_renderer": { "$id": "coal" }}],
+												"$output": [{"@assets.deepslate_coal_ore": {}}]
 											}
 										}
 									]
@@ -4668,8 +4664,8 @@
 										{
 											"deepslate_iron_ore@how_to_play.crafting2x2_recipe": {
 												"$input1": "$deepslate",
-												"$input2": [{"i@assets.item_renderer": { "$id": "raw_iron" }}],
-												"$output": [{"b@assets.deepslate_iron_ore": {}}]
+												"$input2": [{"@assets.item_renderer": { "$id": "raw_iron" }}],
+												"$output": [{"@assets.deepslate_iron_ore": {}}]
 											}
 										}
 									]
@@ -4684,8 +4680,8 @@
 										{
 											"deepslate_gold_ore@how_to_play.crafting2x2_recipe": {
 												"$input1": "$deepslate",
-												"$input2": [{"i@assets.item_renderer": { "$id": "raw_gold" }}],
-												"$output": [{"b@assets.deepslate_gold_ore": {}}]
+												"$input2": [{"@assets.item_renderer": { "$id": "raw_gold" }}],
+												"$output": [{"@assets.deepslate_gold_ore": {}}]
 											}
 										}
 									]
@@ -4700,8 +4696,8 @@
 										{
 											"deepslate_emerald_ore@how_to_play.crafting2x2_recipe": {
 												"$input1": "$deepslate",
-												"$input2": [{"i@assets.item_renderer": { "$id": "emerald" }}],
-												"$output": [{"b@assets.deepslate_emerald_ore": {}}]
+												"$input2": [{"@assets.item_renderer": { "$id": "emerald" }}],
+												"$output": [{"@assets.deepslate_emerald_ore": {}}]
 											}
 										}
 									]
@@ -4716,8 +4712,8 @@
 										{
 											"deepslate_diamond_ore@how_to_play.crafting2x2_recipe": {
 												"$input1": "$deepslate",
-												"$input2": [{"i@assets.item_renderer": { "$id": "diamond" }}],
-												"$output": [{"b@assets.deepslate_diamond_ore": {}}]
+												"$input2": [{"@assets.item_renderer": { "$id": "diamond" }}],
+												"$output": [{"@assets.deepslate_diamond_ore": {}}]
 											}
 										}
 									]
@@ -4731,12 +4727,12 @@
 									"$page_content": [
 										{
 											"nether_quartz_ore@how_to_play.crafting2x2_recipe": {
-												"$input1": [{"b@assets.block_renderer": {
+												"$input1": [{"@assets.block_renderer": {
 													"$aux": "((87) * 65536)",
 													"$id": "netherrack"
 												}}],
-												"$input2": [{"i@assets.item_renderer": { "$id": "quartz" }}],
-												"$output": [{"b@assets.block_face_renderer": {
+												"$input2": [{"@assets.item_renderer": { "$id": "quartz" }}],
+												"$output": [{"@assets.block_face_renderer": {
 													"$id": "quartz_ore",
 													"$location": "textures/ui/blocks/"
 												}}]
@@ -4755,11 +4751,11 @@
 			{ "loot_tables_section@how_to_play_common.main_sections": {
 				"bindings": "$is_toggled",
 				"$toggle": "lootTables_button_toggle",
-				"$player_kill": [{ "i@assets.item_renderer": {
+				"$player_kill": [{ "@assets.item_renderer": {
 					"$texture": "textures/ui/elements/player_kill",
 					"$name": "If killed by a Player or a tamed Wolf."
 				}}],
-				"$bone": [{"i@assets.item_renderer": {"$id": "bone"}}],
+				"$bone": [{"@assets.item_renderer": {"$id": "bone"}}],
 				"controls": [
 					{
 						"mob_drops@assets.dropdown": {
@@ -4788,38 +4784,38 @@
 									"$mob": [{ "e@assets.husk": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": { "$id": "rotten_flesh" }}],
+											"$content": [{"@assets.item_renderer": { "$id": "rotten_flesh" }}],
 											"$quantity": "0-2"
 										}},
 										{ "i2@assets.drops_table_entry": {
-											"$content": [{"b@assets.block_renderer": {
+											"$content": [{"@assets.block_renderer": {
 												"$aux": "((12) * 65536)",
 												"$id": "sand"
 											}}],
 											"$quantity": "0-2"
 										}},
 										{ "i3@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": { "$id": "carrot" }}],
+											"$content": [{"@assets.item_renderer": { "$id": "carrot" }}],
 											"$chance": "0.83%%"
 										}},
 										{ "i4@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": { "$id": "potato" }}],
+											"$content": [{"@assets.item_renderer": { "$id": "potato" }}],
 											"$chance": "0.83%%"
 										}},
 										{ "i5@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": { "$id": "iron_ingot" }}],
+											"$content": [{"@assets.item_renderer": { "$id": "iron_ingot" }}],
 											"$chance": "0.83%%"
 										}}
 									],
 									"$notes": [
 										{ "n1@assets.table_cell": {"size": ["100%", 72], "$content": []}},
 										{ "n2@assets.table_cell": {"size": ["100%", 108], "$content": [
-											{"i@assets.item_renderer": {
+											{"@assets.item_renderer": {
 												"$texture": "textures/ui/elements/player_kill",
 												"$name": "If killed by a Player or a tamed Wolf.",
 												"anchor_to": "right_middle"
 											}},
-											{"i@assets.item_renderer": {
+											{"@assets.item_renderer": {
 												"$texture": "textures/ui/elements/selected_number",
 												"$name": "Only 1 item of this group is selected.",
 												"anchor_to": "left_middle"
@@ -4836,18 +4832,18 @@
 											"$quantity": "0-2"
 										}},
 										{ "i2@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": { "$id": "arrow" }}],
+											"$content": [{"@assets.item_renderer": { "$id": "arrow" }}],
 											"$quantity": "0-2"
 										}},
 										{ "i3@assets.drops_table_entry": {
-											"$content": [{"b@assets.block_renderer": {
+											"$content": [{"@assets.block_renderer": {
 												"$aux": "((12) * 65536)",
 												"$id": "sand"
 											}}],
 											"$quantity": "0-2"
 										}},
 										{ "i4@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": { 
+											"$content": [{"@assets.item_renderer": { 
 												"$texture": "textures/items/tipped_arrow_weakness",
 												"$name": "tipped_arrow.effect.weakness"
 											}}],
@@ -4868,14 +4864,14 @@
 											"$quantity": "0-2"
 										}},
 										{ "i2@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": { 
+											"$content": [{"@assets.item_renderer": { 
 												"$texture": "textures/items/tipped_arrow_slow",
 												"$name": "tipped_arrow.effect.moveSlowdown"
 											}}],
 											"$quantity": "0-2"
 										}},
 										{ "i2@assets.drops_table_entry": {
-											"$content": [{"i@assets.block_renderer": {
+											"$content": [{"@assets.block_renderer": {
 												"$aux": "((-333) * 65536)",
 												"$id": "tuff"
 											}}],
@@ -4895,14 +4891,14 @@
 											"$quantity": "0-2"
 										}},
 										{ "i2@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/tipped_arrow_poison",
 												"$name": "tipped_arrow.effect.poison"
 											}}],
 											"$quantity": "0-2"
 										}},
 										{ "i2@assets.drops_table_entry": {
-											"$content": [{"i@assets.block_renderer": {
+											"$content": [{"@assets.block_renderer": {
 												"$aux": "((-326) * 65536)",
 												"$id": "calcite"
 											}}],
@@ -4918,7 +4914,7 @@
 									"$mob": [{ "e@assets.guardian": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": { "$id": "prismarine_shard" }}],
+											"$content": [{"@assets.item_renderer": { "$id": "prismarine_shard" }}],
 											"$quantity": "0-2"
 										}},
 										{ "i2@assets.drops_table_entry": {
@@ -4926,39 +4922,39 @@
 											"$chance": "40%%"
 										}},
 										{ "i3@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/fish_raw",
 												"$name": "item.fish.name"
 											}}],
 											"$chance": "40%%"
 										}},
 										{ "i4@assets.drops_table_entry": {
-											"$content": [{"i@assets.wet_sponge": {}}],
+											"$content": [{"@assets.wet_sponge": {}}],
 											"$chance": "2.5%%"
 										}},
 										{ "i5@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/fish_raw",
 												"$name": "item.fish.name"
 											}}],
 											"$chance": "2.5%%"
 										}},
 										{ "i6@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/fish_salmon_raw",
 												"$id": "salmon"
 											}}],
 											"$chance": "2.5%%"
 										}},
 										{ "i7@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/fish_pufferfish_raw",
 												"$id": "pufferfish"
 											}}],
 											"$chance": "2.5%%"
 										}},
 										{ "i8@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/fish_clownfish_raw",
 												"$name": "item.clownfish.name"
 											}}],
@@ -4968,12 +4964,12 @@
 									"$notes": [
 										{ "n1@assets.table_cell": {"size": ["100%", 36], "$content": []}},
 										{ "n2@assets.table_cell": {"size": ["100%", 72], "$content": [
-											{"i@assets.item_renderer": {
+											{"@assets.item_renderer": {
 												"$texture": "textures/ui/elements/selected_number",
 												"$name": "Only 1 item of this group is selected.",
 												"anchor_to": "right_middle"
 											}},
-											{"i@assets.item_renderer": {
+											{"@assets.item_renderer": {
 												"$texture": "textures/ui/elements/nothing",
 												"$name": "20% Chance to drop neither.",
 												"anchor_to": "left_middle"
@@ -4981,12 +4977,12 @@
 										]}},
 										{ "n3@assets.table_cell": {"size": ["100%", 36], "$content": "$player_kill"}},
 										{ "n4@assets.table_cell": {"size": ["100%", 144], "$content": [
-											{"i@assets.item_renderer": {
+											{"@assets.item_renderer": {
 												"$texture": "textures/ui/elements/player_kill",
 												"$name": "If killed by a Player or a tamed Wolf.",
 												"anchor_to": "right_middle"
 											}},
-											{"i@assets.item_renderer": {
+											{"@assets.item_renderer": {
 												"$texture": "textures/ui/elements/selected_number",
 												"$name": "Only 1 item of this group is selected.",
 												"anchor_to": "left_middle"
@@ -4998,12 +4994,12 @@
 									"$mob": [{ "e@assets.piglin": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
-											"$content": [{"i@assets.pigstep": {}}]
+											"$content": [{"@assets.pigstep": {}}]
 										}}
 									],
 									"$notes": [
 										{ "n1@assets.table_cell": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/ui/elements/hoglin_kill",
 												"$name": "If killed by a Hoglin."
 											}}]
@@ -5014,7 +5010,7 @@
 									"$mob": [{ "e@assets.piglin_brute": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
-											"$content": [{"i@assets.gilded_blackstone": {}}],
+											"$content": [{"@assets.gilded_blackstone": {}}],
 											"$quantity":"2-9"
 										}}
 									]
@@ -5024,11 +5020,11 @@
 									"$mob": [{ "e@assets.creeper": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": { "$id": "gunpowder" }}],
+											"$content": [{"@assets.item_renderer": { "$id": "gunpowder" }}],
 											"$quantity": "0-2"
 										}},
 										{ "i2@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/music_disc_bounce",
 												"$name": "('§e%item.record.name\n§7%item.record_bounce.desc')"
 											}}],
@@ -5057,17 +5053,17 @@
 									"$mob": [{ "e@assets.charged_creeper": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {"$id": "gunpowder"}}],
+											"$content": [{"@assets.item_renderer": {"$id": "gunpowder"}}],
 											"$quantity": "0-2"
 										}},
 										{ "i2@assets.drops_table_entry": {
-											"$content": [{"i@assets.otherside": {}}]
+											"$content": [{"@assets.otherside": {}}]
 										}}
 									],
 									"$notes": [
 										{ "n1@assets.table_cell": {"size": ["100%", 36], "$content": []}},
 										{ "n2@assets.table_cell": {"size": ["100%", 36], "$content": [
-											{"i@assets.item_renderer": {
+											{"@assets.item_renderer": {
 												"$texture": "textures/ui/elements/skeleton_kill",
 												"$name": "If killed by a Skeleton,\nStray, Parched, or Bogged."
 											}}
@@ -5079,16 +5075,16 @@
 									"$size": ["100% - 2px", 108],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
-											"$content": [{"i@assets.sculk_catalyst": {}}],
+											"$content": [{"@assets.sculk_catalyst": {}}],
 											"$item": ""
 										}},
 										{ "i2@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": { "$id": "echo_shard" }}],
+											"$content": [{"@assets.item_renderer": { "$id": "echo_shard" }}],
 											"$quantity": "0-2",
 											"$chance": "50%%"
 										}},
 										{ "i3@assets.drops_table_entry": {
-											"$content": [{"i@assets.disc5_fragment": {}}],
+											"$content": [{"@assets.disc5_fragment": {}}],
 											"$quantity": "0-2",
 											"$chance": "50%%"
 										}}
@@ -5097,12 +5093,12 @@
 										{ "n1@assets.table_cell": {"size": ["100%", 36], "$content": []}},
 										{ "n2@assets.table_cell": {"size": ["100%", 72],
 											"$content": [
-												{"i@assets.item_renderer": {
+												{"@assets.item_renderer": {
 													"$texture": "textures/ui/elements/player_kill",
 													"$name": "If killed by a Player or a tamed Wolf.",
 													"anchor_to": "right_middle"
 												}},
-												{"i@assets.item_renderer": {
+												{"@assets.item_renderer": {
 													"$texture": "textures/ui/elements/selected_number",
 													"$name": "Only 1 item of this group is selected.",
 													"anchor_to": "left_middle"
@@ -5115,7 +5111,7 @@
 									"$mob": [{ "e@assets.ender_dragon": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$id": "head_dragon",
 												"$location": "textures/ui/items/",
 												"$name": "item.skull.dragon.name",
@@ -5272,7 +5268,7 @@
 												{ "items": { "type": "stack_panel", "size": "$entry_size", "controls": [
 													{ "helmet": { "type": "stack_panel", "orientation": "horizontal", "size": ["100%", 36], "controls": [
 														{ "item@assets.table_cell": { "size": "$slot_size",
-															"$content": [{"icon@assets.item_renderer": { "$id": "copper_helmet" }}]
+															"$content": [{"@assets.item_renderer": { "$id": "copper_helmet" }}]
 														}},
 														{ "chance@assets.table_cell": { "size": "$slot_size",
 															"$text": "75%%"
@@ -5280,7 +5276,7 @@
 													]}},
 													{ "chestplate": { "type": "stack_panel", "orientation": "horizontal", "size": ["100%", 36], "controls": [
 														{ "item@assets.table_cell": { "size": "$slot_size",
-															"$content": [{"icon@assets.item_renderer": { "$id": "copper_chestplate" }}]
+															"$content": [{"@assets.item_renderer": { "$id": "copper_chestplate" }}]
 														}},
 														{ "chance@assets.table_cell": { "size": "$slot_size",
 															"$text": "75%%"
@@ -5319,7 +5315,7 @@
 									"$size": ["100% - 2px", 36],
 									"$items": [
 										{ "i2@assets.bartering_table_entry": {
-											"$item": [{"i@assets.snout_pattern": {}}],
+											"$item": [{"@assets.snout_pattern": {}}],
 											"$chance": "0.21%%"
 										}}
 									]
@@ -5357,7 +5353,7 @@
 									}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
-											"$content": [{ "i@assets.item_renderer": {
+											"$content": [{ "@assets.item_renderer": {
 												"$id": "netherite_upgrade_smithing_template",
 												"$prefix": "§e"
 											}}]
@@ -5398,51 +5394,51 @@
 									}}],
 									"$drops": [
 										{ "i2@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}],
+											"$content": [{"@assets.item_renderer": { "$id": "copper_ingot" }}],
 											"$quantity": "24-32",
 											"$chance": "16.67%%"
 										}},
 										{ "i1@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$id": "cooked_chicken",
 												"$texture": "textures/items/chicken_cooked"
 											}}],
 											"$chance": "11.11%%"
 										}},
 										{ "i3@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/potion_bottle_moveSpeed",
 												"$name": "potion.moveSpeed.name"
 											}}],
 											"$chance": "5.55%%"
 										}},
 										{ "i4@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/potion_bottle_damageBoost",
 												"$name": "potion.damageBoost.name"
 											}}],
 											"$chance": "5.55%%"
 										}},
 										{ "i5@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$id": "guster_pottery_sherd",
 												"$prefix": "§e"
 											}}],
 											"$chance": "5.55%%"
 										}},
 										{ "i6@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$id": "scrape_pottery_sherd",
 												"$prefix": "§e"
 											}}],
 											"$chance": "5.55%%"
 										}},
 										{ "i8@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": { "$id": "trial_key" }}],
+											"$content": [{"@assets.item_renderer": { "$id": "trial_key" }}],
 											"$chance": "45%%"
 										}},
 										{ "i9@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/music_disc_creator_music_box",
 												"$name": "('§e%item.record.name\n§7%item.record_creator_music_box.desc')"
 											}}],
@@ -5458,7 +5454,7 @@
 									}}],
 									"$drops": [
 										{ "i2@assets.drops_table_entry": {
-											"$content": [{"i@assets.block_renderer": {
+											"$content": [{"@assets.block_renderer": {
 												"$aux": "((-343) * 65536)",
 												"$id": "oxidized_coppers"
 											}}],
@@ -5466,7 +5462,7 @@
 											"$chance": "15%%"
 										}},
 										{ "i1@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$id": "steak",
 												"$texture": "textures/items/beef_cooked"
 											}}],
@@ -5474,7 +5470,7 @@
 											"$chance": "10%%"
 										}},
 										{ "i10@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$id": "golden_carrot",
 												"$texture": "textures/items/carrot_golden"
 											}}],
@@ -5482,25 +5478,25 @@
 											"$chance": "10%%"
 										}},
 										{ "i3@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/potion_bottle_regeneration",
 												"$name": "potion.regeneration.name"
 											}}],
 											"$chance": "5%%"
 										}},
 										{ "i4@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/potion_bottle_damageBoost",
 												"$name": "potion.damageBoost.name"
 											}}],
 											"$chance": "5%%"
 										}},
 										{ "i5@assets.drops_table_entry": {
-											"$content": [{"i@assets.flow_sherd": {}}],
+											"$content": [{"@assets.flow_sherd": {}}],
 											"$chance": "5%%"
 										}},
 										{ "i8@assets.drops_table_entry": {
-											"$content": [{"i@assets.item_renderer": {"$id": "ominous_trial_key"}}],
+											"$content": [{"@assets.item_renderer": {"$id": "ominous_trial_key"}}],
 											"$chance": "50%%"
 										}}
 									]
@@ -5515,8 +5511,8 @@
 							"$icon": "textures/items/torchflower_seeds",
 							"$collapse": "collapse_sniffing",
 
-							"$torchflower_seeds": [{"i@assets.item_renderer": { "$id": "torchflower_seeds" }}],
-							"$pitcher_pod": [{"i@assets.item_renderer": { "$id": "pitcher_pod" }}],
+							"$torchflower_seeds": [{"@assets.item_renderer": { "$id": "torchflower_seeds" }}],
+							"$pitcher_pod": [{"@assets.item_renderer": { "$id": "pitcher_pod" }}],
 
 							"$content": [
 								{ "sniffer_table_header": { "size": ["100% - 2px", 28], "type": "stack_panel", "orientation": "horizontal",
@@ -5530,7 +5526,7 @@
 								}},
 								{ "taiga_sniffer@how_to_play.sniffer_table_item": {
 									"$size": ["100% - 2px", 108],
-									"$biome": [{"i@assets.item_renderer": {
+									"$biome": [{"@assets.item_renderer": {
 										"$texture": "textures/biomes/taiga",
 										"$name": "Taiga"
 									}}],
@@ -5544,7 +5540,7 @@
 											"$chance": "35%%"
 										}},
 										{ "i1@assets.sniffing_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/blocks/double_plant_fern_carried",
 												"$name": "tile.double_plant.fern.name"
 											}}],
@@ -5554,7 +5550,7 @@
 								}},
 								{ "savanna_sniffer@how_to_play.sniffer_table_item": {
 									"$size": ["100% - 2px", 108],
-									"$biome": [{"i@assets.item_renderer":{
+									"$biome": [{"@assets.item_renderer":{
 										"$texture": "textures/biomes/savanna",
 										"$name": "Savanna"
 									}}],
@@ -5568,7 +5564,7 @@
 											"$chance": "35%%"
 										}},
 										{ "i1@assets.sniffing_table_entry": {
-											"$content": [{"i@assets.item_renderer": {
+											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/blocks/double_plant_grass_carried",
 												"$name": "tile.double_plant.grass.name"
 											}}],
@@ -5578,7 +5574,7 @@
 								}},
 								{ "ice_spikes_sniffer@how_to_play.sniffer_table_item": {
 									"$size": ["100% - 2px", 108],
-									"$biome": [{"i@assets.item_renderer": {
+									"$biome": [{"@assets.item_renderer": {
 										"$texture": "textures/biomes/ice_spikes",
 										"$name": "Ice Spikes"
 									}}],
@@ -5602,7 +5598,7 @@
 								}},
 								{ "flower_forest_sniffer@how_to_play.sniffer_table_item": {
 									"$size": ["100% - 2px", 108],
-									"$biome": [{"i@assets.item_renderer": {
+									"$biome": [{"@assets.item_renderer": {
 										"$texture": "textures/biomes/flower_forest",
 										"$name": "Flower Forest"
 									}}],
@@ -5626,7 +5622,7 @@
 								}},
 								{ "lush_caves_sniffer@how_to_play.sniffer_table_item": {
 									"$size": ["100% - 2px", 108],
-									"$biome": [{"i@assets.item_renderer": {
+									"$biome": [{"@assets.item_renderer": {
 										"$texture": "textures/biomes/lush_caves",
 										"$name": "Lush Caves"
 									}}],
@@ -5640,7 +5636,7 @@
 											"$chance": "10%%"
 										}},
 										{ "i1@assets.sniffing_table_entry": {
-											"$content": [{"i@assets.block_renderer": {
+											"$content": [{"@assets.block_renderer": {
 												"$aux": "((-336) * 65536)",
 												"$name": "tile.small_dripleaf_block.name"
 											}}],
@@ -5651,24 +5647,24 @@
 								}},
 								{ "crimson_forest_sniffer@how_to_play.sniffer_table_item": {
 									"$size": ["100% - 2px", 36],
-									"$biome": [{"i@assets.item_renderer": {
+									"$biome": [{"@assets.item_renderer": {
 										"$texture": "textures/biomes/crimson_forest",
 										"$name": "Crimson Forest"
 									}}],
 									"$items": [{ "i1@assets.sniffing_table_entry": {
-										"$content": [{"i@assets.item_renderer": { "$id": "nether_wart" }}]
+										"$content": [{"@assets.item_renderer": { "$id": "nether_wart" }}]
 									}}],
 									"$note": "From Crimson Nylium"
 								}},
 								{ "the_end_sniffer@how_to_play.sniffer_table_item": {
 									"$size": ["100% - 2px", 36],
-									"$biome": [{"i@assets.item_renderer": {
+									"$biome": [{"@assets.item_renderer": {
 										"$texture": "textures/biomes/the_end",
 										"$name": "The End"
 									}}],
 									"$items": [
 										{ "i1@assets.sniffing_table_entry": {
-											"$content": [{"i@assets.block_renderer": {
+											"$content": [{"@assets.block_renderer": {
 												"$aux": "((200) * 65536)",
 												"$id": "chorus_flower"
 											}}]
@@ -5698,25 +5694,25 @@
 												{ "sea_luck": { "size": ["100%", 36], "type": "stack_panel", "orientation": "horizontal",
 													"controls": [
 														{"fishing_rod@assets.table_header": { "size": ["25%", "100%"],
-															"$content": [{"i@assets.item_renderer": {
+															"$content": [{"@assets.item_renderer": {
 																"$texture": "textures/items/fishing_rod_uncast",
 																"$id": "fishing_rod"
 															}}]
 														}},
 														{"luck_1@assets.table_header": { "size": ["25%", "100%"],
-															"$content": [{"i@assets.item_renderer": {
+															"$content": [{"@assets.item_renderer": {
 																"$texture": "textures/ui/items/enchanted_fishing_rod",
 																"$name": "§b%item.fishing_rod.name\n§7%enchantment.lootBonusFishing %enchantment.level.1"
 															}}]
 														}},
 														{"luck_2@assets.table_header": { "size": ["25%", "100%"],
-															"$content": [{"i@assets.item_renderer": {
+															"$content": [{"@assets.item_renderer": {
 																"$texture": "textures/ui/items/enchanted_fishing_rod",
 																"$name": "§b%item.fishing_rod.name\n§7%enchantment.lootBonusFishing %enchantment.level.2"
 															}}]
 														}},
 														{"luck_3@assets.table_header": { "size": ["25%", "100%"],
-															"$content": [{"i@assets.item_renderer": {
+															"$content": [{"@assets.item_renderer": {
 																"$texture": "textures/ui/items/enchanted_fishing_rod",
 																"$name": "§b%item.fishing_rod.name\n§7%enchantment.lootBonusFishing %enchantment.level.3"
 															}}]
@@ -5730,7 +5726,7 @@
 									]
 								}},
 								{ "glow_lichen@how_to_play.fishing_table_item": {
-									"$item": [{"i@assets.block_face_renderer": { "$id": "glow_lichen" }}],
+									"$item": [{"@assets.block_face_renderer": { "$id": "glow_lichen" }}],
 									"$chance": "§21.21%%",
 									"$one": "0.98%%",
 									"$two": "0.74%%",
@@ -5738,7 +5734,7 @@
 									"$note": "In Dripstone Caves"
 								}},
 								{ "swift_sneak@how_to_play.fishing_table_item": {
-									"$item": [{"i@assets.item_renderer":{
+									"$item": [{"@assets.item_renderer":{
 										"$texture": "textures/ui/items/enchanted_book",
 										"$name": "§e%item.enchanted_book.name\n§7%enchantment.swift_sneak %enchantment.level.1 - %enchantment.level.3"
 									}}],
@@ -5749,7 +5745,7 @@
 									"$note": "In Deep Dark"
 								}},
 								{ "lily_pad@how_to_play.fishing_table_item": {
-									"$item": [{"i@assets.item_renderer": {
+									"$item": [{"@assets.item_renderer": {
 										"$texture": "textures/blocks/carried_waterlily",
 										"$name": "tile.waterlily.name"
 									}}],
@@ -5768,11 +5764,11 @@
 			{ "addons_section@how_to_play_common.main_sections": {
 				"bindings": "$is_toggled",
 				"$toggle": "optional_addons_button_toggle",
-				"$player_kill": [{ "i@assets.item_renderer": {
+				"$player_kill": [{ "@assets.item_renderer": {
 					"$texture": "textures/ui/elements/player_kill",
 					"$name": "If killed by a Player or a tamed Wolf."
 				}}],
-				"$bone": [{"i@assets.item_renderer": {"$id": "bone"}}],
+				"$bone": [{"@assets.item_renderer": {"$id": "bone"}}],
 				"controls": [
 					{ "qol@assets.header": {
 						"$title": "Quality of Life Addons",
@@ -5789,35 +5785,35 @@
 							"$mob": [{ "e@assets.zombie": {}}],
 							"$drops": [
 								{ "i1@assets.drops_table_entry": {
-									"$content": [{"i@assets.item_renderer": { "$id": "rotten_flesh" }}],
+									"$content": [{"@assets.item_renderer": { "$id": "rotten_flesh" }}],
 									"$quantity": "0-2"
 								}},
 								{ "i2@assets.drops_table_entry": {
-									"$content": [{"i@assets.gravel": {}}],
+									"$content": [{"@assets.gravel": {}}],
 									"$quantity": "0-2"
 								}},
 								{ "i3@assets.drops_table_entry": {
-									"$content": [{"i@assets.item_renderer": { "$id": "carrot" }}],
+									"$content": [{"@assets.item_renderer": { "$id": "carrot" }}],
 									"$chance": "0.83%%"
 								}},
 								{ "i4@assets.drops_table_entry": {
-									"$content": [{"i@assets.item_renderer": { "$id": "potato" }}],
+									"$content": [{"@assets.item_renderer": { "$id": "potato" }}],
 									"$chance": "0.83%%"
 								}},
 								{ "i5@assets.drops_table_entry": {
-									"$content": [{"i@assets.item_renderer": { "$id": "iron_ingot" }}],
+									"$content": [{"@assets.item_renderer": { "$id": "iron_ingot" }}],
 									"$chance": "0.83%%"
 								}}
 							],
 							"$notes": [
 								{ "n1@assets.table_cell": {"size": ["100%", 72], "$content": []}},
 								{ "n3@assets.table_cell": {"size": ["100%", 108], "$content": [
-									{"i@assets.item_renderer": {
+									{"@assets.item_renderer": {
 										"$texture": "textures/ui/elements/player_kill",
 										"$name": "If killed by a Player or a tamed Wolf.",
 										"anchor_to": "right_middle"
 									}},
-									{"i@assets.item_renderer": {
+									{"@assets.item_renderer": {
 										"$texture": "textures/ui/elements/selected_number",
 										"$name": "Only 1 item of this group is selected.",
 										"anchor_to": "left_middle"
@@ -5836,34 +5832,34 @@
 						"$mob": [{ "e@assets.husk": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": { "$id": "rotten_flesh" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "rotten_flesh" }}],
 								"$quantity": "0-2"
 							}},
 							{ "i2@assets.drops_table_entry": {
-								"$content": [{"b@assets.block_renderer": {
+								"$content": [{"@assets.block_renderer": {
 									"$aux": "((12) * 65536)",
 									"$id": "sand"
 								}}],
 								"$quantity": "2-4"
 							}},
 							{ "i4@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": { "$id": "potato" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "potato" }}],
 								"$chance": "1.25%%"
 							}},
 							{ "i5@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": { "$id": "iron_ingot" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "iron_ingot" }}],
 								"$chance": "1.25%%"
 							}}
 						],
 						"$notes": [
 							{ "n1@assets.table_cell": {"size": ["100%", 72], "$content": []}},
 							{ "n2@assets.table_cell": {"size": ["100%", 72], "$content": [
-								{"i@assets.item_renderer": {
+								{"@assets.item_renderer": {
 									"$texture": "textures/ui/elements/player_kill",
 									"$name": "If killed by a Player or a tamed Wolf.",
 									"anchor_to": "right_middle"
 								}},
-								{"i@assets.item_renderer": {
+								{"@assets.item_renderer": {
 									"$texture": "textures/ui/elements/selected_number",
 									"$name": "Only 1 item of this group is selected.",
 									"anchor_to": "left_middle"
@@ -5881,11 +5877,11 @@
 						"$mob": [{ "e@assets.drowned": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": { "$id": "rotten_flesh" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "rotten_flesh" }}],
 								"$quantity": "0-2"
 							}},
 							{ "i2@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "copper_ingot" }}],
 								"$chance": "22%%"
 							}}
 						],
@@ -5908,122 +5904,122 @@
 								"$name": "copper_sword",
 								"$p_page": 10, "$prev": "copper_boots",
 								"$n_page": 2, "$next": "copper_pickaxe",
-								"$page_content": [{"i@how_to_play.smelting_recipe": {
-									"$input": [{"i@assets.item_renderer":{
+								"$page_content": [{"@how_to_play.smelting_recipe": {
+									"$input": [{"@assets.item_renderer":{
 										"$id": "copper_sword"
 									}}],
-									"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+									"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 								}}]
 							}},
 							{ "copper_pickaxe@assets.book_page": {
 								"$name": "copper_pickaxe",
 								"$p_page": 0, "$prev": "copper_sword",
 								"$n_page": 3, "$next": "copper_axe",
-								"$page_content": [{"i@how_to_play.smelting_recipe": {
-									"$input": [{"i@assets.item_renderer":{
+								"$page_content": [{"@how_to_play.smelting_recipe": {
+									"$input": [{"@assets.item_renderer":{
 										"$id": "copper_pickaxe"
 									}}],
-									"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+									"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 								}}]
 							}},
 							{ "copper_axe@assets.book_page": {
 								"$name": "copper_axe",
 								"$p_page": 2, "$prev": "copper_pickaxe",
 								"$n_page": 4, "$next": "copper_shovel",
-								"$page_content": [{"i@how_to_play.smelting_recipe": {
-									"$input": [{"i@assets.item_renderer":{
+								"$page_content": [{"@how_to_play.smelting_recipe": {
+									"$input": [{"@assets.item_renderer":{
 										"$id": "copper_axe"
 									}}],
-									"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+									"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 								}}]
 							}},
 							{ "copper_shovel@assets.book_page": {
 								"$name": "copper_shovel",
 								"$p_page": 3, "$prev": "copper_axe",
 								"$n_page": 5, "$next": "copper_hoe",
-								"$page_content": [{"i@how_to_play.smelting_recipe": {
-									"$input": [{"i@assets.item_renderer":{
+								"$page_content": [{"@how_to_play.smelting_recipe": {
+									"$input": [{"@assets.item_renderer":{
 										"$id": "copper_shovel"
 									}}],
-									"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+									"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 								}}]
 							}},
 							{ "copper_hoe@assets.book_page": {
 								"$name": "copper_hoe",
 								"$p_page": 4, "$prev": "copper_shovel",
 								"$n_page": 6, "$next": "copper_spear",
-								"$page_content": [{"i@how_to_play.smelting_recipe": {
-									"$input": [{"i@assets.item_renderer":{
+								"$page_content": [{"@how_to_play.smelting_recipe": {
+									"$input": [{"@assets.item_renderer":{
 										"$id": "copper_hoe"
 									}}],
-									"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+									"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 								}}]
 							}},
 							{ "copper_spear@assets.book_page": {
 								"$name": "copper_spear",
 								"$p_page": 5, "$prev": "copper_hoe",
 								"$n_page": 7, "$next": "copper_helmet",
-								"$page_content": [{"i@how_to_play.smelting_recipe": {
-									"$input": [{"i@assets.item_renderer":{
+								"$page_content": [{"@how_to_play.smelting_recipe": {
+									"$input": [{"@assets.item_renderer":{
 										"$texture":"('textures/items/spear/' + $id)",
 										"$id": "copper_spear"
 									}}],
-									"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+									"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 								}}]
 							}},
 							{ "copper_helmet@assets.book_page": {
 								"$name": "copper_helmet",
 								"$p_page": 6, "$prev": "copper_spear",
 								"$n_page": 8, "$next": "copper_chestplate",
-								"$page_content": [{"i@how_to_play.smelting_recipe": {
-									"$input": [{"i@assets.item_renderer":{
+								"$page_content": [{"@how_to_play.smelting_recipe": {
+									"$input": [{"@assets.item_renderer":{
 										"$id": "copper_helmet"
 									}}],
-									"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+									"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 								}}]
 							}},
 							{ "copper_chestplate@assets.book_page": {
 								"$name": "copper_chestplate",
 								"$p_page": 7, "$prev": "copper_helmet",
 								"$n_page": 9, "$next": "copper_leggings",
-								"$page_content": [{"i@how_to_play.smelting_recipe": {
-									"$input": [{"i@assets.item_renderer":{
+								"$page_content": [{"@how_to_play.smelting_recipe": {
+									"$input": [{"@assets.item_renderer":{
 										"$id": "copper_chestplate"
 									}}],
-									"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+									"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 								}}]
 							}},
 							{ "copper_leggings@assets.book_page": {
 								"$name": "copper_leggings",
 								"$p_page": 8, "$prev": "copper_chestplate",
 								"$n_page": 10, "$next": "copper_boots",
-								"$page_content": [{"i@how_to_play.smelting_recipe": {
-									"$input": [{"i@assets.item_renderer":{
+								"$page_content": [{"@how_to_play.smelting_recipe": {
+									"$input": [{"@assets.item_renderer":{
 										"$id": "copper_leggings"
 									}}],
-									"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+									"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 								}}]
 							}},
 							{ "copper_boots@assets.book_page": {
 								"$name": "copper_boots",
 								"$p_page": 9, "$prev": "copper_leggings",
 								"$n_page": 0, "$next": "copper_sword",
-								"$page_content": [{"i@how_to_play.smelting_recipe": {
-									"$input": [{"i@assets.item_renderer":{
+								"$page_content": [{"@how_to_play.smelting_recipe": {
+									"$input": [{"@assets.item_renderer":{
 										"$id": "copper_boots"
 									}}],
-									"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+									"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 								}}]
 							}}
 						]
 					}},
 					{ "creator_music_box@how_to_play.feature": {
-						"$content": [{"o@how_to_play.smelting_recipe": {
-							"$input": [{"i@assets.item_renderer": {
+						"$content": [{"@how_to_play.smelting_recipe": {
+							"$input": [{"@assets.item_renderer": {
 								"$texture": "textures/items/music_disc_creator_music_box",
 								"$name": "('§e%item.record.name\n§7%item.record_creator_music_box.desc')"
 							}}],
-							"$output": [{"i@assets.item_renderer": { "$id": "copper_ingot" }}]
+							"$output": [{"@assets.item_renderer": { "$id": "copper_ingot" }}]
 						}}]
 					}},
 					{ "gold@assets.text_box": {
@@ -6034,29 +6030,29 @@
 						"$mob": [{ "e@assets.zombie_piglin": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": { "$id": "rotten_flesh" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "rotten_flesh" }}],
 								"$quantity": "0-2"
 							}},
 							{ "i2@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": { "$id": "gold_nugget" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "gold_nugget" }}],
 								"$quantity": "0-3"
 							}},
 							{ "i3@assets.drops_table_entry": {
-								"$content": [{"i@assets.block_renderer": {
+								"$content": [{"@assets.block_renderer": {
 									"$aux": "((87) * 65536)",
 									"$id": "netherrack"
 								}}],
 								"$quantity": "0-2"
 							}},
 							{ "i4@assets.drops_table_entry": {
-								"$content": [{"i@item_renderer": { "$id": "gold_ingot" }}],
+								"$content": [{"@item_renderer": { "$id": "gold_ingot" }}],
 								"$chance": "2.5%%"
 							}}
 						],
 						"$notes": [
 							{ "n1@assets.table_cell": {"size": ["100%", 72], "$content": []}},
 							{ "n3@assets.table_cell": {"size": ["100%", 36], "$content": [
-								{"i@assets.item_renderer": {
+								{"@assets.item_renderer": {
 									"$texture": "textures/ui/elements/in_nether",
 									"$name": "If Spawned in the Nether.",
 									"anchor_to": "right_middle"
@@ -6079,18 +6075,18 @@
 								"$quantity": "0-2"
 							}},
 							{ "i2@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": { "$id": "arrow" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "arrow" }}],
 								"$quantity": "0-2"
 							}},
 							{ "i3@assets.drops_table_entry": {
-								"$content": [{"i@assets.soul_sand": {}}],
+								"$content": [{"@assets.soul_sand": {}}],
 								"$quantity": "0-2"
 							}}
 						],
 						"$notes": [
 							{ "n1@assets.table_cell": {"size": ["100%", 72], "$content": []}},
 							{ "n2@assets.table_cell": {"size": ["100%", 36], "$content": [
-								{"i@assets.item_renderer": {
+								{"@assets.item_renderer": {
 									"$texture": "textures/ui/elements/soulsand_valley",
 									"$name": "If Spawned in the Soul Sand Valley"
 								}}
@@ -6111,11 +6107,11 @@
 								"$quantity": "0-1"
 							}},
 							{ "i2@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": {"$id": "gunpowder"}}],
+								"$content": [{"@assets.item_renderer": {"$id": "gunpowder"}}],
 								"$quantity": "0-2"
 							}},
 							{ "i3@assets.drops_table_entry": {
-								"$content": [{"i@assets.soul_soil": {}}],
+								"$content": [{"@assets.soul_soil": {}}],
 								"$quantity": "0-2"
 							}}
 						],
@@ -6133,11 +6129,11 @@
 						"$mob": [{ "e@assets.magma_cube": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": {"$id": "magma_cream"}}],
+								"$content": [{"@assets.item_renderer": {"$id": "magma_cream"}}],
 								"$quantity":"0-1"
 							}},
 							{ "i1@assets.drops_table_entry": {
-								"$content": [{"i@assets.blackstone": {}}],
+								"$content": [{"@assets.blackstone": {}}],
 								"$quantity":"0-2"
 							}}
 						],
@@ -6159,11 +6155,11 @@
 								"$quantity": "0-2"
 							}},
 							{ "i2@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": { "$id": "coal" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "coal" }}],
 								"$quantity": "0-3"
 							}},
 							{ "i4@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": {
+								"$content": [{"@assets.item_renderer": {
 									"$texture": "textures/ui/items/head_wither_skeleton",
 									"$name": "item.skull.wither.name",
 									"$prefix": "§e"
@@ -6186,18 +6182,18 @@
 						"$mob": [{ "e@assets.cave_spider": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": { "$id": "string" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "string" }}],
 								"$quantity": "0-2"
 							}},
 							{ "i2@assets.drops_table_entry": {
-								"$content": [{"b@assets.block_renderer":{
+								"$content": [{"@assets.block_renderer":{
 									"$aux": "((-1109) * 65536)",
 									"$id": "cinnabar"
 								}}],
 								"$quantity": "0-2"
 							}},
 							{ "i4@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": { "$id": "spider_eye" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "spider_eye" }}],
 								"$quantity": "0-1"
 							}}
 						],
@@ -6216,11 +6212,11 @@
 						"$mob": [{ "e@assets.blaze": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": {"$id": "blaze_rod"}}],
+								"$content": [{"@assets.item_renderer": {"$id": "blaze_rod"}}],
 								"$quantity":"0-1"
 							}},
 							{ "i1@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": { "$id": "quartz" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "quartz" }}],
 								"$quantity":"0-1"
 							}}
 						],
@@ -6241,39 +6237,39 @@
 						"$mob": [{ "e@assets.witch": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": {
+								"$content": [{"@assets.item_renderer": {
 									"$id": "redstone_dust",
 									"$name": "item.redstone.name"
 								}}],
 								"$quantity": "4-8"
 							}},
 							{ "i2@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": {"$id": "glowstone_dust"}}],
+								"$content": [{"@assets.item_renderer": {"$id": "glowstone_dust"}}],
 								"$quantity": "0-6",
 								"$chance": "14.3%%"
 							}},
 							{ "i3@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": {"$id": "gunpowder"}}],
+								"$content": [{"@assets.item_renderer": {"$id": "gunpowder"}}],
 								"$quantity": "0-2",
 								"$chance": "14.3%%"
 							}},
 							{ "i4@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": {"$id": "sugar"}}],
+								"$content": [{"@assets.item_renderer": {"$id": "sugar"}}],
 								"$quantity": "0-2",
 								"$chance": "14.3%%"
 							}},
 							{ "i5@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": {"$id": "spider_eye"}}],
+								"$content": [{"@assets.item_renderer": {"$id": "spider_eye"}}],
 								"$quantity": "0-2",
 								"$chance": "14.3%%"
 							}},
 							{ "i6@assets.drops_table_entry": {
-								"$content": [{"i@assets.glass_bottle": {}}],
+								"$content": [{"@assets.glass_bottle": {}}],
 								"$quantity": "0-2",
 								"$chance": "14.3%%"
 							}},
 							{ "i7@assets.drops_table_entry": {
-								"$content": [{"i@assets.item_renderer": {"$id": "stick"}}],
+								"$content": [{"@assets.item_renderer": {"$id": "stick"}}],
 								"$quantity": "0-2",
 								"$chance": "28.5%%"
 							}}
@@ -6281,7 +6277,7 @@
 						"$notes": [
 							{ "n1@assets.table_cell": {"size": ["100%", 36], "$content": []}},
 							{ "n2@assets.table_cell": {"size": ["100%", 216], "$content": [
-								{"i@assets.item_renderer": {
+								{"@assets.item_renderer": {
 									"$texture": "textures/ui/elements/selected_number",
 									"$name": "1 to 3 items of this group are selected."
 								}}
@@ -6297,14 +6293,14 @@
 						"glass2@how_to_play.trading_feature": {
 						"$villager": "Librarian",
 							"$level": "§pJourneyman",
-							"$take1": [{"i@assets.item_renderer": { "$id": "emerald" }}],
-							"$give": [{"i@assets.block_renderer": {
+							"$take1": [{"@assets.item_renderer": { "$id": "emerald" }}],
+							"$give": [{"@assets.block_renderer": {
 								"$aux": "((20) * 65536)",
 								"$id": "glass",
 								"$count": "6"
 							}}],
 							"$details": "* Probability: 50%%\n* Number of Trades: 16",
-							"$job": [{"i@assets.item_renderer": {
+							"$job": [{"@assets.item_renderer": {
 								"$texture": "textures/ui/villagers/librarian",
 								"$name": "entity.villager.librarian"
 							}}]
@@ -6319,14 +6315,14 @@
 						"sandstone@how_to_play.trading_feature": {
 							"$villager": "Desert Mason",
 							"$level": "§pJourneyman",
-							"$take1": [{"i@assets.item_renderer": { "$id": "emerald" }}],
-							"$give": [{"i@assets.sandstone":{"$count": "4"}}],
+							"$take1": [{"@assets.item_renderer": { "$id": "emerald" }}],
+							"$give": [{"@assets.sandstone":{"$count": "4"}}],
 							"$details": "* Probability: 20%%\n* Number of Trades: 16",
-							"$job": [{"i@assets.item_renderer": {
+							"$job": [{"@assets.item_renderer": {
 								"$texture": "textures/ui/villagers/mason",
 								"$name": "entity.villager.mason"
 							}}],
-							"$biome": [{"i@assets.item_renderer": {
+							"$biome": [{"@assets.item_renderer": {
 								"$texture": "textures/ui/villagers/desert",
 								"$name": "Biome: %biome.desert.name"
 							}}]
@@ -6336,14 +6332,14 @@
 						"red_sandstone@how_to_play.trading_feature": {
 							"$villager": "Savanna Mason",
 							"$level": "§pJourneyman",
-							"$take1": [{"i@assets.item_renderer": { "$id": "emerald" }}],
-							"$give": [{"i@assets.red_sandstone":{"$count": "4"}}],
+							"$take1": [{"@assets.item_renderer": { "$id": "emerald" }}],
+							"$give": [{"@assets.red_sandstone":{"$count": "4"}}],
 							"$details": "* Probability: 20%%\n* Number of Trades: 16",
-							"$job": [{"i@assets.item_renderer": {
+							"$job": [{"@assets.item_renderer": {
 								"$texture": "textures/ui/villagers/mason",
 								"$name": "entity.villager.mason"
 							}}],
-							"$biome": [{"i@assets.item_renderer": {
+							"$biome": [{"@assets.item_renderer": {
 								"$texture": "textures/ui/villagers/savanna",
 								"$name": "Biome: %biome.savanna.name"
 							}}]
@@ -6353,12 +6349,12 @@
 						"terracotta2@how_to_play.trading_feature": {
 							"$villager": "Mason",
 							"$level": "§qExpert",
-							"$job": [{"i@assets.item_renderer": {
+							"$job": [{"@assets.item_renderer": {
 								"$texture": "textures/ui/villagers/mason",
 								"$name": "entity.villager.mason"
 							}}],
-							"$take1": [{"i@assets.item_renderer": { "$id": "emerald" }}],
-							"$give": [{"i@assets.any_terracotta":{"$count": "4"}}],
+							"$take1": [{"@assets.item_renderer": { "$id": "emerald" }}],
+							"$give": [{"@assets.any_terracotta":{"$count": "4"}}],
 							"$details": "* Probability: 400%% (this trade occurs 4 times)\n* Number of Trades: 16"
 						}
 					},
@@ -6366,12 +6362,12 @@
 						"quartz1@how_to_play.trading_feature": {
 							"$villager": "Mason",
 							"$level": "§sMaster",
-							"$job": [{"i@assets.item_renderer": {
+							"$job": [{"@assets.item_renderer": {
 								"$texture": "textures/ui/villagers/mason",
 								"$name": "entity.villager.mason"
 							}}],
-							"$take1": [{"i@assets.item_renderer": { "$id": "emerald", "$count": "4"}}],
-							"$give": [{"i@assets.block_renderer": {
+							"$take1": [{"@assets.item_renderer": { "$id": "emerald", "$count": "4"}}],
+							"$give": [{"@assets.block_renderer": {
 								"$aux": "((155) * 65536)",
 								"$id": "quartz_block",
 								"$count": "4"
@@ -6383,18 +6379,18 @@
 						"deepslate@how_to_play.trading_feature": {
 							"$villager": "Mason",
 							"$level": "§sMaster",
-							"$job": [{"i@assets.item_renderer": {
+							"$job": [{"@assets.item_renderer": {
 								"$texture": "textures/ui/villagers/mason",
 								"$name": "entity.villager.mason"
 							}}],
 							"$number": "2",
-							"$take1": [{"i@assets.block_renderer": {
+							"$take1": [{"@assets.block_renderer": {
 								"$aux": "((-378) * 65536)",
 								"$id": "deepslate",
 								"$count": "10"
 							}}],
-							"$take2": [{"i@assets.item_renderer": { "$id": "emerald" }}],
-							"$give": [{"i@assets.block_renderer":{
+							"$take2": [{"@assets.item_renderer": { "$id": "emerald" }}],
+							"$give": [{"@assets.block_renderer":{
 								"$aux": "((-379) * 65536)",
 								"$id": "cobbled_deepslate",
 								"$count": "10"
@@ -6410,12 +6406,12 @@
 					{
 						"redstone2@how_to_play.trading_feature": {
 						"$villager": "Cleric",
-							"$job": [{"i@assets.item_renderer": {
+							"$job": [{"@assets.item_renderer": {
 								"$texture": "textures/ui/villagers/cleric",
 								"$name": "entity.villager.cleric"
 							}}],
-							"$take1": [{"i@assets.item_renderer": { "$id": "emerald" }}],
-							"$give": [{"i@assets.item_renderer": {
+							"$take1": [{"@assets.item_renderer": { "$id": "emerald" }}],
+							"$give": [{"@assets.item_renderer": {
 								"$id": "redstone_dust",
 								"$name": "item.redstone.name",
 								"$count": "4"
@@ -6427,12 +6423,12 @@
 						"lapis@how_to_play.trading_feature": {
 						"$villager": "Cleric",
 							"$level": "§hApprentice",
-							"$job": [{"i@assets.item_renderer": {
+							"$job": [{"@assets.item_renderer": {
 								"$texture": "textures/ui/villagers/cleric",
 								"$name": "entity.villager.cleric"
 							}}],
-							"$take1": [{"i@assets.item_renderer": { "$id": "emerald" }}],
-							"$give": [{"i@assets.item_renderer": {
+							"$take1": [{"@assets.item_renderer": { "$id": "emerald" }}],
+							"$give": [{"@assets.item_renderer": {
 								"$texture": "textures/items/dye_powder_blue",
 								"$name": "item.dye.blue.name",
 								"$count": "5"
@@ -6458,13 +6454,13 @@
 					},
 					{
 						"granite2@how_to_play.crafting2x2_feature": {
-							"$input1": [{"b@.block_renderer": {
+							"$input1": [{"@.block_renderer": {
 								"$aux": "((-921) * 65536)",
 								"$name": "tile.stone.diorite.name"
 							}}],
-							"$input2": [{"b@assets.item_renderer": { "$id": "quartz" }}],
+							"$input2": [{"@assets.item_renderer": { "$id": "quartz" }}],
 							
-							"$output": [{"b@assets.block_renderer": {
+							"$output": [{"@assets.block_renderer": {
 								"$aux": "((-923) * 65536)",
 								"$name": "tile.stone.granite.name",
 								"$count": "2"
@@ -6473,8 +6469,8 @@
 					},
 					{
 						"diorite@how_to_play.crafting2x2_feature": {
-							"$Q": [{"b@assets.item_renderer": { "$id": "quartz" }}],
-							"$C": [{"b@assets.block_renderer": {
+							"$Q": [{"@assets.item_renderer": { "$id": "quartz" }}],
+							"$C": [{"@assets.block_renderer": {
 								"$aux": "((4) * 65536)",
 								"$id": "cobblestone"
 							}}],
@@ -6482,7 +6478,7 @@
 							"$input1": "$C", "$input2": "$Q",
 							"$input3": "$Q", "$input4": "$C",
 
-							"$output": [{"b@.block_renderer": {
+							"$output": [{"@.block_renderer": {
 								"$aux": "((-921) * 65536)",
 								"$name": "tile.stone.diorite.name",
 								"$count": "4"
@@ -6496,15 +6492,15 @@
 					},
 					{
 						"tuff@how_to_play.crafting2x2_feature": {
-							"$input1": [{"b@assets.block_renderer": {
+							"$input1": [{"@assets.block_renderer": {
 								"$aux": "((-379) * 65536)",
 								"$id": "cobbled_deepslate"
 							}}],
-							"$input2": [{"b@assets.block_renderer": {
+							"$input2": [{"@assets.block_renderer": {
 								"$aux": "((-920) * 65536)",
 								"$name": "tile.stone.andesite.name"
 							}}],
-							"$output": [{"b@assets.block_renderer": {
+							"$output": [{"@assets.block_renderer": {
 								"$aux": "((-333) * 65536)",
 								"$id": "tuff",
 								"$count": "2"
@@ -6513,8 +6509,8 @@
 					},
 					{
 						"calcite@how_to_play.crafting2x2_feature": {
-							"$A": [{"i@assets.item_renderer": { "$id": "amethyst_shard" }}],
-							"$D": [{"b@.block_renderer": {
+							"$A": [{"@assets.item_renderer": { "$id": "amethyst_shard" }}],
+							"$D": [{"@.block_renderer": {
 								"$aux": "((-921) * 65536)",
 								"$name": "tile.stone.diorite.name"
 							}}],
@@ -6522,7 +6518,7 @@
 							"$input1": "$D", "$input2": "$A",
 							"$input3": "$A", "$input4": "$D",
 
-							"$output": [{"b@assets.block_renderer": {
+							"$output": [{"@assets.block_renderer": {
 								"$aux": "((-326) * 65536)",
 								"$id": "calcite",
 								"$count": "4"
@@ -6530,24 +6526,24 @@
 						}
 					},
 					{ 
-						"logistichs@assets.text_box": {
+						"logistechs@assets.text_box": {
 							"$text": "§c[]§r Logistechs"
 						}
 					},
 					{ 
-						"logistichs_pistons_image@how_to_play.feature_element": {
+						"logistechs_pistons_image@how_to_play.feature_element": {
 							"$text": "Pistons can be used to place blocks:\n- Place a hopper pointing to a piston.\n- Put the blocks you want placed inside the hopper.\n- Power and unpower the piston to place it.\n- This won't work if the hopper was locked.\n- The blocks that can be placed are:\n§b * Deepslate\n * Dirt\n * Coarse Dirt\n * Nether Gravel\n * Concrete Powder",
 							"$image": "logistechs_pistons"
 						}
 					},
 					{ 
-						"logistichs_farmers_image@how_to_play.feature_element": {
+						"logistechs_farmers_image@how_to_play.feature_element": {
 							"$text": "Farmer Zombie Villagers can use the hoe on certain blocks:\n- They need to be able to pickup items.\n- They can use any hoe material.\n- They can only interact with blocks that are directly next to their feet.\n- There must be an air block above the block they are interacting with.\n- Each interaction consumes one hoe durability.\n- The blocks they can interact with are:\n§b - Coarse Dirt -> Dirt\n - Dirt -> Farmland\n - Grass Block -> Farmland\n - Dirt Path -> Farmland\n - Rooted Dirt -> Dirt + Hanging Roots",
 							"$image": "logistechs_farmer"
 						}
 					},
 					{ 
-						"logistichs_leatherworkers_image@how_to_play.feature_element": {
+						"logistechs_leatherworkers_image@how_to_play.feature_element": {
 							"$text": "Leatherworker Zombie Villagers can fill an empty cauldrons using buckets:\n- They need to be able to pickup items.\n- You can take items from their hands.\n- They can only interact with cauldrons that are directly next to their feet.\n- The new bucket will spawn on the other side of the cauldron.\n- The buckets they can use are:\n§b - Empty Bucket -> Empties the Cauldron and Fills the bucket\n - Water Bucket -> Fills the Cauldron with water\n - Lava Bucket -> Fills the Cauldron with lava\n - Powder Snow Bucket -> Fills the Cauldron with powder snow",
 							"$image": "logistechs_cauldrons"
 						}
@@ -6576,16 +6572,16 @@
 					},
 					{
 						"cheap_trims@how_to_play.crafting3x3_feature": {
-							"$input1": [{"b@assets.trim_material":{}}],
-							"$input2": [{"b@assets.all_trims":{}}],
-							"$input3": [{"b@assets.trim_material":{}}],
-							"$input4": [{"b@assets.trim_material":{}}],
-							"$input5": [{"b@assets.item_renderer": { "$id": "diamond" }}],
-							"$input6": [{"b@assets.trim_material":{}}],
-							"$input7": [{"b@assets.trim_material":{}}],
-							"$input8": [{"b@assets.trim_material":{}}],
-							"$input9": [{"b@assets.trim_material":{}}],
-							"$output": [{"b@assets.all_trims":{
+							"$input1": [{"@assets.trim_material":{}}],
+							"$input2": [{"@assets.all_trims":{}}],
+							"$input3": [{"@assets.trim_material":{}}],
+							"$input4": [{"@assets.trim_material":{}}],
+							"$input5": [{"@assets.item_renderer": { "$id": "diamond" }}],
+							"$input6": [{"@assets.trim_material":{}}],
+							"$input7": [{"@assets.trim_material":{}}],
+							"$input8": [{"@assets.trim_material":{}}],
+							"$input9": [{"@assets.trim_material":{}}],
+							"$output": [{"@assets.all_trims":{
 								"$count": "2"
 							}}]
 						}
@@ -6597,8 +6593,8 @@
 					},
 					{
 						"copper_nautilus_armor@how_to_play.crafting3x3_feature": {
-							"$C": [{"b@assets.item_renderer": { "$id": "copper_ingot" }}],
-							"$S": [{"b@assets.item_renderer": {
+							"$C": [{"@assets.item_renderer": { "$id": "copper_ingot" }}],
+							"$S": [{"@assets.item_renderer": {
 								"$id": "nautilus_shell",
 								"$texture": "textures/items/nautilus"
 							}}],
@@ -6607,7 +6603,7 @@
 							"$input4": "$C", "$input5": "$S", "$input6": "$C",
 							"$input7": "$C", "$input8": "$C", "$input9": "$C",
 							
-							"$output": [{"b@assets.item_renderer": {
+							"$output": [{"@assets.item_renderer": {
 								"$id": "copper_nautilus_armor",
 								"$location": "textures/items/nautilus_armor/"
 							}}]
@@ -6615,8 +6611,8 @@
 					},
 					{
 						"iron_nautilus_armor@how_to_play.crafting3x3_feature": {
-							"$I": [{"b@assets.item_renderer": { "$id": "iron_ingot" }}],
-							"$S": [{"b@assets.item_renderer": {
+							"$I": [{"@assets.item_renderer": { "$id": "iron_ingot" }}],
+							"$S": [{"@assets.item_renderer": {
 								"$id": "nautilus_shell",
 								"$texture": "textures/items/nautilus"
 							}}],
@@ -6625,7 +6621,7 @@
 							"$input4": "$I", "$input5": "$S", "$input6": "$I",
 							"$input7": "$I", "$input8": "$I", "$input9": "$I",
 							
-							"$output": [{"b@assets.item_renderer": {
+							"$output": [{"@assets.item_renderer": {
 								"$id": "iron_nautilus_armor",
 								"$location": "textures/items/nautilus_armor/"
 							}}]
@@ -6633,8 +6629,8 @@
 					},
 					{
 						"golden_nautilus_armor@how_to_play.crafting3x3_feature": {
-							"$G": [{"b@assets.item_renderer": { "$id": "gold_ingot" }}],
-							"$S": [{"b@assets.item_renderer": {
+							"$G": [{"@assets.item_renderer": { "$id": "gold_ingot" }}],
+							"$S": [{"@assets.item_renderer": {
 								"$id": "nautilus_shell",
 								"$texture": "textures/items/nautilus"
 							}}],
@@ -6643,7 +6639,7 @@
 							"$input4": "$G", "$input5": "$S", "$input6": "$G",
 							"$input7": "$G", "$input8": "$G", "$input9": "$G",
 
-							"$output": [{"b@assets.item_renderer": {
+							"$output": [{"@assets.item_renderer": {
 								"$id": "golden_nautilus_armor",
 								"$texture": "textures/items/nautilus_armor/gold_nautilus_armor"
 							}}]
@@ -6651,8 +6647,8 @@
 					},
 					{
 						"diamond_nautilus_armor@how_to_play.crafting3x3_feature": {
-							"$D": [{"b@assets.item_renderer": { "$id": "diamond" }}],
-							"$S": [{"b@assets.item_renderer": {
+							"$D": [{"@assets.item_renderer": { "$id": "diamond" }}],
+							"$S": [{"@assets.item_renderer": {
 								"$id": "nautilus_shell",
 								"$texture": "textures/items/nautilus"
 							}}],
@@ -6661,7 +6657,7 @@
 							"$input4": "$D", "$input5": "$S", "$input6": "$D",
 							"$input7": "$D", "$input8": "$D", "$input9": "$D",
 							
-							"$output": [{"b@assets.item_renderer": {
+							"$output": [{"@assets.item_renderer": {
 								"$id": "diamond_nautilus_armor",
 								"$location": "textures/items/nautilus_armor/"
 							}}]
@@ -6674,12 +6670,12 @@
 					},
 					{
 						"bamboo_to_planks@how_to_play.crafting2x2_feature": {
-							"$B": [{"b@assets.bamboo":{}}],
+							"$B": [{"@assets.bamboo":{}}],
 
 							"$input1": "$B", "$input2": "$B",
 							"$input3": "$B", "$input4": "$B",
 
-							"$output": [{"b@assets.block_renderer": {
+							"$output": [{"@assets.block_renderer": {
 								"$aux": "((-510) * 65536)",
 								"$id": "bamboo_planks"
 							}}]
@@ -6687,11 +6683,11 @@
 					},
 					{
 						"block_to_bamboo@how_to_play.crafting2x2_feature": {
-							"$input1": [{"b@assets.block_renderer": {
+							"$input1": [{"@assets.block_renderer": {
 								"$aux": "((-527) * 65536)",
 								"$id": "bamboo_block"
 							}}],
-							"$output": [{"b@assets.bamboo":{ "$count": "9" }}]
+							"$output": [{"@assets.bamboo":{ "$count": "9" }}]
 						}
 					},
 					{ 
@@ -6732,15 +6728,15 @@
 							"$text": "§c[]§r Ominous Bottle I"
 						}
 					},
-					{ "pillager_captian@how_to_play.small_drops_table": {
+					{ "pillager_captain@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 72],
-						"$mob": [{ "e@assets.pillager_captian": {}}],
+						"$mob": [{ "e@assets.pillager_captain": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
-								"$content": [{"i@assets.ominous_banner": {}}]
+								"$content": [{"@assets.ominous_banner": {}}]
 							}},
 							{ "i2@assets.drops_table_entry": {
-								"$content": [{"i@assets.ominous_bottle": {}}]
+								"$content": [{"@assets.ominous_bottle": {}}]
 							}}
 						],
 						"$notes": [
@@ -6772,20 +6768,20 @@
 					}},
 					{ "the_end_sniffer@how_to_play.sniffer_table_item": {
 						"$size": ["100% - 2px", 72],
-						"$biome": [{"i@assets.item_renderer": {
+						"$biome": [{"@assets.item_renderer": {
 							"$texture": "textures/biomes/the_end",
 							"$name": "The End"
 						}}],
 						"$items": [
 							{ "i1@assets.sniffing_table_entry": {
-								"$content": [{"i@assets.block_renderer": {
+								"$content": [{"@assets.block_renderer": {
 									"$aux": "((240) * 65536)",
 									"$id": "chorus_plant"
 								}}],
 								"$chance": "90%%"
 							}},
 							{ "i2@assets.sniffing_table_entry": {
-								"$content": [{"i@assets.block_renderer": {
+								"$content": [{"@assets.block_renderer": {
 									"$aux": "((200) * 65536)",
 									"$id": "chorus_flower"
 								}}],
@@ -6802,16 +6798,16 @@
 					},
 					{
 						"decay_potion@how_to_play.feature": {
-							"$content": [{"o@how_to_play.brewing_recipe": {
-								"$input": [{"b@assets.item_renderer": {
+							"$content": [{"@how_to_play.brewing_recipe": {
+								"$input": [{"@assets.item_renderer": {
 									"$texture": "textures/items/potion_bottle_drinkable",
 									"$name": "potion.awkward.name"
 								}}],
-								"$addon": [{"b@assets.item_renderer": {
+								"$addon": [{"@assets.item_renderer": {
 									"$texture": "textures/blocks/flower_wither_rose",
 									"$name": "tile.wither_rose.name"
 								}}],
-								"$output": [{"b@assets.item_renderer": {
+								"$output": [{"@assets.item_renderer": {
 									"$texture": "textures/items/potion_bottle_wither",
 									"$name": "potion.wither.name"
 								}}]
@@ -6828,18 +6824,18 @@
 						"$mob": [{ "e@assets.frog": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
-								"$content": [{"i@assets.frog_spawn": {}}],
+								"$content": [{"@assets.frog_spawn": {}}],
 								"$chance": "50%%"
 							}}
 						],
 						"$notes": [
 							{ "n1@assets.table_cell": { "$color": "$color", "$content": [
-								{"i@assets.item_renderer": {
+								{"@assets.item_renderer": {
 									"$texture": "textures/ui/elements/player_kill",
 									"$name": "If killed by a Player or a tamed Wolf.",
 									"offset": [-30, 0]
 								}},
-								{"i@assets.item_renderer": {
+								{"@assets.item_renderer": {
 									"$texture": "textures/ui/elements/pregnant",
 									"$name": "If the frog was pregnant.",
 									"offset": [30, 0]
@@ -6848,25 +6844,25 @@
 						]
 					}},
 					{ 
-						"inforced_deepslate@assets.text_box": {
+						"reinforced_deepslate@assets.text_box": {
 							"$text": "§c[]§r Reinforeced Deepslate"
 						}
 					},
 					{
 						"reinforced_deepslate@how_to_play.crafting3x3_feature": {
-							"$S": [{"b@assets.block_renderer": {
+							"$S": [{"@assets.block_renderer": {
 								"$aux": "((-461) * 65536)",
 								"$id": "sculk_shrieker"
 							}}],
 
 							"$input2": "$S",
-							"$input5": [{"b@assets.block_renderer": {
+							"$input5": [{"@assets.block_renderer": {
 								"$aux": "((-378) * 65536)",
 								"$id": "deepslate"
 							}}],
 							"$input8": "$S",
 
-							"$output": [{"b@assets.block_renderer": {
+							"$output": [{"@assets.block_renderer": {
 								"$aux": "((-466) * 65536)",
 								"$id": "reinforced_deepslate"
 							}}]
@@ -6880,7 +6876,7 @@
 					{
 						"infested_blocks@how_to_play.feature": {
 							"$book_name": "infested_blocks",
-							"$P": [{"b@assets.item_renderer": {
+							"$P": [{"@assets.item_renderer": {
 								"$texture": "textures/items/potion_bottle_infested",
 								"$name": "potion.infested.name"
 							}}],
@@ -6894,7 +6890,7 @@
 										"$page_content": [
 											{
 												"infested_cobblestone@how_to_play.crafting3x3_recipe": {
-													"$B": [{"b@assets.block_renderer": {
+													"$B": [{"@assets.block_renderer": {
 														"$aux": "((4) * 65536)",
 														"$id": "cobblestone"
 													}}],
@@ -6903,7 +6899,7 @@
 													"$input4": "$B", "$input5": "$P", "$input6": "$B",
 													"$input7": "$B", "$input8": "$B", "$input9": "$B",
 													
-													"$output": [{"b@assets.item_renderer": {
+													"$output": [{"@assets.item_renderer": {
 														"$texture": "textures/ui/blocks/infested_cobblestone",
 														"$name": "tile.monster_egg.cobble.name"
 													}}]
@@ -6921,7 +6917,7 @@
 										"$page_content": [
 											{
 												"infested_stone@how_to_play.crafting3x3_recipe": {
-													"$B": [{"b@assets.block_renderer": {
+													"$B": [{"@assets.block_renderer": {
 														"$aux": "((1) * 65536)",
 														"$name": "tile.stone.stone.name"
 													}}],
@@ -6930,7 +6926,7 @@
 													"$input4": "$B", "$input5": "$P", "$input6": "$B",
 													"$input7": "$B", "$input8": "$B", "$input9": "$B",
 													
-													"$output": [{"b@assets.item_renderer": {
+													"$output": [{"@assets.item_renderer": {
 														"$texture": "textures/ui/blocks/infested_stone",
 														"$name": "tile.monster_egg.stone.name"
 													}}]
@@ -6948,7 +6944,7 @@
 										"$page_content": [
 											{
 												"infested_deepslate@how_to_play.crafting3x3_recipe": {
-													"$B": [{"b@assets.block_renderer": {
+													"$B": [{"@assets.block_renderer": {
 														"$aux": "((-378) * 65536)",
 														"$id": "deepslate"
 													}}],
@@ -6957,7 +6953,7 @@
 													"$input4": "$B", "$input5": "$P", "$input6": "$B",
 													"$input7": "$B", "$input8": "$B", "$input9": "$B",
 
-													"$output": [{"b@assets.item_renderer": {
+													"$output": [{"@assets.item_renderer": {
 														"$texture": "textures/ui/blocks/infested_deepslate",
 														"$name": "tile.infested_deepslate.name"
 													}}]
@@ -6975,7 +6971,7 @@
 										"$page_content": [
 											{
 												"infested_stone_bricks@how_to_play.crafting3x3_recipe": {
-													"$B": [{"b@assets.block_renderer": {
+													"$B": [{"@assets.block_renderer": {
 														"$aux": "((98) * 65536)",
 														"$name": "tile.stonebrick.default.name"
 													}}],
@@ -6984,7 +6980,7 @@
 													"$input4": "$B", "$input5": "$P", "$input6": "$B",
 													"$input7": "$B", "$input8": "$B", "$input9": "$B",
 													
-													"$output": [{"b@assets.item_renderer": {
+													"$output": [{"@assets.item_renderer": {
 														"$texture": "textures/ui/blocks/infested_stone_bricks",
 														"$name": "tile.monster_egg.brick.name"
 													}}]
@@ -7002,7 +6998,7 @@
 										"$page_content": [
 											{
 												"infested_mossy_stone_bricks@how_to_play.crafting3x3_recipe": {
-													"$B": [{"b@assets.block_renderer": {
+													"$B": [{"@assets.block_renderer": {
 														"$aux": "((-868) * 65536)",
 														"$name": "tile.stonebrick.mossy.name"
 													}}],
@@ -7011,7 +7007,7 @@
 													"$input4": "$B", "$input5": "$P", "$input6": "$B",
 													"$input7": "$B", "$input8": "$B", "$input9": "$B",
 													
-													"$output": [{"b@assets.item_renderer": {
+													"$output": [{"@assets.item_renderer": {
 														"$texture": "textures/ui/blocks/infested_mossy_stone_bricks",
 														"$name": "tile.monster_egg.mossybrick.name"
 													}}]
@@ -7029,7 +7025,7 @@
 										"$page_content": [
 											{
 												"infested_cracked_stone_bricks@how_to_play.crafting3x3_recipe": {
-													"$B": [{"b@assets.block_renderer": {
+													"$B": [{"@assets.block_renderer": {
 														"$aux": "((-869) * 65536)",
 														"$name": "tile.stonebrick.cracked.name"
 													}}],
@@ -7038,7 +7034,7 @@
 													"$input4": "$B", "$input5": "$P", "$input6": "$B",
 													"$input7": "$B", "$input8": "$B", "$input9": "$B",
 													
-													"$output": [{"b@assets.item_renderer": {
+													"$output": [{"@assets.item_renderer": {
 														"$texture": "textures/ui/blocks/infested_cracked_stone_bricks",
 														"$name": "tile.monster_egg.crackedbrick.name"
 													}}]
@@ -7056,7 +7052,7 @@
 										"$page_content": [
 											{
 												"infested_chiseled_stone_bricks@how_to_play.crafting3x3_recipe": {
-													"$B": [{"b@assets.block_renderer": {
+													"$B": [{"@assets.block_renderer": {
 														"$aux": "((-870) * 65536)",
 														"$name": "tile.stonebrick.chiseled.name"
 													}}],
@@ -7065,7 +7061,7 @@
 													"$input4": "$B", "$input5": "$P", "$input6": "$B",
 													"$input7": "$B", "$input8": "$B", "$input9": "$B",
 													
-													"$output": [{"b@assets.item_renderer": {
+													"$output": [{"@assets.item_renderer": {
 														"$texture": "textures/ui/blocks/infested_chiseled_stone_bricks",
 														"$name": "tile.monster_egg.chiseledbrick.name"
 													}}]
@@ -7087,12 +7083,12 @@
 						"$icon": "textures/blocks/furnace_front_on"
 					}},
 					{ "smooth_purpur@how_to_play.feature": {
-						"$content": [{"o@how_to_play.smelting_recipe": {
-							"$input": [{"b@assets.block_renderer": {
+						"$content": [{"@how_to_play.smelting_recipe": {
+							"$input": [{"@assets.block_renderer": {
 								"$aux": "((201) * 65536)",
 								"$name": "tile.purpur_block.default.name"
 							}}],
-							"$output": [{"b@assets.block_renderer": {
+							"$output": [{"@assets.block_renderer": {
 								"$aux": "((201) * 65536 + 3)",
 								"$name": "tile.deprecated_purpur_block_2.name"
 							}}]
@@ -7103,12 +7099,12 @@
 						"$icon": "textures/ui/items/stonecutter"
 					}},
 					{ "chiseled_purpur@how_to_play.feature": {
-						"$content": [{"o@how_to_play.stonecutter_recipe": {
-							"$input": [{"b@assets.block_renderer": {
+						"$content": [{"@how_to_play.stonecutter_recipe": {
+							"$input": [{"@assets.block_renderer": {
 								"$aux": "((201) * 65536)",
 								"$name": "tile.purpur_block.default.name"
 							}}],
-							"$output": [{"b@assets.block_renderer": {
+							"$output": [{"@assets.block_renderer": {
 								"$aux": "((201) * 65536 + 1)",
 								"$name": "tile.purpur_block.chiseled.name"
 							}}]
@@ -7400,15 +7396,82 @@
     }}]
 	},
   "trading_feature@how_to_play.feature": {
-    "$number": "1", "$take1": [], "$take2": [], "$give": [],
-    "$job": [{"i@assets.empty": {}}], "$biome": [{"i@assets.empty": {}}],
+    "$number": "1", "$take1": [], "$take2": [], "$give": [], "$job": [], "$biome": [],
     "$details": "", "$villager": "Farmer", "$level": "§0Novice",
     "$content": [{"trade": { "type": "stack_panel", "size": ["100%", "100%c"], "controls": [
-      {"trade@how_to_play.trade_recipe": {
-        "$take": "$take1", "$take1": "$take1",
-        "$take2": "$take2", "$give": "$give",
-        "$villager": "$villager", "$level": "$level",
-        "$number": "$number", "$job": "$job", "$biome": "$biome"
+      { "trade": {
+		"type": "panel",
+		"size": [ "100%", "100%c + 16px" ],
+		"controls": [
+		  	{ "recipe": {
+				"type": "panel",
+				"size": [ 212, 90 ],
+				"anchor_from": "bottom_middle",
+				"anchor_to": "bottom_middle",
+				"controls": [
+					{"one_item": {
+						"type": "image",
+						"texture": "textures/ui/elements/trading_1",
+						"visible": "($number = '1')"
+					}},
+					{"two_items": {
+						"type": "image",
+						"texture": "textures/ui/elements/trading_2",
+						"visible": "($number = '2')"
+					}},
+					{ "job": {
+						"type": "panel",
+						"size": ["100%c", "100%c"],
+						"anchor_from": "bottom_left",
+						"anchor_to": "bottom_right",
+						"offset": [-10, -10],
+						"controls": "$job"
+					}},
+					{ "biome": {
+						"type": "panel",
+						"size": ["100%c", "100%c"],
+						"anchor_from": "bottom_left",
+						"anchor_to": "bottom_right",
+						"offset": [-10, -46],
+						"controls": "$biome"
+					}},
+					{"info": {
+						"type": "label",
+						"text_alignment": "center",
+						"anchor_from": "top_middle",
+						"anchor_to": "bottom_middle",
+						"layer": 2,
+						"text": "($villager + ' - ' + $level)"
+						}
+					},
+					{ "take@assets.empty": {
+						"offset": [-62, 17],
+						"controls": "$take1",
+						"visible": "($number = '1')"
+					}},
+					{ "give1@assets.empty": {
+						"offset": [55, 19],
+						"controls": "$give",
+						"visible": "($number = '1')"
+					}},
+					{ "take1@assets.empty": {
+						"offset": [-88, 17],
+						"controls": "$take1",
+						"visible": "($number = '2')"
+					}},
+					{ "take2@assets.empty": {
+						"offset": [-36, 17],
+						"controls": "$take2",
+						"visible": "($number = '2')"
+					}},
+					{ "give2@assets.empty": {
+						"offset": [80, 19],
+						"controls": "$give",
+						"visible": "($number = '2')"
+					}}
+				]
+			}}
+		]
       }},
       {"details@text_box": {
         "$text": "$details"
@@ -7600,84 +7663,6 @@
 			}
 		]
 	},
-	"trade_recipe": {
-		"type": "panel",
-		"size": [ "100%", "100%c + 16px" ],
-		"$take1": [], "$take2": [], "$give": [],
-		"$number": "2",
-		"$villager": "Farmer", "$job": "empty", "$biome": "empty",
-		"$level": "§0Novice",
-		"controls": [
-		  	{ "recipe": {
-				"type": "panel",
-				"size": [ 212, 90 ],
-				"anchor_from": "bottom_middle",
-				"anchor_to": "bottom_middle",
-				"controls": [
-					{"one_item": {
-						"type": "image",
-						"texture": "textures/ui/elements/trading_1",
-						"visible": "($number = '1')"
-					}},
-					{"two_items": {
-						"type": "image",
-						"texture": "textures/ui/elements/trading_2",
-						"visible": "($number = '2')"
-					}},
-					{ "job": {
-						"type": "panel",
-						"size": ["100%c", "100%c"],
-						"anchor_from": "bottom_left",
-						"anchor_to": "bottom_right",
-						"offset": [-10, -10],
-						"controls": "$job"
-					}},
-					{ "biome": {
-						"type": "panel",
-						"size": ["100%c", "100%c"],
-						"anchor_from": "bottom_left",
-						"anchor_to": "bottom_right",
-						"offset": [-10, -46],
-						"controls": "$biome"
-					}},
-					{"info": {
-						"type": "label",
-						"text_alignment": "center",
-						"anchor_from": "top_middle",
-						"anchor_to": "bottom_middle",
-						"layer": 2,
-						"text": "($villager + ' - ' + $level)"
-						}
-					},
-					{ "take@assets.empty": {
-						"offset": [-62, 17],
-						"controls": "$take1",
-						"visible": "($number = '1')"
-					}},
-					{ "give1@assets.empty": {
-						"offset": [55, 19],
-						"controls": "$give",
-						"visible": "($number = '1')"
-					}},
-					{ "take1@assets.empty": {
-						"offset": [-88, 17],
-						"controls": "$take1",
-						"visible": "($number = '2')"
-					}},
-					{ "take2@assets.empty": {
-						"offset": [-36, 17],
-						"controls": "$take2",
-						"visible": "($number = '2')"
-					}},
-					{ "give2@assets.empty": {
-						"offset": [80, 19],
-						"controls": "$give",
-						"visible": "($number = '2')"
-					}}
-				]
-			}}
-		]
-	},
 	"locator_recipe": {
 		"type": "stack_panel",
 		"orientation": "horizontal",
@@ -7752,7 +7737,7 @@
 		]
 	},
 	//}
-	//tables {
+	
 	"mining_table_item": {
 		"type": "stack_panel",
 		"orientation": "horizontal",
@@ -7871,7 +7856,7 @@
 			{
 				"piglin@assets.table_header": {
 					"size": ["20%", "100%"],
-					"$content": [{"i@assets.piglin":{}}],
+					"$content": [{"@assets.piglin":{}}],
 					"$color": "$color"
 				}
 			},
@@ -7975,7 +7960,7 @@
 			{ "border@assets.table_border": {}}
 		]
 	},
-	"equpment_table_item": {
+	"equipment_table_item": {
 		"type": "stack_panel",
 		"orientation": "horizontal",
 		"$color": [0.95, 0.95, 0.95],
@@ -8035,8 +8020,7 @@
 			{ "footer@assets.table_footer": {}}
 		]
 	},
-	//}
-  // accessories {
+	
 	"animation": {
 		"type": "image",
 		"texture": "('textures/ui/features/' + $image)",
@@ -8065,7 +8049,25 @@
 				"$radio_toggle_group": true,
 				"$toggle_group_forced_index": 0,
 				"layer": 100,
-				"bindings": "$overlay_on"
+				"bindings": [
+					{
+						"binding_type": "view",
+						"source_control_name": "overworld_islands",
+						"source_property_name": "#toggle_state",
+						"target_property_name": "#i1"
+					},
+					{
+						"binding_type": "view",
+						"source_control_name": "nether_islands",
+						"source_property_name": "#toggle_state",
+						"target_property_name": "#i2"
+					},
+					{
+						"binding_type": "view",
+						"source_property_name": "(#i1 or #i2 or #i3)",
+						"target_property_name": "#visible"
+					}
+				]
 			}},
 			{ "overworld_islands_image": {
 				"type": "image",
@@ -8085,7 +8087,6 @@
 			}}
 		]
 	},
-  //}
   
 	"overworld_label": {
 		"type": "label",
