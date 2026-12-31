@@ -68,10 +68,22 @@ world.afterEvents.playerBreakBlock.subscribe(({block, player, brokenBlockPermuta
 	if (!item?.getTags().includes('minecraft:is_axe')) return // using axe
 	const type = permutation.type.id
 	if (!Object.keys(logs).includes(type)) return // breaking logs
-	if (player.inputInfo.getButtonState("Sneak") == "Pressed") return // not sneaking
+	if (!item.getDynamicProperty('sawdust')) return // is it enabled?
 	// if(!search_for_leaves(block, type)) return  // make sure it's a tree, not functional
 	const last_log = search_for_log(block, type) // find the farthest log
 	if (last_log.x == block.x && last_log.y == block.y && last_log.z == block.z) return  // not the same block
 	last_log.setPermutation(block.permutation)  // remove the last log
 	block.setPermutation(permutation)  // replace the broken log
 }) 
+
+world.afterEvents.itemUse.subscribe(({itemStack: item, source: player}) => {
+	if (!item?.getTags().includes('minecraft:is_axe')) return // using axe
+	if (player.inputInfo.getButtonState('Sneak') != 'Pressed') return // while sneaking
+	const equipment = player.getComponent('equippable') // get the equipment
+	const mainhand = equipment.getEquipment('Mainhand') // get the held item
+	if (!mainhand || !item.matches(mainhand.typeId)) return // check if it matches
+	const enabled = item.getDynamicProperty('sawdust') // get the state
+	item.setDynamicProperty('sawdust', enabled ? undefined : true) // toggle the state
+	equipment.setEquipment('Mainhand', item) // set the item
+	player.sendMessage(`${enabled ? 'Disabled' : 'Enabled'} Sawdust`) // announce
+})

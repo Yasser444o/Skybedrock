@@ -36,9 +36,9 @@ export default {
 }
 
 //left click
-world.afterEvents.entityHitBlock.subscribe(({hitBlock: block}) => {
+world.afterEvents.playerStartBreakingBlock.subscribe(({block, blockPermutation}) => {
 	if (["yasser444:redstone_ore", "yasser444:deepslate_redstone_ore"].includes(block.typeId)) {
-		block.setPermutation(block.permutation.withState("yasser444:glow", true))
+		block.setPermutation(blockPermutation.withState("yasser444:glow", true))
 		redstoneDustParticles(block)
 	}
 })

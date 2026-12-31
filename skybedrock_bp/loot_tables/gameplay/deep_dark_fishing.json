@@ -5,7 +5,7 @@
 			"entries": [
 				{
 					"type": "loot_table",
-					"name": "loot_tables/gameplay/fishing/junk.json",
+					"name": "loot_tables/gameplay/fishing/deep_dark_junk.json",
 					"weight": 10,
 					"quality": -2
 				},
@@ -18,7 +18,7 @@
 				{
 					"type": "loot_table",
 					"name": "loot_tables/gameplay/fishing/fish.json",
-					"weight": 85,
+					"weight": 35,
 					"quality": -1
 				}
 			]

@@ -1,29 +1,20 @@
 {
   "format_version": "1.20.10",
-  "minecraft:recipe_shaped": {
+  "minecraft:recipe_shapeless": {
     "description": {
-    "identifier": "minecraft:calcite"
+      "identifier": "minecraft:calcite"
     },
-
-    
     "tags": [ "crafting_table" ],
-    "pattern": [
-      "DA",
-      "AD"
+    "ingredients": [
+      "minecraft:cobblestone",
+      "minecraft:cobblestone",
+      "minecraft:cobblestone",
+      "minecraft:bone_block"
     ],
-    "key": {
-      "A": {
-        "item": "minecraft:amethyst_shard"
-      },
-      "D": {
-        "item": "minecraft:stone",
-        "data": 3
+	  "unlock": [
+      {
+        "item": "minecraft:bone_block"
       }
-    },
-	"unlock": [
-        {
-            "item": "minecraft:amethyst_shard"
-        }
     ],
     "result": {
       "item": "minecraft:calcite",
