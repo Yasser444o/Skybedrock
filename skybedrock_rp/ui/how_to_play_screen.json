@@ -96,7 +96,7 @@
 							"$content": [
 								{ 
 									"end_stone@how_to_play.build_element": {
-										"$text": "Dragon Heads can convert cobblestone to end stone.\n- Push a piston towards a dragon head with dragon breath in it\n- The head can be placed on the wall or the ground\n- It needs to be facing a cardinal direction\n- It needs to not have been powered by redstone before\n- It needs an air gap in front of it\n- It can receive dragon breath as a dropped item or from a hopper above",
+										"$text": "Dragon Heads can convert cobblestone to end stone.\n- Push a piston towards a dragon head with dragon breath in it.\n- The head can be placed on the wall or the ground.\n- It needs to be facing a cardinal direction.\n- It must not have been powered by redstone before.\n- It needs an air gap in front of it.\n- It can receive dragon breath as a dropped item or from a hopper above.",
 										"$build": [
 											{"background": {
 												"type": "image",
@@ -183,7 +183,7 @@
 							"$content": [
 								{ 
 									"text@assets.text_box": {
-										"$text": "Piglins sell Nether Gravel instead of regular gravel"
+										"$text": "Piglins sell Nether Gravel instead of regular gravel."
 									}
 								},
 								{ "bartering_table_header": { "size": ["100% - 2px", 28], "type": "stack_panel", "orientation": "horizontal",
@@ -217,7 +217,7 @@
 								
 								{ 
 									"text2@assets.text_box": {
-										"$text": "Can be crafted into gravel"
+										"$text": "Can be crafted into gravel."
 									}
 								},
 								{
@@ -241,7 +241,7 @@
 										{ "tool@assets.table_header": { "size": [38, "100%"], "$text": "Tool" } },
 										{ "loot@assets.table_header": { "size": [38, "100%"], "$text": "Loot" } },
 										{ "chance@assets.table_header": { "size": [38, "100%"], "$text": "Count" } },
-										{ "duration@assets.table_header": { "size": [100, "100%"], "$text": "Chnace" } },
+										{ "duration@assets.table_header": { "size": [100, "100%"], "$text": "Chance" } },
 										{ "note@assets.table_header": { "size": ["100% - 258px", "100%"], "$text": "" } },
 										{ "border@assets.table_border": {}}
 									]
@@ -263,7 +263,7 @@
 								{ "fortuneI@how_to_play.mining_table_item": {
 									"$block": "$nether_gravel",
 									"$tool": [{"@assets.item_renderer":{
-										"$texture": "textures/ui/items/enchanced_shovel",
+										"$texture": "textures/ui/items/enchanted_shovel",
 										"$name": "enchantment.lootBonusDigger %enchantment.level.1"
 									}}],
 									"$loot": "$netherite_scrap",
@@ -272,7 +272,7 @@
 								{ "fortuneII@how_to_play.mining_table_item": {
 									"$block": "$nether_gravel",
 									"$tool": [{"@assets.item_renderer":{
-										"$texture": "textures/ui/items/enchanced_shovel",
+										"$texture": "textures/ui/items/enchanted_shovel",
 										"$name": "enchantment.lootBonusDigger %enchantment.level.2"
 									}}],
 									"$loot": "$netherite_scrap",
@@ -281,7 +281,7 @@
 								{ "fortuneIII@how_to_play.mining_table_item": {
 									"$block": "$nether_gravel",
 									"$tool": [{"@assets.item_renderer":{
-										"$texture": "textures/ui/items/enchanced_shovel",
+										"$texture": "textures/ui/items/enchanted_shovel",
 										"$name": "enchantment.lootBonusDigger %enchantment.level.3"
 									}}],
 									"$loot": "$netherite_scrap",
@@ -397,7 +397,7 @@
 							"$content": [
 								{
 									"coral_reefs@how_to_play.feature_element": {
-										"$text": "Coral can be bonemealed into large coral if:\n- The coral is placed on top of sand or dirt\n- The coral is alive and submerged in water\n- There is no blocks in the area around the coral except water, bubble columns, sea grass, corals, and coral fans",
+										"$text": "Coral can be bonemealed into large coral if:\n- The coral is placed on top of sand or dirt\n- The coral is alive and submerged in water\n- There are no blocks in the area around the coral except water, bubble columns, sea grass, corals, and coral fans",
 										"$image": "coral_reefs"
 									}
 								}
@@ -458,7 +458,7 @@
 							"$collapse": "collapse_axolotls",
 							"$content": [
 								{ "content@how_to_play.build_element": {
-									"$text": "Feeding an ingot to an axolotl has a 80%% chnace to make the axolotl spit a raw ore",
+									"$text": "Feeding an ingot to an axolotl has an 80%% chance to make the axolotl spit a raw ore.",
 									"$build": [
 										{ "table@assets.custom_table": {
 											"$rows": [
@@ -972,10 +972,10 @@
 						}
 					},
 					{
-						"archeology@assets.dropdown": {
-							"$title": "Infinite Archeology",
+						"archaeology@assets.dropdown": {
+							"$title": "Infinite Archaeology",
 							"$icon": "textures/items/brush",
-							"$collapse": "collapse_archeology",
+							"$collapse": "collapse_archaeology",
 							"$content": [
 								
 								{ "feature": {
@@ -1034,7 +1034,7 @@
 															"$text": "Suspicious Sand and Gravel will regenerate on their own after a period of time, as long as you leave sand/gravel in the spots where you brushed them at."
 														}},
 														{ "text2@assets.text_box": { 
-															"$text": "§lThe time it takes in each structure:§r\n- Desert Pyramid: 30 minutes\n- Desert Well: 15 minutes.\n- Warm Ocean Ruins: 35 minutes.\n- Cold Ocean Ruins: 25 minutes.\n- Trail Ruins: 65 minutes."
+															"$text": "§lThe time it takes in each structure:§r\n- Desert Pyramid: 30 minutes.\n- Desert Well: 15 minutes.\n- Warm Ocean Ruins: 35 minutes.\n- Cold Ocean Ruins: 25 minutes.\n- Trail Ruins: 65 minutes."
 														}},
 														{ "suspicious_blocks@how_to_play.animation": {
 															"$image": "sus_blocks",
@@ -3644,7 +3644,7 @@
 					},
 					{
 						"cat_gifts@assets.dropdown": {
-							"$title": "More cat Gifts",
+							"$title": "More Cat Gifts",
 							"$icon": "textures/items/spawn_eggs/spawn_egg_cat",
 							"$collapse": "collapse_cat_gifts",
 							"$content": [
@@ -3655,7 +3655,7 @@
 								},
 								{ 
 									"totem@how_to_play.feature_element": {
-										"$text": "If you feed a tamed cat that is sitting and sleep while it is making heart particles, it will give you a gift in the morning.\nYou can do that with as many cats as you want, make sure they don't breed to not lose the heart particles.\n- Maximum range is 8 blocks from the bed.",
+										"$text": "If you feed a sitting tamed cat then sleep while it's making heart particles, it will give you a gift in the morning.\nYou can do that with as many cats as you want; Make sure they don't breed so they don't lose the heart particles.\n- Maximum range is 8 blocks from the bed.",
 										"$image": "more_cat_gifts"
 									}
 								}
@@ -3696,10 +3696,10 @@
 						}
 					},
 					{
-						"elder_guradians@assets.dropdown": {
+						"elder_guardians@assets.dropdown": {
 							"$title": "Elder Guardians",
 							"$icon": "textures/blocks/sponge_wet",
-							"$collapse": "collapse_elder_guradians",
+							"$collapse": "collapse_elder_guardians",
 							"$content": [
 								{ "@how_to_play.feature_element": {
 									"$text": "Guardians struck by Lightning convert into Elder Guardians.",
@@ -3840,7 +3840,7 @@
 											}}],
 											"$chance": "0.2%%"
 										}},
-										{ "i8@assets.drops_table_entry": {
+										{ "i7@assets.drops_table_entry": {
 											"$content": [{"@assets.item_renderer": { "$id": "chainmail_helmet" }}],
 											"$chance": "25%%"
 										}},
@@ -3848,11 +3848,11 @@
 											"$content": [{"@assets.item_renderer": { "$id": "chainmail_chestplate" }}],
 											"$chance": "25%%"
 										}},
-										{ "i8@assets.drops_table_entry": {
+										{ "i9@assets.drops_table_entry": {
 											"$content": [{"@assets.item_renderer": { "$id": "chainmail_leggings" }}],
 											"$chance": "25%%"
 										}},
-										{ "i8@assets.drops_table_entry": {
+										{ "i10@assets.drops_table_entry": {
 											"$content": [{"@assets.item_renderer": { "$id": "chainmail_boots" }}],
 											"$chance": "25%%"
 										}}
@@ -3914,13 +3914,13 @@
 							"$content": [
 								{ 
 									"end_phantoms1@how_to_play.feature_element": {
-										"$text": "- End Phantoms spawn in the end dimension around players who haven't eaten anything but chorus fruits for a day (20 Minutes)\n- The player must eat at least 16 chorus fruits.\n- End phantoms need the gamerule doinsomnia to be turned on.\n- End phantoms can also spawn naturally around the 2nd and 12th end gateways regardless of eating chorus fruits and doinsomnia.",
+										"$text": "- End Phantoms spawn in the end dimension around players who haven't eaten anything but chorus fruits for a day (20 Minutes)\n- The player must eat at least 16 chorus fruits.\n- End Phantoms need the gamerule doinsomnia to be turned on.\n- End Phantoms can also spawn naturally around the 2nd and 12th end gateways regardless of eating chorus fruits and §7doinsomnia§r.",
 										"$image": "end_phantom_spawning"
 									}
 								},
 								{ 
 									"end_phantoms2@how_to_play.feature_element": {
-										"$text": "- Slightly smaller than regular phantoms\n- They are living mobs\n- They do not burn in day light\n- Have glowing purple eyes",
+										"$text": "- Slightly smaller than regular phantoms\n- They are living mobs\n- They do not burn in daylight\n- They have glowing purple eyes",
 										"$image": "end_phantom"
 									}
 								},
@@ -3952,7 +3952,7 @@
 														"$content": [{"@assets.item_renderer": { "$id": "phantom_membrane" }}],
 														"$quantity":"0-2"
 													}},
-													{ "i1@assets.drops_table_entry": {
+													{ "i2@assets.drops_table_entry": {
 														"$content": [{"@assets.item_renderer": { "$id": "elytra" }}],
 														"$quantity":"0%% - 2%%\nDurability",
 														"$chance": "10%%"
@@ -3997,7 +3997,7 @@
 							"$collapse": "collapse_restoring_plants",
 							"$content": [{ 
 								"build@how_to_play.build_element": {
-									"$text": "This feature serves as a fix for being soft locked out of certian items if you lose them.\n\nYou can use Bone Meal for a 6.25%% chance to grow lost plants.",
+									"$text": "This feature serves as a fix for being soft-locked out of certain items if you lose them.\n\nYou can use Bone Meal for a 6.25%% chance to grow lost plants.",
 									"$build": [
 										{ "table@assets.custom_table": {
 											"$rows": [
@@ -4182,7 +4182,7 @@
 											},
 											{ 
 												"text1@assets.text_box": {
-													"$text": "Use 50 levels of XP and a common mob drop on an empty spawner in the right dimension.\n\nMake sure there isn't any other active spawners within the spawner range:\n- 8 blocks for Cave Spider Spawners.\n- 16 blocks for Zombie, Skeleton, Spider, and Blaze Spawners.\n- 32 blocks for Magma Cube Spawners."
+													"$text": "Use 50 levels of XP and a common mob drop on an empty spawner in the right dimension.\n\nMake sure there aren't any other active spawners within the spawner range:\n- 8 blocks for Cave Spider Spawners.\n- 16 blocks for Zombie, Skeleton, Spider, and Blaze Spawners.\n- 32 blocks for Magma Cube Spawners."
 												}
 											},
 											{ 
@@ -4190,7 +4190,7 @@
 													"type": "panel",
 													"size": ["100%", 90],
 													"controls": [
-														{ "empty_spanwer@assets.block_face_renderer": {
+														{ "empty_spawner@assets.block_face_renderer": {
 															"$id": "mob_spawner",
 															"offset": [-150, 0]
 														}},
@@ -4296,7 +4296,7 @@
 															}
 														},
 														{
-															"cave_spider@assets.book_page": {
+															"silverfish@assets.book_page": {
 																"$name": "silverfish_spawner",
 																"$p_page": 4, "$prev": "cave_spider_spawner",
 																"$n_page": 6, "$next": "blaze_spawner",
@@ -4315,7 +4315,7 @@
 															}
 														},
 														{
-															"blaze_spawner@assets.book_page": {
+															"blaze@assets.book_page": {
 																"$name": "blaze_spawner",
 																"$p_page": 5, "$prev": "silverfish_spawner",
 																"$n_page": 7, "$next": "magma_cube_spawner",
@@ -4362,7 +4362,7 @@
 					},
 					{
 						"enderman_pickup@assets.dropdown": {
-							"$title": "Enderman+",
+							"$title": "Endermen+",
 							"$icon": "textures/blocks/farmland_dry",
 							"$collapse": "collapse_enderman_pickup",
 							"$content": [
@@ -4372,8 +4372,8 @@
 									}
 								},
 								{ 
-									"enderman_pickup@how_to_play.feature_element": {
-										"$text": "Endermen can pick up Frosted Ice, Farmland, and Suspicious Blocks. To prevent water in the Nether, neither players nor endermen can place Frosted Ice in the Nether.",
+									"enderman_pickup@how_to_play.simple_feature": {
+										"$text": "Endermen can pick up Farmland, Suspicious Sand, and Suspicious Gravel",
 										"$image": "enderman_pickup"
 									}
 								}
@@ -4392,8 +4392,8 @@
 									}
 								},
 								{
-									"layer_heads@how_to_play.build_element": {
-										"$text": "If a Player or an Armor Stand wearing a Zombie Head or a Skeleton Skull got struck by Lightning, the Zombie Head or Skeleton Skull will convert into a Player Head.",
+									"player_heads@how_to_play.build_element": {
+										"$text": "If a Player or an Armor Stand wearing a Zombie Head or a Skeleton Skull is struck by Lightning, the Zombie Head or Skeleton Skull will convert into a Player Head.",
 										"$build": [
 												{
 												"animation@how_to_play.animation": {
@@ -4419,8 +4419,8 @@
 									}
 								},
 								{ 
-									"dragon_egg@how_to_play.feature_element": {
-										"$text": "Dragon Egg can be summoned if you place 4 Netherite blocks on the End Fountain in the correct locations.",
+									"dragon_egg@how_to_play.simple_feature": {
+										"$text": "A Dragon Egg can be summoned when 4 Blocks of Netherite are placed on the edges of the End Fountain after killing the Ender Dragon.",
 										"$image": "dragon_eggs"
 									}
 								}
@@ -4543,7 +4543,9 @@
 							"$count": "2"
 						}}]
 					}},
-					{ "ore_recipes@assets.white_box": { //index 1 should be skipped
+
+					
+					{ "fake_ores@assets.white_box": { //index 1 should be skipped
 						"layer": -3,
 						"color": [0.3, 0.3, 0.3], 
 						"size": ["100%", 82],
@@ -4557,46 +4559,40 @@
 							"$id": "deepslate"
 						}}],
 						"controls": [
-							{
-								"coal_ore@assets.book_page": {
-									"$name": "coal_ore",
-									"$p_page": 11, "$prev": "nether_quartz_ore",
-									"$n_page": 2, "$next": "iron_ore",
-									"$page_content": [
-										{
-											"coal_ore@how_to_play.crafting2x2_recipe": {
-												"$input1": "$stone",
-												"$input2": [{"@assets.item_renderer": { "$id": "coal" }}],
-												"$output": [{"@assets.block_face_renderer": {
-													"$id": "coal_ore",
-													"$location": "textures/ui/blocks/"
-												}}]
-											}
+							{ "coal_ore@assets.book_page": {
+								"$name": "coal_ore",
+								"$p_page": 11, "$prev": "nether_quartz_ore",
+								"$n_page": 2, "$next": "iron_ore",
+								"$page_content": [
+									{
+										"coal_ore@how_to_play.crafting2x2_recipe": {
+											"$input1": "$stone",
+											"$input2": [{"@assets.item_renderer": { "$id": "coal" }}],
+											"$output": [{"@assets.block_face_renderer": {
+												"$id": "coal_ore",
+												"$location": "textures/ui/blocks/"
+											}}]
 										}
-									]
+									}
+								]
+							}},
+							{ "iron_ore@assets.book_page": {
+							"$name": "iron_ore",
+							"$p_page": 0, "$prev": "coal_ore",
+							"$n_page": 3, "$next": "gold_ore",
+							"$page_content": [
+								{
+									"iron_ore@how_to_play.crafting2x2_recipe": {
+										"$input1": "$stone",
+										"$input2": [{"@assets.item_renderer": { "$id": "raw_iron" }}],
+										"$output": [{"@assets.block_face_renderer": {
+											"$id": "iron_ore",
+											"$location": "textures/ui/blocks/"
+										}}]
+									}
 								}
-							},
-							{
-								"iron_ore@assets.book_page": {
-									"$name": "iron_ore",
-									"$p_page": 0, "$prev": "coal_ore",
-									"$n_page": 3, "$next": "gold_ore",
-									"$page_content": [
-										{
-											"iron_ore@how_to_play.crafting2x2_recipe": {
-												"$input1": "$stone",
-												"$input2": [{"@assets.item_renderer": { "$id": "raw_iron" }}],
-												"$output": [{"@assets.block_face_renderer": {
-													"$id": "iron_ore",
-													"$location": "textures/ui/blocks/"
-												}}]
-											}
-										}
-									]
-								}
-							},
-							{
-								"gold_ore@assets.book_page": {
+							]}},
+							{ "gold_ore@assets.book_page": {
 									"$name": "gold_ore",
 									"$p_page": 2, "$prev": "iron_ore",
 									"$n_page": 4, "$next": "emerald_ore",
@@ -4612,152 +4608,139 @@
 											}
 										}
 									]
-								}
-							},
-							{
-								"emerald_ore@assets.book_page": {
-									"$name": "emerald_ore",
-									"$p_page": 3, "$prev": "gold_ore",
-									"$n_page": 5, "$next": "diamond_ore",
-									"$page_content": [
-										{
-											"emerald_ore@how_to_play.crafting2x2_recipe": {
-												"$input1": "$stone",
-												"$input2": [{"@assets.item_renderer": { "$id": "emerald" }}],
-												"$output": [{"@assets.item_renderer": {
-													"$id": "emerald_ore",
-													"$location": "textures/ui/blocks/"
-												}}]
-											}
+								}},
+							{ "emerald_ore@assets.book_page": {
+								"$name": "emerald_ore",
+								"$p_page": 3, "$prev": "gold_ore",
+								"$n_page": 5, "$next": "diamond_ore",
+								"$page_content": [
+									{
+										"emerald_ore@how_to_play.crafting2x2_recipe": {
+											"$input1": "$stone",
+											"$input2": [{"@assets.item_renderer": { "$id": "emerald" }}],
+											"$output": [{"@assets.item_renderer": {
+												"$id": "emerald_ore",
+												"$location": "textures/ui/blocks/"
+											}}]
 										}
-									]
-								}
-							},
-							{
-								"diamond_ore@assets.book_page": {
-									"$name": "diamond_ore",
-									"$p_page": 4, "$prev": "emerald_ore",
-									"$n_page": 6, "$next": "deepslate_coal_ore",
-									"$page_content": [
-										{
-											"diamond_ore@how_to_play.crafting2x2_recipe": {
-												"$input1": "$stone",
-												"$input2": [{"@assets.item_renderer": { "$id": "diamond" }}],
-												"$output": [{"@assets.item_renderer": {
-													"$id": "diamond_ore",
-													"$location": "textures/ui/blocks/"
-												}}]
-											}
+									}
+								]
+							}},
+							{ "diamond_ore@assets.book_page": {
+								"$name": "diamond_ore",
+								"$p_page": 4, "$prev": "emerald_ore",
+								"$n_page": 6, "$next": "deepslate_coal_ore",
+								"$page_content": [
+									{
+										"diamond_ore@how_to_play.crafting2x2_recipe": {
+											"$input1": "$stone",
+											"$input2": [{"@assets.item_renderer": { "$id": "diamond" }}],
+											"$output": [{"@assets.item_renderer": {
+												"$id": "diamond_ore",
+												"$location": "textures/ui/blocks/"
+											}}]
 										}
-									]
-								}
-							},
-							{
-								"deepslate_coal_ore@assets.book_page": {
-									"$name": "deepslate_coal_ore",
-									"$p_page": 5, "$prev": "diamond_ore",
-									"$n_page": 7, "$next": "deepslate_iron_ore",
-									"$page_content": [
-										{
-											"deepslate_coal_ore@how_to_play.crafting2x2_recipe": {
-												"$input1": "$deepslate",
-												"$input2": [{"@assets.item_renderer": { "$id": "coal" }}],
-												"$output": [{"@assets.deepslate_coal_ore": {}}]
-											}
+									}
+								]
+							}},
+							{ "deepslate_coal_ore@assets.book_page": {
+								"$name": "deepslate_coal_ore",
+								"$p_page": 5, "$prev": "diamond_ore",
+								"$n_page": 7, "$next": "deepslate_iron_ore",
+								"$page_content": [
+									{
+										"deepslate_coal_ore@how_to_play.crafting2x2_recipe": {
+											"$input1": "$deepslate",
+											"$input2": [{"@assets.item_renderer": { "$id": "coal" }}],
+											"$output": [{"@assets.deepslate_coal_ore": {}}]
 										}
-									]
-								}
-							},
-							{
-								"deepslate_iron_ore@assets.book_page": {
-									"$name": "deepslate_iron_ore",
-									"$p_page": 6, "$prev": "deepslate_coal_ore",
-									"$n_page": 8, "$next": "deepslate_gold_ore",
-									"$page_content": [
-										{
-											"deepslate_iron_ore@how_to_play.crafting2x2_recipe": {
-												"$input1": "$deepslate",
-												"$input2": [{"@assets.item_renderer": { "$id": "raw_iron" }}],
-												"$output": [{"@assets.deepslate_iron_ore": {}}]
-											}
+									}
+								]
+							}},
+							{ "deepslate_iron_ore@assets.book_page": {
+								"$name": "deepslate_iron_ore",
+								"$p_page": 6, "$prev": "deepslate_coal_ore",
+								"$n_page": 8, "$next": "deepslate_gold_ore",
+								"$page_content": [
+									{
+										"deepslate_iron_ore@how_to_play.crafting2x2_recipe": {
+											"$input1": "$deepslate",
+											"$input2": [{"@assets.item_renderer": { "$id": "raw_iron" }}],
+											"$output": [{"@assets.deepslate_iron_ore": {}}]
 										}
-									]
-								}
-							},
-							{
-								"deepslate_gold_ore@assets.book_page": {
-									"$name": "deepslate_gold_ore",
-									"$p_page": 7, "$prev": "deepslate_iron_ore",
-									"$n_page": 9, "$next": "deepslate_emerald_ore",
-									"$page_content": [
-										{
-											"deepslate_gold_ore@how_to_play.crafting2x2_recipe": {
-												"$input1": "$deepslate",
-												"$input2": [{"@assets.item_renderer": { "$id": "raw_gold" }}],
-												"$output": [{"@assets.deepslate_gold_ore": {}}]
-											}
+									}
+								]
+							}},
+							{ "deepslate_gold_ore@assets.book_page": {
+								"$name": "deepslate_gold_ore",
+								"$p_page": 7, "$prev": "deepslate_iron_ore",
+								"$n_page": 9, "$next": "deepslate_emerald_ore",
+								"$page_content": [
+									{
+										"deepslate_gold_ore@how_to_play.crafting2x2_recipe": {
+											"$input1": "$deepslate",
+											"$input2": [{"@assets.item_renderer": { "$id": "raw_gold" }}],
+											"$output": [{"@assets.deepslate_gold_ore": {}}]
 										}
-									]
-								}
-							},
-							{
-								"deepslate_emerald_ore@assets.book_page": {
-									"$name": "deepslate_emerald_ore",
-									"$p_page": 8, "$prev": "deepslate_gold_ore",
-									"$n_page": 10, "$next": "deepslate_diamond_ore",
-									"$page_content": [
-										{
-											"deepslate_emerald_ore@how_to_play.crafting2x2_recipe": {
-												"$input1": "$deepslate",
-												"$input2": [{"@assets.item_renderer": { "$id": "emerald" }}],
-												"$output": [{"@assets.deepslate_emerald_ore": {}}]
-											}
+									}
+								]
+							}},
+							{ "deepslate_emerald_ore@assets.book_page": {
+								"$name": "deepslate_emerald_ore",
+								"$p_page": 8, "$prev": "deepslate_gold_ore",
+								"$n_page": 10, "$next": "deepslate_diamond_ore",
+								"$page_content": [
+									{
+										"deepslate_emerald_ore@how_to_play.crafting2x2_recipe": {
+											"$input1": "$deepslate",
+											"$input2": [{"@assets.item_renderer": { "$id": "emerald" }}],
+											"$output": [{"@assets.deepslate_emerald_ore": {}}]
 										}
-									]
-								}
-							},
-							{
-								"deepslate_diamond_ore@assets.book_page": {
-									"$name": "deepslate_diamond_ore",
-									"$p_page": 9, "$prev": "deepslate_emerald_ore",
-									"$n_page": 11, "$next": "nether_quartz_ore",
-									"$page_content": [
-										{
-											"deepslate_diamond_ore@how_to_play.crafting2x2_recipe": {
-												"$input1": "$deepslate",
-												"$input2": [{"@assets.item_renderer": { "$id": "diamond" }}],
-												"$output": [{"@assets.deepslate_diamond_ore": {}}]
-											}
+									}
+								]
+							}},
+							{ "deepslate_diamond_ore@assets.book_page": {
+								"$name": "deepslate_diamond_ore",
+								"$p_page": 9, "$prev": "deepslate_emerald_ore",
+								"$n_page": 11, "$next": "nether_quartz_ore",
+								"$page_content": [
+									{
+										"deepslate_diamond_ore@how_to_play.crafting2x2_recipe": {
+											"$input1": "$deepslate",
+											"$input2": [{"@assets.item_renderer": { "$id": "diamond" }}],
+											"$output": [{"@assets.deepslate_diamond_ore": {}}]
 										}
-									]
-								}
-							},
-							{
-								"nether_quartz_ore@assets.book_page": {
-									"$name": "nether_quartz_ore",
-									"$p_page": 10, "$prev": "deepslate_diamond_ore",
-									"$n_page": 0, "$next": "coal_ore",
-									"$page_content": [
-										{
-											"nether_quartz_ore@how_to_play.crafting2x2_recipe": {
-												"$input1": [{"@assets.block_renderer": {
-													"$aux": "((87) * 65536)",
-													"$id": "netherrack"
-												}}],
-												"$input2": [{"@assets.item_renderer": { "$id": "quartz" }}],
-												"$output": [{"@assets.block_face_renderer": {
-													"$id": "quartz_ore",
-													"$location": "textures/ui/blocks/"
-												}}]
-											}
+									}
+								]
+							}},
+							{ "nether_quartz_ore@assets.book_page": {
+								"$name": "nether_quartz_ore",
+								"$p_page": 10, "$prev": "deepslate_diamond_ore",
+								"$n_page": 0, "$next": "coal_ore",
+								"$page_content": [
+									{
+										"nether_quartz_ore@how_to_play.crafting2x2_recipe": {
+											"$input1": [{"@assets.block_renderer": {
+												"$aux": "((87) * 65536)",
+												"$id": "netherrack"
+											}}],
+											"$input2": [{"@assets.item_renderer": { "$id": "quartz" }}],
+											"$output": [{"@assets.block_face_renderer": {
+												"$id": "quartz_ore",
+												"$location": "textures/ui/blocks/"
+											}}]
 										}
-									]
-								}
-							}
+									}
+								]
+							}}
 						]
 					}},
-					{ "no fortune@assets.text_box": {
-						"$text": "These ores are not affected by the Fortune enchantment"
+					{ "fake_ores_fortune@how_to_play.feature_element2": {
+						"$content": [
+							{ "text@assets.text_box": {
+								"$text": "These ores are not affected by the Fortune enchantment."
+							}}
+						]
 					}}
 				]
 			}},
@@ -5510,7 +5493,7 @@
 										{ "i2@assets.drops_table_entry": {
 											"$content": [{"@assets.block_renderer": {
 												"$aux": "((-343) * 65536)",
-												"$id": "oxidized_coppers"
+												"$id": "oxidized_copper"
 											}}],
 											"$quantity": "3-4",
 											"$chance": "15%%"
@@ -5589,11 +5572,11 @@
 											"$content": "$torchflower_seeds",
 											"$chance": "35%%"
 										}},
-										{ "i1@assets.sniffing_table_entry": {
+										{ "i2@assets.sniffing_table_entry": {
 											"$content": "$pitcher_pod",
 											"$chance": "35%%"
 										}},
-										{ "i1@assets.sniffing_table_entry": {
+										{ "i3@assets.sniffing_table_entry": {
 											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/blocks/double_plant_fern_carried",
 												"$name": "tile.double_plant.fern.name"
@@ -5613,11 +5596,11 @@
 											"$content": "$torchflower_seeds",
 											"$chance": "35%%"
 										}},
-										{ "i1@assets.sniffing_table_entry": {
+										{ "i2@assets.sniffing_table_entry": {
 											"$content": "$pitcher_pod",
 											"$chance": "35%%"
 										}},
-										{ "i1@assets.sniffing_table_entry": {
+										{ "i3@assets.sniffing_table_entry": {
 											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/blocks/double_plant_grass_carried",
 												"$name": "tile.double_plant.grass.name"
@@ -5637,11 +5620,11 @@
 											"$content": "$torchflower_seeds",
 											"$chance": "15%%"
 										}},
-										{ "i1@assets.sniffing_table_entry": {
+										{ "i2@assets.sniffing_table_entry": {
 											"$content": "$pitcher_pod",
 											"$chance": "15%%"
 										}},
-										{ "i1@assets.sniffing_table_entry": {
+										{ "i3@assets.sniffing_table_entry": {
 											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/blocks/flower_rose_blue",
 												"$name": "item.skybedrock_blue_rose"
@@ -5661,11 +5644,11 @@
 											"$content": "$torchflower_seeds",
 											"$chance": "15%%"
 										}},
-										{ "i1@assets.sniffing_table_entry": {
+										{ "i2@assets.sniffing_table_entry": {
 											"$content": "$pitcher_pod",
 											"$chance": "15%%"
 										}},
-										{ "i1@assets.sniffing_table_entry": {
+										{ "i3@assets.sniffing_table_entry": {
 											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/blocks/flower_paeonia",
 												"$name": "item.skybedrock_paeonia"
@@ -5685,11 +5668,11 @@
 											"$content": "$torchflower_seeds",
 											"$chance": "10%%"
 										}},
-										{ "i1@assets.sniffing_table_entry": {
+										{ "i2@assets.sniffing_table_entry": {
 											"$content": "$pitcher_pod",
 											"$chance": "10%%"
 										}},
-										{ "i1@assets.sniffing_table_entry": {
+										{ "i3@assets.sniffing_table_entry": {
 											"$content": [{"@assets.block_renderer": {
 												"$aux": "((-336) * 65536)",
 												"$name": "tile.small_dripleaf_block.name"
@@ -6110,7 +6093,7 @@
 								"$quantity": "0-2"
 							}},
 							{ "i4@assets.drops_table_entry": {
-								"$content": [{"@item_renderer": { "$id": "gold_ingot" }}],
+								"$content": [{"@assets.item_renderer": { "$id": "gold_ingot" }}],
 								"$chance": "2.5%%"
 							}}
 						],
@@ -6197,7 +6180,7 @@
 								"$content": [{"@assets.item_renderer": {"$id": "magma_cream"}}],
 								"$quantity":"0-1"
 							}},
-							{ "i1@assets.drops_table_entry": {
+							{ "i2@assets.drops_table_entry": {
 								"$content": [{"@assets.blackstone": {}}],
 								"$quantity":"0-2"
 							}}
@@ -6280,7 +6263,7 @@
 								"$content": [{"@assets.item_renderer": {"$id": "blaze_rod"}}],
 								"$quantity":"0-1"
 							}},
-							{ "i1@assets.drops_table_entry": {
+							{ "i2@assets.drops_table_entry": {
 								"$content": [{"@assets.item_renderer": { "$id": "quartz" }}],
 								"$quantity":"0-1"
 							}}
@@ -6512,6 +6495,61 @@
 							"$image": "ender_loader"
 						}
 					},
+
+					{ "sawdust@assets.text_box": {
+						"$text": "§a[]§r Sawdust"
+					}},
+					{ "sawdust_image@how_to_play.feature_element": {
+						"type": "stack_panel",
+						"controls": [
+							{ "container@assets.white_box": {
+								"layer": -3,
+								"color": [0.3, 0.3, 0.3], 
+								"size": ["100%", "100%c"],
+								"controls": [
+									{ "content": { "type": "stack_panel", "controls": [
+										{ "text@assets.text_box": {
+											"type": "panel",
+											"size": ["100%", "100%c + 10px"],
+											"$alignment": "left",
+											"$color": [1, 1, 1],
+											"controls": [
+												{ "text": {
+													"type": "label",
+													"localize": true,
+													"text_alignment": "$alignment",
+													"color": "$color",
+													"size": ["100% -10px", "default"],
+													"text": "#text",
+													"$text1": "The highest log in the tree will replace every log you break.\n  ",
+													"$key1": "#pre_process_:_input_key.sneak:",
+													"$text2": " + ",
+													"$key2": "#pre_process_:_input_key.use:",
+													"$text3": " while holding an axe to enable Sawdust on that axe",
+													"bindings": [
+														{ "binding_name": "$key1" },
+														{ "binding_name": "$key2" },
+														{
+															"binding_type": "view",
+															"source_property_name": "($text1 + $key1 + $text2 + $key2 + $text3)",
+															"target_property_name": "#text"
+														}
+													]
+												}}
+											]
+										}},
+										{ "image": {
+											"type": "image",
+											"texture": "textures/ui/features/sawdust",
+											"size": [ "100%", 128 ]
+										}}
+									]}}
+								]
+							}},
+							{ "padding@assets.empty": {"size": ["100%", 15]} }
+						]
+					}},
+
 					{ 
 						"granite1@assets.text_box": {
 							"$text": "§a[]§r Granite & Diorite"
@@ -6606,19 +6644,19 @@
 					},
 					{ 
 						"logistechs_farmers_image@how_to_play.feature_element": {
-							"$text": "Farmer Zombie Villagers can use the hoe on certain blocks:\n- They need to be able to pickup items.\n- They can use any hoe material.\n- They can only interact with blocks that are directly next to their feet.\n- There must be an air block above the block they are interacting with.\n- Each interaction consumes one hoe durability.\n- The blocks they can interact with are:\n§b - Coarse Dirt -> Dirt\n - Dirt -> Farmland\n - Grass Block -> Farmland\n - Dirt Path -> Farmland\n - Rooted Dirt -> Dirt + Hanging Roots",
+							"$text": "Farmer Zombie Villagers can use the hoe on certain blocks:\n- They need to be able to pick up items.\n- They can use any hoe material.\n- They can only interact with blocks that are directly next to their feet.\n- There must be an air block above the block they are interacting with.\n- Each interaction consumes one hoe durability.\n- The blocks they can interact with are:\n§b - Coarse Dirt -> Dirt\n - Dirt -> Farmland\n - Grass Block -> Farmland\n - Dirt Path -> Farmland\n - Rooted Dirt -> Dirt + Hanging Roots",
 							"$image": "logistechs_farmer"
 						}
 					},
 					{ 
 						"logistechs_leatherworkers_image@how_to_play.feature_element": {
-							"$text": "Leatherworker Zombie Villagers can fill an empty cauldrons using buckets:\n- They need to be able to pickup items.\n- You can take items from their hands.\n- They can only interact with cauldrons that are directly next to their feet.\n- The new bucket will spawn on the other side of the cauldron.\n- The buckets they can use are:\n§b - Empty Bucket -> Empties the Cauldron and Fills the bucket\n - Water Bucket -> Fills the Cauldron with water\n - Lava Bucket -> Fills the Cauldron with lava\n - Powder Snow Bucket -> Fills the Cauldron with powder snow",
+							"$text": "Leatherworker Zombie Villagers can fill up empty cauldrons using buckets:\n- They need to be able to pick up items.\n- You can take items from their hands.\n- They can only interact with cauldrons that are directly next to their feet.\n- The new bucket will spawn on the other side of the cauldron.\n- The buckets they can use are:\n§b - Empty Bucket -> Empties the Cauldron and Fills the bucket\n - Water Bucket -> Fills the Cauldron with water\n - Lava Bucket -> Fills the Cauldron with lava\n - Powder Snow Bucket -> Fills the Cauldron with powder snow",
 							"$image": "logistechs_cauldrons"
 						}
 					},
 					{ 
 						"logistechs_deepslate_image@how_to_play.feature_element": {
-							"$text": "Leatherworker Zombie Villagers can convert sculk to deepslate in lava cauldrons:\n- They need to be able to pickup items.\n- You can take items from their hands.\n- They can only interact with cauldrons that are directly next to their feet.\n- The new item will spawn on the other side of the cauldron.",
+							"$text": "Leatherworker Zombie Villagers can convert sculk to deepslate in lava cauldrons:\n- They need to be able to pick up items.\n- You can take items from their hands.\n- They can only interact with cauldrons that are directly next to their feet.\n- The new item will spawn on the other side of the cauldron.",
 							"$image": "logistechs_deepslate"
 						}
 					},
@@ -6759,27 +6797,17 @@
 						}
 					},
 					{ 
-						"drowneds1@assets.text_box": {
-							"$text": "§c[]§r More Drowneds"
+						"drowned1@assets.text_box": {
+							"$text": "§c[]§r More Drowned"
 						}
 					},
 					{ 
-						"drowneds2@how_to_play.feature_element": {
-							"$text": "Up to 8 drowneds can spawn in dripstone caves and 8 at surface instead of 5 in caves only.",
-							"$image": "dripstone_drowneds"
+						"drowned2@how_to_play.feature_element": {
+							"$text": "Up to 8 drowned can spawn in dripstone caves and 8 at surface instead of 5 in caves only.",
+							"$image": "dripstone_drowned"
 						}
 					},
-					{ 
-						"sawdust@assets.text_box": {
-							"$text": "§c[]§r Sawdust"
-						}
-					},
-					{ 
-						"sawdust_image@how_to_play.feature_element": {
-							"$text": "Chopping down trees with an axe will place the farthest log in front of your axe.",
-							"$image": "sawdust"
-						}
-					},
+
 					{ 
 						"trader_llama@assets.text_box": {
 							"$text": "§c[]§r No Trader Llama"
@@ -6911,31 +6939,33 @@
 							]}}
 						]
 					}},
-					{ 
-						"reinforced_deepslate@assets.text_box": {
-							"$text": "§c[]§r Reinforeced Deepslate"
-						}
-					},
-					{
-						"reinforced_deepslate@how_to_play.crafting3x3_feature": {
-							"$S": [{"@assets.block_renderer": {
-								"$aux": "((-461) * 65536)",
-								"$id": "sculk_shrieker"
-							}}],
 
-							"$input2": "$S",
-							"$input5": [{"@assets.block_renderer": {
-								"$aux": "((-378) * 65536)",
-								"$id": "deepslate"
-							}}],
-							"$input8": "$S",
+					{ "frosted_ice_header@assets.text_box": {
+						"$text": "§c[]§r Frosted Ice"
+					}},
+					{ "frosted_ice@how_to_play.feature_element2": {
+						"$content": [{ "content": { "type": "stack_panel", "controls": [
+							{ "recipe@how_to_play.crafting3x3_recipe": {
+								"$I": [{"@assets.block_renderer": {
+									"$aux": "(-1249 * 65536)",
+									"$id": "brittle_ice"
+								}}],
 
-							"$output": [{"@assets.block_renderer": {
-								"$aux": "((-466) * 65536)",
-								"$id": "reinforced_deepslate"
-							}}]
-						}
-					},
+								"$input1": "$I", "$input2": "$I", "$input3": "$I",
+								"$input4": "$I", "$input5": "$I", "$input6": "$I",
+								"$input7": "$I", "$input8": "$I", "$input9": "$I",
+
+								"$output": [{"@assets.block_renderer": {
+									"$aux": "(207 * 65536)",
+									"$id": "frosted_ice"
+								}}]
+							}},
+							{ "text@assets.text_box": {
+								"$text": "Frosted Ice cannot be placed in the Nether."
+							}}
+						]}}]
+					}},
+
 					{ 
 						"infested@assets.text_box": {
 							"$text": "§c[]§r Infested Blocks"
@@ -7268,7 +7298,7 @@
 					}},
 					{ 
 						"end_gentext@assets.text_box": {
-							"$text": "* The End dimension is completely voided of all blocks except for a few structures:\n\n- §bThe Obsidian Platform§r: Where you spawn when you enter the end dimension.\n\n- §bThe Ender Dragon Arena§r: Made of a large circle of 3 layers of end stone, the end fountain in the middle, and 10 end crytals around it.\n\n- §b20 Small End Islands§r: One for each end gateway.\n\n- §b5 End City Islands§r: Near the 1st, 5th, 10th, 15th, and 20th end gateways.\n\n- §b3 Chorus Plant Islands§r: Near the 1st, 9th, and 18th end gateways.\n\n- §b2 End Phantom Spawning Areas§r: Around the 2nd and 12th end gateways.\n\n- §bReturn End Gateways§r: Generate randomly in the far end."
+							"$text": "* The End dimension is completely voided of all blocks except for a few structures:\n\n- §bThe Obsidian Platform§r: Where you spawn when you enter the end dimension.\n\n- §bThe Ender Dragon Arena§r: Made of a large circle of 3 layers of end stone, the end fountain in the middle, and 10 end crystals around it.\n\n- §b20 Small End Islands§r: One for each end gateway.\n\n- §b5 End City Islands§r: Near the 1st, 5th, 10th, 15th, and 20th end gateways.\n\n- §b3 Chorus Plant Islands§r: Near the 1st, 9th, and 18th end gateways.\n\n- §b2 End Phantom Spawning Areas§r: Around the 2nd and 12th end gateways.\n\n- §bReturn End Gateways§r: Generate randomly in the Outer End."
 						}
 					}
 				]
@@ -7316,7 +7346,7 @@
 					}},
 					{ 
 						"locator@assets.text_box": {
-							"$text": "* Your render distance has been limited to 16 chunks.\n \n* Complete the \"On the Radar\" achievement to unlock your render distance.\n \n* Use the World Maps section of the guidebook to find the structures.\n \n* Complete Explorer Path achievements to unlock overworld structures.\n \n* Complete \"Distant Realm\" to unlock the nether structures.\n \n* Click any structure to activate the structure locator.\n \n* The structure locator is a compass above your hotbar that points towards the selected structure.\n \n* Click the toggle on the top right corner of the structures map to turn it off."
+							"$text": "* Your render distance has been limited to 16 chunks.\n \n* Complete the \"On the Radar\" achievement to unlock your render distance.\n \n* Use the World Maps section of the guidebook to find the structures.\n \n* Complete Explorer Path achievements to unlock Overworld Structures.\n \n* Complete \"Distant Realm\" to unlock the Nether Structures.\n \n* Click any structure to activate the structure locator.\n \n* The structure locator is a compass above your hotbar that points towards the selected structure.\n \n* Click the toggle on the top right corner of the structures map to turn it off."
 						}
 					},
 					
@@ -7372,7 +7402,7 @@
 						"$icon": "textures/blocks/command_block_back_mipmap"
 					}},
 					{ "settings@assets.text_box": {
-						"$text": "§o§7%command.settings.description§r\n\nCheats: §aNot required§r\nOperator: §cRequired§r\n\n§pSyntax:§r /settings [setting] [action]\n\n§vParameters:§r\n- setting: The feature Id §7(Leave empty to see a list of the available feature Ids§r\n- action:\n  §genable:§r Enables the feature\n  §gdisable:§r Disables the feature\n  §gquery:§r Tells you if the feature is on or off\n  §ghelp:§r Explains the feature"
+						"$text": "§o§7%command.settings.description§r\n\nCheats: §aNot required§r\nOperator: §cRequired§r\n\n§pSyntax:§r /settings [setting] [action]\n\n§vParameters:§r\n- setting: The feature ID §7(Leave empty to see a list of the available feature IDs)§r\n- action:\n  §genable:§r Enables the feature\n  §gdisable:§r Disables the feature\n  §gquery:§r Tells you if the feature is on or off\n  §ghelp:§r Explains the feature"
 					}},
 
 					{ "ach_header@assets.header": {
@@ -7428,7 +7458,7 @@
 			{
 				"image": {
 					"type": "image",
-					"texture": "('textures/ui/features/' + $image",
+					"texture": "('textures/ui/features/' + $image)",
 					"size": [ "100%", 130 ]
 				}
 			}
@@ -7453,7 +7483,7 @@
 			},
 			{ "image": {
 				"type": "image",
-				"texture": "('textures/ui/features/' + $image",
+				"texture": "('textures/ui/features/' + $image)",
 				"size": [ "100%", 128 ]
 			}}
 		]}}]
@@ -7472,7 +7502,7 @@
 						},
 						{ "image": {
 							"type": "image",
-							"texture": "('textures/ui/features/' + $image",
+							"texture": "('textures/ui/features/' + $image)",
 							"size": [ "100%", 128 ]
 						}}
 					]}}

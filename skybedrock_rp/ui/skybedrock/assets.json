@@ -788,7 +788,7 @@
 			"layer": 10
 		}}]
 	},
-	"text_box": { 
+	"text_box": {
 		"type": "panel",
 		"size": ["100%", "100%c + 10px"],
 		"$alignment": "left",

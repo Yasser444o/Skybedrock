@@ -1,8 +1,8 @@
 {
     "format_version": 2,
     "header": {
-        "description": "up to 8 surface and 8 cave drowneds can spawn in dripstone caves instead of only 5 cave drowneds",
-        "name": "More Drowneds",
+        "description": "up to 8 surface and 8 cave drowned can spawn in dripstone caves instead of only 5 cave drowned",
+        "name": "More Drowned",
         "uuid": "bdc2c953-c36e-47fc-8ae5-1c7294b7277e",
         "version": [ 1, 0, 0 ],
         "min_engine_version": [ 1, 21, 0]

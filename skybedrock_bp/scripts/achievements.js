@@ -322,8 +322,8 @@ export const quests = {
 			icon: textures/items/copper_pickaxe
 			* Obtain Copper to craft better tools and armor
 			- build a drowned farm, in the river, ocean, or dripstone caves biome
-			- you can also use water to drown regular zombies into drowneds
-			- obtain some copper ingots from killing drowneds
+			- you can also use water to drown regular zombies into drowned
+			- obtain some copper ingots from killing drowned
 			- use copper ingots to craft 2 types of any copper tool or armor
 			(You can also obtain a lot of copper by visiting the trial chambers)
 		`,
@@ -841,7 +841,7 @@ export const quests = {
 			- Sea Pickles
 			- Coral
 			- Gravel
-			- Drowneds
+			- Drowned
 			- All types of Fish
 			- Squids
 			- Dolphins
@@ -914,7 +914,7 @@ export const quests = {
 			- Dripstone
 			- Lava
 			- Glow Lichen
-			- Drowneds
+			- Drowned
 			- Unlock the Amethyst Geode
 		`,
 		query: (player) => in_radius(player, destinations.dripstone_island.coords, 5)
