@@ -377,6 +377,19 @@
 						}
 					},
 					{
+						"ice_crystals@assets.dropdown": {
+							"$title": "Ice Crystals",
+							"$icon": "textures/blocks/ice_crystal",
+							"$collapse": "collapse_ice_crystals",
+							"$content": [
+								{ "@how_to_play.simple_feature": {
+									"$text": "Ice Crystals can grow on Blue Ice placed by the player in the ice caves biome:\n- Ice Crystals can only grow when light level is below 5 and Y level is below 64\n- If a block of Blue Ice already has an Ice Crystal on it, it will not grow another\n- Each growth tick (32 ticks) a random block of blue ice per chunk attempts to grow an ice crystal\n- Growth chance scales with the number of blue ice blocks in the chunk (up to 256 blocks, capping at 95%)",
+									"$image": "ice_crystals"
+								}}
+							]
+						}
+					},
+					{
 						"coral_reefs@assets.dropdown": {
 							"$title": "Coral Blocks",
 							"$icon": "textures/blocks/coral_purple",
@@ -3933,7 +3946,7 @@
 											},
 											{ "end_phantoms@how_to_play.drops_table_item": {
 												"$size": ["100% - 2px", 72],
-												"$mob": [{ "e@assets.end_phantom": {}}],
+												"$mob": [{ "@assets.end_phantom": {}}],
 												"$drops": [
 													{ "i1@assets.drops_table_entry": {
 														"$content": [{"@assets.item_renderer": { "$id": "phantom_membrane" }}],
@@ -4781,7 +4794,7 @@
 								},
 								{ "husk@how_to_play.drops_table_item": {
 									"$size": ["100% - 2px", 180],
-									"$mob": [{ "e@assets.husk": {}}],
+									"$mob": [{ "@assets.husk": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
 											"$content": [{"@assets.item_renderer": { "$id": "rotten_flesh" }}],
@@ -4825,7 +4838,7 @@
 								}},
 								{ "parched@how_to_play.drops_table_item": {
 									"$size": ["100% - 2px", 144],
-									"$mob": [{ "e@assets.parched": {}}],
+									"$mob": [{ "@assets.parched": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
 											"$content": "$bone",
@@ -4855,9 +4868,30 @@
 										{ "n2@assets.table_cell": {"size": ["100%", 36], "$content": "$player_kill"}}
 									]
 								}},
+								{ "frostbite@how_to_play.drops_table_item": {
+									"$size": ["100% - 2px", 108],
+									"$mob": [{ "@assets.frostbite": {}}],
+									"$drops": [
+										{ "i1@assets.drops_table_entry": {
+											"$content": [{"@assets.item_renderer": { "$id": "rotten_flesh" }}],
+											"$quantity": "0-2"
+										}},
+										{ "i2@assets.drops_table_entry": {
+											"$content": [{"@assets.item_renderer": { "$id": "ice_ball" }}],
+											"$quantity": "0-3"
+										}},
+										{ "i3@assets.drops_table_entry": {
+											"$content": [{"@assets.block_renderer": {
+												"$aux": "((-326) * 65536)",
+												"$id": "calcite"
+											}}],
+											"$quantity": "0-2"
+										}}
+									]
+								}},
 								{ "stray@how_to_play.drops_table_item": {
 									"$size": ["100% - 2px", 108],
-									"$mob": [{ "e@assets.stray": {}}],
+									"$mob": [{ "@assets.stray": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
 											"$content": "$bone",
@@ -4870,10 +4904,10 @@
 											}}],
 											"$quantity": "0-2"
 										}},
-										{ "i2@assets.drops_table_entry": {
+										{ "i3@assets.drops_table_entry": {
 											"$content": [{"@assets.block_renderer": {
-												"$aux": "((-333) * 65536)",
-												"$id": "tuff"
+												"$aux": "((-326) * 65536)",
+												"$id": "calcite"
 											}}],
 											"$quantity": "0-2"
 										}}
@@ -4884,7 +4918,7 @@
 								}},
 								{ "bogged@how_to_play.drops_table_item": {
 									"$size": ["100% - 2px", 108],
-									"$mob": [{ "e@assets.bogged": {}}],
+									"$mob": [{ "@assets.bogged": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
 											"$content": "$bone",
@@ -4897,10 +4931,10 @@
 											}}],
 											"$quantity": "0-2"
 										}},
-										{ "i2@assets.drops_table_entry": {
+										{ "i3@assets.drops_table_entry": {
 											"$content": [{"@assets.block_renderer": {
-												"$aux": "((-326) * 65536)",
-												"$id": "calcite"
+												"$aux": "((-333) * 65536)",
+												"$id": "tuff"
 											}}],
 											"$quantity": "0-2"
 										}}
@@ -4911,7 +4945,7 @@
 								}},
 								{ "guardian@how_to_play.drops_table_item": {
 									"$size": ["100% - 2px", 288],
-									"$mob": [{ "e@assets.guardian": {}}],
+									"$mob": [{ "@assets.guardian": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
 											"$content": [{"@assets.item_renderer": { "$id": "prismarine_shard" }}],
@@ -4991,7 +5025,7 @@
 									]
 								}},
 								{ "piglin@how_to_play.drops_table_item": {
-									"$mob": [{ "e@assets.piglin": {}}],
+									"$mob": [{ "@assets.piglin": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
 											"$content": [{"@assets.pigstep": {}}]
@@ -5007,7 +5041,7 @@
 									]
 								}},
 								{ "piglin_brute@how_to_play.drops_table_item": {
-									"$mob": [{ "e@assets.piglin_brute": {}}],
+									"$mob": [{ "@assets.piglin_brute": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
 											"$content": [{"@assets.gilded_blackstone": {}}],
@@ -5016,8 +5050,8 @@
 									]
 								}},
 								{ "creeper@how_to_play.drops_table_item": {
-									"$size": ["100% - 2px", 72],
-									"$mob": [{ "e@assets.creeper": {}}],
+									"$size": ["100% - 2px", 108],
+									"$mob": [{ "@assets.creeper": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
 											"$content": [{"@assets.item_renderer": { "$id": "gunpowder" }}],
@@ -5027,6 +5061,13 @@
 											"$content": [{"@assets.item_renderer": {
 												"$texture": "textures/items/music_disc_bounce",
 												"$name": "('§e%item.record.name\n§7%item.record_bounce.desc')"
+											}}],
+											"$chance": "7.7%%"
+										}},
+										{ "i3@assets.drops_table_entry": {
+											"$content": [{"@assets.item_renderer": {
+												"$texture": "textures/items/music_disc_flurry",
+												"$name": "('§e%item.record.name\n§7%item.record_flurry.desc')"
 											}}],
 											"$chance": "7.7%%"
 										}}
@@ -5045,12 +5086,25 @@
 												"$name": "In the Sulfur Caves biome",
 												"anchor_to": "left_middle"
 											}}
+										]}},
+										{ "n3@assets.table_cell": {"size": ["100%", 36], "$content": [
+											{"i1@assets.item_renderer": {
+												"$texture": "textures/ui/elements/skeleton_kill",
+												"$name": "If killed by a Skeleton,\nStray, Parched, or Bogged.",
+												"anchor_to": "right_middle"
+											}},
+											{"i2@assets.item_renderer": {
+												"$texture": "textures/biomes/ice_caves",
+												"size": [24, 24],
+												"$name": "In the Ice Caves biome",
+												"anchor_to": "left_middle"
+											}}
 										]}}
 									]
 								}},
 								{ "charged_creeper@how_to_play.drops_table_item": {
 									"$size": ["100% - 2px", 72],
-									"$mob": [{ "e@assets.charged_creeper": {}}],
+									"$mob": [{ "@assets.charged_creeper": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
 											"$content": [{"@assets.item_renderer": {"$id": "gunpowder"}}],
@@ -5071,7 +5125,7 @@
 									]
 								}},
 								{ "warden@how_to_play.drops_table_item": {
-									"$mob": [{ "e@assets.warden": {}}],
+									"$mob": [{ "@assets.warden": {}}],
 									"$size": ["100% - 2px", 108],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
@@ -5108,7 +5162,7 @@
 									]
 								}},
 								{ "ender_dragon@how_to_play.drops_table_item": {
-									"$mob": [{ "e@assets.ender_dragon": {}}],
+									"$mob": [{ "@assets.ender_dragon": {}}],
 									"$drops": [
 										{ "i1@assets.drops_table_entry": {
 											"$content": [{"@assets.item_renderer": {
@@ -5347,7 +5401,7 @@
 									}
 								},
 								{ "ruined_portal@how_to_play.drops_table_item": {
-									"$mob": [{ "e@assets.item_renderer": {
+									"$mob": [{ "@assets.item_renderer": {
 										"$texture": "textures/ui/structures/ruined_portal",
 										"$name": "feature.ruined_portal"
 									}}],
@@ -5388,7 +5442,7 @@
 								},
 								{ "trial_spawner@how_to_play.drops_table_item": {
 									"$size": ["100% - 2px", 288],
-									"$mob": [{ "e@assets.block_face_renderer": {
+									"$mob": [{ "@assets.block_face_renderer": {
 										"$id": "trial_spawner",
 										"$texture": "textures/blocks/trial_spawner_side_active"
 									}}],
@@ -5448,7 +5502,7 @@
 								}},
 								{ "ominous_spawner@how_to_play.drops_table_item": {
 									"$size": ["100% - 2px", 252],
-									"$mob": [{ "e@assets.item_renderer": {
+									"$mob": [{ "@assets.item_renderer": {
 										"$texture": "textures/blocks/trial_spawner_side_active_ominous",
 										"$name": "Ominous Trial Spawner"
 									}}],
@@ -5727,10 +5781,10 @@
 								}},
 								{ "glow_lichen@how_to_play.fishing_table_item": {
 									"$item": [{"@assets.block_face_renderer": { "$id": "glow_lichen" }}],
-									"$chance": "§21.21%%",
-									"$one": "0.98%%",
-									"$two": "0.74%%",
-									"$three": "0.56%%",
+									"$chance": "§21.08%%",
+									"$one": "0.87%%",
+									"$two": "0.66%%",
+									"$three": "0.44%%",
 									"$note": "In Dripstone Caves"
 								}},
 								{ "swift_sneak@how_to_play.fishing_table_item": {
@@ -5738,10 +5792,21 @@
 										"$texture": "textures/ui/items/enchanted_book",
 										"$name": "§e%item.enchanted_book.name\n§7%enchantment.swift_sneak %enchantment.level.1 - %enchantment.level.3"
 									}}],
-									"$chance": "0.83%%",
-									"$one": "1.18%%",
-									"$two": "1.53%%",
-									"$three": "§21.88%%",
+									"$chance": "1.94%%",
+									"$one": "2.76%%",
+									"$two": "3.63%%",
+									"$three": "§24.53%%",
+									"$note": "In Deep Dark"
+								}},
+								{ "chiseled_soulshale@how_to_play.fishing_table_item": {
+									"$item": [{"@assets.block_renderer": {
+										"$aux": "((-1281) * 65536)",
+										"$id": "chiseled_soulshale"
+									}}],
+									"$chance": "§28.39%%",
+									"$one": "6.85%%",
+									"$two": "5.24%%",
+									"$three": "3.57%%",
 									"$note": "In Deep Dark"
 								}},
 								{ "lily_pad@how_to_play.fishing_table_item": {
@@ -5750,9 +5815,9 @@
 										"$name": "tile.waterlily.name"
 									}}],
 									"$chance": "§215%%",
-									"$one": "14.03%%",
-									"$two": "13.05%%",
-									"$three": "12.08%%",
+									"$one": "14.14%%",
+									"$two": "13.27%%",
+									"$three": "12.37%%",
 									"$note": "In Swamp or Mangrove Swamp"
 								}},
 								{ "fishing_footer@assets.table_footer": {}}
@@ -5782,7 +5847,7 @@
 					{ 
 						"more_gravel@how_to_play.small_drops_table": {
 							"$size": ["100% - 2px", 180],
-							"$mob": [{ "e@assets.zombie": {}}],
+							"$mob": [{ "@assets.zombie": {}}],
 							"$drops": [
 								{ "i1@assets.drops_table_entry": {
 									"$content": [{"@assets.item_renderer": { "$id": "rotten_flesh" }}],
@@ -5829,7 +5894,7 @@
 					},
 					{ "husk@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 144],
-						"$mob": [{ "e@assets.husk": {}}],
+						"$mob": [{ "@assets.husk": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
 								"$content": [{"@assets.item_renderer": { "$id": "rotten_flesh" }}],
@@ -5874,7 +5939,7 @@
 					},
 					{ "drowned@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 72],
-						"$mob": [{ "e@assets.drowned": {}}],
+						"$mob": [{ "@assets.drowned": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
 								"$content": [{"@assets.item_renderer": { "$id": "rotten_flesh" }}],
@@ -6027,7 +6092,7 @@
 					}},
 					{ "zombie_piglin@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 144],
-						"$mob": [{ "e@assets.zombie_piglin": {}}],
+						"$mob": [{ "@assets.zombie_piglin": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
 								"$content": [{"@assets.item_renderer": { "$id": "rotten_flesh" }}],
@@ -6068,7 +6133,7 @@
 					},
 					{ "skeleton@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 108],
-						"$mob": [{ "e@assets.skeleton": {}}],
+						"$mob": [{ "@assets.skeleton": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
 								"$content": "$bone",
@@ -6100,7 +6165,7 @@
 					},
 					{ "ghast@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 108],
-						"$mob": [{ "e@assets.ghast": {}}],
+						"$mob": [{ "@assets.ghast": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
 								"$content": [{"@assets.item_renderer": { "$id": "ghast_tear" }}],
@@ -6126,7 +6191,7 @@
 					},
 					{ "magma_cube@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 72],
-						"$mob": [{ "e@assets.magma_cube": {}}],
+						"$mob": [{ "@assets.magma_cube": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
 								"$content": [{"@assets.item_renderer": {"$id": "magma_cream"}}],
@@ -6148,7 +6213,7 @@
 					},
 					{ "wither_skeleton@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 108],
-						"$mob": [{ "e@assets.wither_skeleton": {}}],
+						"$mob": [{ "@assets.wither_skeleton": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
 								"$content": "$bone",
@@ -6179,7 +6244,7 @@
 					},
 					{ "cave_spider@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 108],
-						"$mob": [{ "e@assets.cave_spider": {}}],
+						"$mob": [{ "@assets.cave_spider": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
 								"$content": [{"@assets.item_renderer": { "$id": "string" }}],
@@ -6209,7 +6274,7 @@
 					},
 					{ "blaze@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 72],
-						"$mob": [{ "e@assets.blaze": {}}],
+						"$mob": [{ "@assets.blaze": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
 								"$content": [{"@assets.item_renderer": {"$id": "blaze_rod"}}],
@@ -6234,7 +6299,7 @@
 					},
 					{ "witch@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 252],
-						"$mob": [{ "e@assets.witch": {}}],
+						"$mob": [{ "@assets.witch": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
 								"$content": [{"@assets.item_renderer": {
@@ -6493,8 +6558,8 @@
 					{
 						"tuff@how_to_play.crafting2x2_feature": {
 							"$input1": [{"@assets.block_renderer": {
-								"$aux": "((-379) * 65536)",
-								"$id": "cobbled_deepslate"
+								"$aux": "(48 * 65536)",
+								"$id": "mossy_cobblestone"
 							}}],
 							"$input2": [{"@assets.block_renderer": {
 								"$aux": "((-920) * 65536)",
@@ -6509,14 +6574,17 @@
 					},
 					{
 						"calcite@how_to_play.crafting2x2_feature": {
-							"$A": [{"@assets.item_renderer": { "$id": "amethyst_shard" }}],
-							"$D": [{"@.block_renderer": {
-								"$aux": "((-921) * 65536)",
-								"$name": "tile.stone.diorite.name"
+							"$C": [{"@assets.block_renderer": {
+								"$aux": "((4) * 65536)",
+								"$id": "cobblestone"
+							}}],
+							"$B": [{"@.block_renderer": {
+								"$aux": "((216) * 65536)",
+								"$id": "bone_block"
 							}}],
 
-							"$input1": "$D", "$input2": "$A",
-							"$input3": "$A", "$input4": "$D",
+							"$input1": "$C", "$input2": "$C",
+							"$input3": "$C", "$input4": "$B",
 
 							"$output": [{"@assets.block_renderer": {
 								"$aux": "((-326) * 65536)",
@@ -6730,7 +6798,7 @@
 					},
 					{ "pillager_captain@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 72],
-						"$mob": [{ "e@assets.pillager_captain": {}}],
+						"$mob": [{ "@assets.pillager_captain": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
 								"$content": [{"@assets.ominous_banner": {}}]
@@ -6821,7 +6889,7 @@
 					},
 					{ "frog@how_to_play.small_drops_table": {
 						"$size": ["100% - 2px", 36],
-						"$mob": [{ "e@assets.frog": {}}],
+						"$mob": [{ "@assets.frog": {}}],
 						"$drops": [
 							{ "i1@assets.drops_table_entry": {
 								"$content": [{"@assets.frog_spawn": {}}],
@@ -7291,6 +7359,14 @@
 						"$text": "§o§7%command.recover.description§r\n\nCheats: §aNot required§r\nOperator: §aNot required§r\n\n§pSyntax:§r /recover [item]\n\n§vParameters:§r\n- item: §g[bucket | lava | water | sapling | portal | grass | guidebook]"
 					}},
 
+					{ "rename_header@assets.header": {
+						"$title": "/rename",
+						"$icon": "textures/blocks/command_block_back_mipmap"
+					}},
+					{ "rename@assets.text_box": {
+						"$text": "§o§7%command.rename.description§r\n\nCheats: §aNot required§r\nOperator: §aNot required§r\n\n§pSyntax:§r /rename [name]\n\n§vParameters:§r\n- name: The new name of the item\n§7(Use double quotes if the name contains spaces, e.g., \"New Name\")"
+					}},
+
 					{ "settings_header@assets.header": {
 						"$title": "/settings",
 						"$icon": "textures/blocks/command_block_back_mipmap"
@@ -7358,6 +7434,55 @@
 			}
 		]}}]
 	},
+	"feature_element2": {
+		"type": "stack_panel",
+		"size": ["100%", "100%c"],
+		"controls": [
+			{ "container@assets.white_box": {
+				"layer": -3,
+				"color": [0.3, 0.3, 0.3], 
+				"size": ["100%", "100%c"],
+				"controls": "$content"
+			}},
+			{ "padding@assets.empty": {"size": ["100%", 15]} }
+		],
+		"$text": "",
+		"$image": "textures/none",
+		"$content": [{ "content": { "type": "stack_panel", "controls": [
+			{ "text@assets.text_box": { "$text": "$text" }
+			},
+			{ "image": {
+				"type": "image",
+				"texture": "('textures/ui/features/' + $image",
+				"size": [ "100%", 128 ]
+			}}
+		]}}]
+	},
+
+	"simple_feature": {
+		"type": "stack_panel",
+		"controls": [
+			{ "background@assets.white_box": {
+				"layer": -3,
+				"color": [0.3, 0.3, 0.3], 
+				"size": ["100%", "100%c"],
+				"controls": [
+					{ "content": { "type": "stack_panel", "controls": [
+						{ "text@assets.text_box": { "$text": "$text" }
+						},
+						{ "image": {
+							"type": "image",
+							"texture": "('textures/ui/features/' + $image",
+							"size": [ "100%", 128 ]
+						}}
+					]}}
+				]
+			}},
+			{ "padding": { "type": "panel", "size": ["100%", 16]} }
+		]
+	},
+
+
 	"build_element@how_to_play.feature": {
 		"type": "stack_panel",
 		"$text": "",

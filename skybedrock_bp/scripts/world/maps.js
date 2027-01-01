@@ -24,8 +24,6 @@ const overworld_biomes = [
     { biome: biome_names.warm_ocean, offset: [13, 7], size: [2, 2] },
     { biome: biome_names.mesa, offset: [7, 13], size: [2, 2] },
     { biome: biome_names.cherry_grove, offset: [1, 7], size: [2, 2] },
-
-    { biome: biome_names.snowy_slopes, offset: [5, 2], size: [2, 2] },
     { biome: biome_names.grove, offset: [12, 5], size: [2, 2] },
     { biome: biome_names.mesa_plateau_stone, offset: [9, 12], size: [2, 2] },
     { biome: biome_names.dappled_forest, offset: [2, 9], size: [2, 2] },
@@ -64,6 +62,11 @@ const overworld_biomes = [
         cave: biome_names.lush_caves,
         offset: [2, 5], size: [2, 2]
     },
+
+    {
+        surface: biome_names.snowy_slopes,
+        cave: biome_names.ice_caves,
+        offset: [5, 2], size: [2, 2] },
 
     { biome: biome_names.stone_beach, offset: [3, 2], size: [2, 2] },
     { biome: biome_names.stone_beach, offset: [2, 3], size: [2, 2] },
@@ -220,7 +223,7 @@ export function see_a_map(player, map) {
 				see_a_map(player, map); break
             }
             if (selection > 9) {
-				const structure = structures[selection - 11]
+				const structure = structures[selection - 10 - (map == 'overworld_structures' ? 1 : 0)]
 				player.waypoint = {name: 'maps.structure.' + structure.id, x: structure.x, z: structure.z, dim: structure.dim}
 			}
         })

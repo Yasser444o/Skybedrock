@@ -131,7 +131,7 @@ export function startup() {
 	}
 }
 
-// update the dynamic properties for this addon
+// update the dynamic properties for ice crystals
 export function shutdown() {
 	// skip this function if there are no changes
 	if (!updated_chunks.size) return

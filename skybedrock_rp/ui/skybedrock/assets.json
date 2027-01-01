@@ -1888,6 +1888,15 @@
 		}}],
 		"$name": "Husk"
 	},
+	"frostbite@assets.entity_renderer": {
+		"$face": [{"face": {
+			"type": "image",
+			"texture": "textures/entity/frostbite/frostbite",
+			"uv": [8, 8],
+			"uv_size": [8, 8]
+		}}],
+		"$name": "Frostbite"
+	},
 	"parched@assets.entity_renderer": {
 		"$face": [{"face": {
 			"type": "image",
